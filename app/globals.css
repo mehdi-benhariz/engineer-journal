@@ -1,0 +1,308 @@
+@import "tailwindcss";
+
+:root {
+  /* Surfaces */
+  --bg-void: #0b0b0d;
+  --bg-surface: #121216;
+  --bg-elevated: #18181d;
+
+  /* Rules */
+  --border-rule: #242329;
+  --border-strong: #3a3740;
+  --border-gold: rgba(201, 168, 92, 0.32);
+
+  /* Ink */
+  --ink-primary: #f4f1ea;
+  --ink-secondary: #b5b0a6;
+  /* 5.9:1 on void. Use this for small captions and metadata. */
+  --ink-meta: #948e83;
+  /* 4.3:1 on void, below AA for small text. Decorative marks only. */
+  --ink-muted: #7a756c;
+
+  /* Brushed gold */
+  --gold-primary: #c9a85c;
+  --gold-bright: #e2c98a;
+  --gold-deep: #9b7b38;
+
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-void: var(--bg-void);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-rule: var(--border-rule);
+  --color-rule-strong: var(--border-strong);
+  --color-rule-gold: var(--border-gold);
+  --color-ink: var(--ink-primary);
+  --color-ink-2: var(--ink-secondary);
+  --color-meta: var(--ink-meta);
+  --color-muted: var(--ink-muted);
+  --color-gold: var(--gold-primary);
+  --color-gold-bright: var(--gold-bright);
+  --color-gold-deep: var(--gold-deep);
+
+  --font-display: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, Menlo, monospace;
+
+  --ease-editorial: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 2rem;
+  }
+
+  body {
+    background: var(--bg-void);
+    color: var(--ink-primary);
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Paper grain: one fixed, static layer. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    pointer-events: none;
+    opacity: 0.02;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--gold-primary);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background: var(--gold-primary);
+    color: var(--bg-void);
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1280px;
+  padding-inline: 1rem;
+  @media (width >= 40rem) {
+    padding-inline: 1.5rem;
+  }
+  @media (width >= 64rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility headline {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.038em;
+  /* Gives back the word space that tight tracking and kerning remove. */
+  word-spacing: 0.07em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+/* Mono metadata: dates, lengths, issue numbers. */
+@utility meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Buttons and navigation. */
+@utility label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+}
+
+@utility reveal {
+  animation: reveal 600ms var(--ease-editorial) backwards;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+/* ---------------------------------------------------------------- */
+/* Article prose                                                     */
+/* ---------------------------------------------------------------- */
+
+.prose {
+  font-size: 1.1875rem;
+  line-height: 1.7;
+  color: #d9d5cc;
+}
+
+.prose > * {
+  max-width: 68ch;
+}
+
+.prose > .wide {
+  max-width: none;
+}
+
+.prose > * + * {
+  margin-top: 1.4em;
+}
+
+.prose h2,
+.prose h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--ink-primary);
+  text-wrap: balance;
+}
+
+.prose h2 {
+  font-size: 1.75rem;
+  margin-top: 2.6em;
+}
+
+.prose h3 {
+  font-size: 1.3rem;
+  margin-top: 1.9em;
+}
+
+.prose h2 + *,
+.prose h3 + * {
+  margin-top: 0.75em;
+}
+
+.prose strong {
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.5rem;
+}
+
+.prose ul {
+  list-style: square;
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li + li {
+  margin-top: 0.55em;
+}
+
+.prose li::marker {
+  color: var(--gold-primary);
+}
+
+.prose ol > li::marker {
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+}
+
+.prose blockquote {
+  border-left: 1px solid var(--gold-primary);
+  padding-left: 1.5rem;
+  font-style: italic;
+}
+
+.prose a,
+.text-link {
+  color: var(--ink-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--gold-primary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 150ms;
+}
+
+.prose a:hover,
+.text-link:hover {
+  color: var(--gold-bright);
+}
+
+.inline-code {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  padding: 0.12em 0.35em;
+  border-radius: 3px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-rule);
+  color: var(--gold-bright);
+  overflow-wrap: anywhere;
+}
+
+.shiki {
+  background: transparent !important;
+}
+
+/* Show === and => as typed. */
+.shiki,
+.inline-code {
+  font-variant-ligatures: none;
+}
+
+.shiki code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}
+
+dialog::backdrop {
+  background: rgba(5, 5, 6, 0.78);
+}
+
+@media print {
+  body::before {
+    display: none;
+  }
+}

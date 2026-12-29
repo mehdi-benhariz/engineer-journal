@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import { EntryList } from "@/components/entries";
+import { JsonLd, PageHeader } from "@/components/ui";
+import { getTopics, toIndexEntry } from "@/lib/content";
+import { breadcrumbLd, pageMetadata } from "@/lib/seo";
+
+const lead =
+  "Everything in the journal by subject: AI and MCP, backend, DevOps, retrieval, and the architecture around them.";
+
+export const metadata: Metadata = pageMetadata({ title: "Topics", description: lead, path: "/topics" });
+
+export default function TopicsPage() {
+  const topics = getTopics();
+  return (
+    <>
+      <JsonLd graph={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Topics", path: "/topics" }])]} />
+      <PageHeader kicker={`${topics.length} TOPICS`} title="Topics" lead={lead} />
+      <div className="shell pb-16">
+        {topics.map((topic) => (
+          <section key={topic.id} id={topic.id} aria-labelledby={`${topic.id}-title`} className="pt-14">
+            <h2 id={`${topic.id}-title`} className="headline border-b border-rule-strong pb-4 text-3xl">
+              {topic.name}
+            </h2>
+            <EntryList entries={topic.items.map(toIndexEntry)} />
+          </section>
+        ))}
+      </div>
+    </>
+  );
+}

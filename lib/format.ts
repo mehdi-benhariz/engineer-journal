@@ -1,0 +1,37 @@
+import { durationToMinutes } from "@/lib/duration";
+import type { ContentItem } from "@/lib/schema";
+
+const long = new Intl.DateTimeFormat("en-GB", {
+  day: "2-digit",
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const month = new Intl.DateTimeFormat("en-GB", {
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+});
+
+export const formatDate = (iso: string) => long.format(new Date(iso));
+export const formatMonth = (iso: string) => month.format(new Date(iso));
+
+export const slugify = (text: string) =>
+  text
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+export const itemHref = (item: Pick<ContentItem, "type" | "slug">) =>
+  item.type === "article" ? `/articles/${item.slug}` : `/courses/${item.slug}`;
+
+export const itemMinutes = (item: ContentItem) =>
+  item.type === "article" ? item.readTimeMinutes : durationToMinutes(item.duration);
+
+export const itemLength = (item: ContentItem) =>
+  item.type === "article" ? `${item.readTimeMinutes} min read` : item.duration;
+
+/** "2h 15m" to ISO 8601 "PT2H15M" for structured data. */
+export const isoDuration = (value: string) =>
+  `PT${value.replace(/\s/g, "").toUpperCase()}`;

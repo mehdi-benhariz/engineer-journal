@@ -1,0 +1,61 @@
+{
+  "name": "The Engineer Journal",
+  "tagline": "Engineering notes on Backend, DevOps & Production AI",
+  "edition": "01",
+  "url": "https://blog.mehdibenhariz.dev",
+  "locale": "en_GB",
+  "seo": {
+    "title": "The Engineer Journal: Backend, DevOps & Production AI",
+    "description": "Field notes and video courses by Mehdi Ben Hariz on backend architecture, DevOps, the Model Context Protocol, RAG and running AI in production."
+  },
+  "hero": {
+    "kicker": "Field Notes & Courses",
+    "headline": ["Backends, pipelines", "and AI that hold", "in production"],
+    "lead": "Working notes and video courses by Mehdi Ben Hariz on the parts of a system that fail quietly: retries, build caches, retrieval, and the contract between a model and your code."
+  },
+  "nav": [
+    { "label": "Journal", "href": "/articles" },
+    { "label": "Courses", "href": "/courses" },
+    { "label": "Topics", "href": "/topics" },
+    { "label": "About", "href": "/#about" }
+  ],
+  "author": {
+    "name": "Mehdi Ben Hariz",
+    "title": "Backend & AI Engineer · Full-Stack Developer",
+    "bio": [
+      "Mehdi Ben Hariz is a backend and AI engineer working with Python, Node.js, Docker and Azure. The work spans backend services, the pipelines that ship them, and the MCP connectors that let language models use them.",
+      "This journal collects what is worth writing down from that work."
+    ],
+    "portrait": "/assets/author/portrait.webp",
+    "portraitAlt": "Monogram of Mehdi Ben Hariz, the letters MBH engraved in gold on obsidian",
+    "credentials": [
+      { "label": "Experience", "value": "CI-HUB, Potsdam · C4SAM, Vienna · Astrolab Agency" },
+      { "label": "Education", "value": "National Software Engineering Diploma, ISSATso" },
+      { "label": "Community", "value": "Gold Microsoft Learn Student Ambassador · Co-founder, Tunisia Dev Days" }
+    ],
+    "knowsAbout": [
+      "Backend architecture",
+      "Python",
+      "Node.js",
+      "Django",
+      "NestJS",
+      "Docker",
+      "Kubernetes",
+      "GitLab CI/CD",
+      "Azure",
+      "Model Context Protocol",
+      "Retrieval-augmented generation",
+      "Large language models"
+    ],
+    "website": "https://mehdibenhariz.dev/",
+    "github": "https://github.com/mehdi-benhariz",
+    "x": "https://x.com/MehdiBHariz",
+    "xHandle": "@MehdiBHariz"
+  },
+  "audit": {
+    "title": "AI Engineering Team Audits",
+    "text": "A fixed-scope review for product teams already using AI coding tools: interviews, a readout deck, and the top five fixes in priority order.",
+    "terms": ["Fixed scope", "7 calendar days", "Remote, EU hours"],
+    "cta": { "label": "View the audit", "href": "https://audit.mehdibenhariz.dev/" }
+  }
+}

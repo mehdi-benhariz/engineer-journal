@@ -1,0 +1,227 @@
+import fs from "node:fs";
+import path from "node:path";
+import contentJson from "@/data/content.json";
+import { itemHref, itemLength, itemMinutes, slugify } from "@/lib/format";
+import { markdownToBlocks, plainText } from "@/lib/markdown";
+import {
+  CATEGORIES,
+  blockSchema,
+  contentSchema,
+  type Article,
+  type Block,
+  type ContentItem,
+  type Course,
+} from "@/lib/schema";
+import { site } from "@/lib/site";
+import { fail, parseOrThrow } from "@/lib/validate";
+
+const FILE = "data/content.json";
+
+/** Names the entry by slug, because "3.modules.0" is hard to find in a long file. */
+function describe(pathParts: PropertyKey[]) {
+  const [index, ...rest] = pathParts;
+  const entry = (contentJson as { slug?: string }[])[Number(index)];
+  return `[${String(index)}] ${entry?.slug ?? "(no slug)"} > ${rest.map(String).join(".") || "entry"}`;
+}
+
+const items = parseOrThrow(contentSchema, contentJson, FILE, describe).toSorted(
+  (a, b) =>
+    b.publishedAt.localeCompare(a.publishedAt) || b.issueNumber.localeCompare(a.issueNumber),
+);
+
+function readBlocks(article: Article): Block[] {
+  if (typeof article.body !== "string") return article.body;
+  const source = fs.readFileSync(path.join(process.cwd(), "data", "articles", path.basename(article.body)), "utf8");
+  return parseOrThrow(blockSchema.array().min(1), markdownToBlocks(source, article.body), article.body);
+}
+
+/** Checks a schema cannot make: uniqueness, files on disk, and cross references. */
+function checkReferences() {
+  const problems: string[] = [];
+
+  for (const key of ["id", "slug", "issueNumber"] as const) {
+    const seen = new Set<string>();
+    for (const item of items) {
+      if (seen.has(item[key])) problems.push(`${key} "${item[key]}" is used more than once`);
+      seen.add(item[key]);
+    }
+  }
+
+  const checkAsset = (owner: string, file: string | undefined) => {
+    if (!file?.startsWith("/assets/")) return;
+    if (!fs.existsSync(path.join(process.cwd(), "public", "assets", file.slice("/assets/".length)))) {
+      problems.push(`${owner}: public${file} does not exist`);
+    }
+  };
+
+  checkAsset("site.json", site.author.portrait);
+
+  for (const item of items) {
+    checkAsset(item.slug, item.coverImage);
+    checkAsset(item.slug, item.posterImage);
+
+    if (item.type === "course") {
+      checkAsset(item.slug, item.videoUrl);
+      for (const m of item.modules) {
+        checkAsset(item.slug, m.videoUrl);
+        for (const r of m.resources) checkAsset(item.slug, r.url);
+      }
+      continue;
+    }
+
+    if (typeof item.body === "string" && !fs.existsSync(path.join(process.cwd(), "data", "articles", path.basename(item.body)))) {
+      problems.push(`${item.slug}: ${item.body} does not exist`);
+      continue;
+    }
+    for (const block of readBlocks(item)) {
+      if (block.type === "image") checkAsset(item.slug, block.src);
+      if (block.type === "snippet" && !item.codeSnippets.some((s) => s.id === block.id)) {
+        problems.push(`${item.slug}: no codeSnippets entry has the id "${block.id}"`);
+      }
+    }
+  }
+
+  if (problems.length) fail(FILE, problems);
+}
+
+checkReferences();
+
+/* ------------------------------------------------------------------ */
+/* Queries                                                             */
+/* ------------------------------------------------------------------ */
+
+export const getAllItems = (): ContentItem[] => items;
+
+export const getArticles = () => items.filter((i): i is Article => i.type === "article");
+export const getCourses = () => items.filter((i): i is Course => i.type === "course");
+
+export const getArticle = (slug: string) => getArticles().find((a) => a.slug === slug);
+export const getCourse = (slug: string) => getCourses().find((c) => c.slug === slug);
+
+/** Newest item flagged `featured`, or simply the newest item. */
+export const getFeatured = () => items.find((i) => i.featured) ?? items[0];
+
+/** Categories that have at least one entry, in editorial order. */
+export const getTopics = () =>
+  CATEGORIES.map((name) => ({
+    name,
+    id: slugify(name),
+    items: items.filter((i) => i.category === name),
+  })).filter((topic) => topic.items.length > 0);
+
+export function getStats() {
+  const minutes = items.reduce((sum, item) => sum + itemMinutes(item), 0);
+  return {
+    articles: getArticles().length,
+    courses: getCourses().length,
+    topics: getTopics().length,
+    hours: Math.round((minutes / 60) * 10) / 10,
+  };
+}
+
+export function getNeighbours(slug: string) {
+  const articles = getArticles();
+  const index = articles.findIndex((a) => a.slug === slug);
+  return { next: articles[index - 1], previous: articles[index + 1] };
+}
+
+/** Ranks other entries by shared category, then shared tags. */
+export function getRelated(item: ContentItem, limit = 3): ContentItem[] {
+  const score = (other: ContentItem) =>
+    (other.category === item.category ? 2 : 0) +
+    other.tags.filter((tag) => item.tags.includes(tag)).length;
+
+  return items
+    .filter((other) => other.id !== item.id)
+    .map((other) => ({ other, score: score(other) }))
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((entry) => entry.other);
+}
+
+export type Heading = { id: string; text: string; level: 2 | 3 };
+export type RenderBlock = Exclude<Block, { type: "snippet" }> & { id?: string };
+
+/** Article blocks with snippets resolved and stable heading ids, plus the outline. */
+export function getArticleBody(article: Article) {
+  const used = new Map<string, number>();
+  const headings: Heading[] = [];
+
+  const blocks = readBlocks(article).map((block): RenderBlock => {
+    if (block.type === "snippet") {
+      const { language, filename, code } = article.codeSnippets.find((s) => s.id === block.id)!;
+      return { type: "code", language, filename, code };
+    }
+    if (block.type !== "heading") return block;
+
+    const text = plainText(block.text);
+    const slug = slugify(text);
+    const count = used.get(slug) ?? 0;
+    used.set(slug, count + 1);
+    const id = count ? `${slug}-${count + 1}` : slug;
+    headings.push({ id, text, level: block.level });
+    return { ...block, id };
+  });
+
+  return { blocks, headings };
+}
+
+/** What the Cmd+K outline needs, and nothing more: this is sent to the browser. */
+export type OutlineEntry = {
+  href: string;
+  type: ContentItem["type"];
+  issueNumber: string;
+  title: string;
+  category: string;
+  keywords: string;
+  sections: { label: string; href: string }[];
+};
+
+export const getOutline = (): OutlineEntry[] =>
+  items.map((item) => ({
+    href: itemHref(item),
+    type: item.type,
+    issueNumber: item.issueNumber,
+    title: item.title,
+    category: item.category,
+    keywords: item.tags.join(" "),
+    sections:
+      item.type === "article"
+        ? getArticleBody(item)
+            .headings.filter((h) => h.level === 2)
+            .map((h) => ({ label: h.text, href: `${itemHref(item)}#${h.id}` }))
+        : item.modules.map((m, i) => ({
+            label: m.title,
+            href: `${itemHref(item)}#module-${i + 1}`,
+          })),
+  }));
+
+/** The index filters in the browser, so it gets summaries and never article bodies. */
+export type IndexEntry = {
+  href: string;
+  type: ContentItem["type"];
+  issueNumber: string;
+  title: string;
+  excerpt: string;
+  category: string;
+  level: string;
+  length: string;
+  lessons?: number;
+  coverImage: string;
+  coverAlt: string;
+};
+
+export const toIndexEntry = (item: ContentItem): IndexEntry => ({
+  href: itemHref(item),
+  type: item.type,
+  issueNumber: item.issueNumber,
+  title: item.title,
+  excerpt: item.excerpt,
+  category: item.category,
+  level: item.level,
+  length: itemLength(item),
+  lessons: item.type === "course" ? item.lessonCount : undefined,
+  coverImage: item.coverImage,
+  coverAlt: item.coverAlt,
+});
