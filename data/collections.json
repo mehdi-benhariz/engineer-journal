@@ -1,0 +1,5 @@
+[
+ {"slug":"retrieval-from-zero","title":"Retrieval From Zero","description":"Start with why retrieval fails, then build the whole system and put it behind a deadline.","items":["retrieval-fails-first","rag-in-production","model-behind-a-deadline"]},
+ {"slug":"docker-notes","title":"Docker Notes","description":"Everything here that touches containers, from build caches to packaging a server.","match":{"tags":["docker"]}},
+ {"slug":"nothing-here","title":"Nothing","description":"A collection whose tag has no published entries, so it must stay hidden.","match":{"tags":["Rust"]}}
+]

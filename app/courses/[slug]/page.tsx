@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { CollectionQueue } from "@/components/collections";
 import { CoursePlayer } from "@/components/course/course-player";
 import { EntryList } from "@/components/entries";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
-import { getCourse, getCourses, getRelated, toIndexEntry } from "@/lib/content";
+import { getCollectionsOf, getCourse, getCourses, getRelated, toIndexEntry } from "@/lib/content";
 import { formatDate, itemHref, slugify } from "@/lib/format";
 import { breadcrumbLd, courseLd, itemMetadata, personLd } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -67,6 +68,8 @@ export default async function CoursePage({ params }: Props) {
           modules={course.modules}
         />
       </div>
+
+      <CollectionQueue collections={getCollectionsOf(course)} currentId={course.id} />
 
       <div className="border-t border-rule-strong bg-surface">
         <div className="shell grid gap-12 py-14 lg:grid-cols-12 lg:py-20">

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
-import { getAllItems } from "@/lib/content";
-import { itemHref } from "@/lib/format";
+import { getAllItems, getArticles, getCollections, getCourses } from "@/lib/content";
+import { collectionHref, itemHref } from "@/lib/format";
 import { absoluteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -9,7 +9,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const newest = items.map(changed).sort().at(-1);
 
   return [
-    ...["/", "/articles", "/courses", "/topics"].map((path) => ({
+    // Listing pages join the sitemap once they have something on them.
+    ...[
+      "/",
+      ...(getArticles().length ? ["/articles"] : []),
+      ...(getCourses().length ? ["/courses"] : []),
+      ...(items.length ? ["/topics"] : []),
+      ...(getCollections().length ? ["/collections"] : []),
+    ].map((path) => ({
       url: absoluteUrl(path),
       lastModified: newest,
     })),
@@ -17,6 +24,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl(itemHref(item)),
       lastModified: changed(item),
       images: [absoluteUrl(item.coverImage)],
+    })),
+    ...getCollections().map((collection) => ({
+      url: absoluteUrl(collectionHref(collection)),
+      lastModified: collection.items.map(changed).sort().at(-1),
     })),
   ];
 }

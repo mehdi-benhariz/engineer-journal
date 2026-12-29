@@ -17,6 +17,7 @@ function Column({ title, children }: { title: string; children: ReactNode }) {
 
 export function Footer() {
   const { author } = site;
+  const topics = getTopics();
   const reference = [
     { label: "Portfolio", href: author.website },
     { label: "GitHub", href: author.github },
@@ -35,13 +36,15 @@ export function Footer() {
             </li>
           ))}
         </Column>
-        <Column title="Topics">
-          {getTopics().map((topic) => (
-            <li key={topic.id}>
-              <Link href={`/topics#${topic.id}`} className={linkClass}>{topic.name}</Link>
-            </li>
-          ))}
-        </Column>
+        {topics.length > 0 && (
+          <Column title="Topics">
+            {topics.map((topic) => (
+              <li key={topic.id}>
+                <Link href={`/topics#${topic.id}`} className={linkClass}>{topic.name}</Link>
+              </li>
+            ))}
+          </Column>
+        )}
         <Column title="Reference & author">
           {reference.map((link) => (
             <li key={link.href}>

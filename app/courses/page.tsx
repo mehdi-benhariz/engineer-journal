@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { CourseShowcase } from "@/components/course-showcase";
-import { JsonLd, PageHeader } from "@/components/ui";
+import { EmptyState, JsonLd, PageHeader } from "@/components/ui";
 import { getCourses } from "@/lib/content";
+import { plural } from "@/lib/format";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 const lead =
@@ -14,9 +15,13 @@ export default function CoursesPage() {
   return (
     <>
       <JsonLd graph={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Courses", path: "/courses" }])]} />
-      <PageHeader kicker={`${courses.length} COURSES`} title="Video courses" lead={lead} />
+      <PageHeader kicker={courses.length ? plural(courses.length, "course").toUpperCase() : undefined} title="Video courses" lead={lead} />
       <div className="shell pb-12">
-        <CourseShowcase courses={courses} headingLevel="h2" />
+        {courses.length > 0 ? (
+          <CourseShowcase courses={courses} headingLevel="h2" />
+        ) : (
+          <EmptyState title="No courses yet" />
+        )}
       </div>
     </>
   );

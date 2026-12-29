@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { isoDuration, itemHref } from "@/lib/format";
+import type { Collection } from "@/lib/content";
+import { collectionHref, isoDuration, itemHref } from "@/lib/format";
 import type { Article, ContentItem, Course } from "@/lib/schema";
 import { absoluteUrl, site, siteUrl } from "@/lib/site";
 
@@ -129,6 +130,25 @@ export const courseLd = (course: Course) => ({
     description: m.summary,
     timeRequired: isoDuration(m.duration),
   })),
+});
+
+export const collectionLd = (collection: Collection) => ({
+  "@type": "CollectionPage",
+  name: collection.title,
+  description: collection.description,
+  url: absoluteUrl(collectionHref(collection)),
+  inLanguage: "en",
+  author: { "@id": personId },
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: collection.items.length,
+    itemListElement: collection.items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.title,
+      url: absoluteUrl(itemHref(item)),
+    })),
+  },
 });
 
 export const breadcrumbLd = (trail: { name: string; path: string }[]) => ({

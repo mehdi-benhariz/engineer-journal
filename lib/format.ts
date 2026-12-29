@@ -1,4 +1,4 @@
-import { durationToMinutes } from "@/lib/duration";
+import { durationToMinutes, formatMinutes } from "@/lib/duration";
 import type { ContentItem } from "@/lib/schema";
 
 const long = new Intl.DateTimeFormat("en-GB", {
@@ -23,6 +23,10 @@ export const slugify = (text: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+export const plural = (count: number, one: string, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
+
+export const collectionHref = (collection: { slug: string }) => `/collections/${collection.slug}`;
+
 export const itemHref = (item: Pick<ContentItem, "type" | "slug">) =>
   item.type === "article" ? `/articles/${item.slug}` : `/courses/${item.slug}`;
 
@@ -31,6 +35,9 @@ export const itemMinutes = (item: ContentItem) =>
 
 export const itemLength = (item: ContentItem) =>
   item.type === "article" ? `${item.readTimeMinutes} min read` : item.duration;
+
+export const formatTotal = (items: ContentItem[]) =>
+  formatMinutes(items.reduce((sum, item) => sum + itemMinutes(item), 0));
 
 /** "2h 15m" to ISO 8601 "PT2H15M" for structured data. */
 export const isoDuration = (value: string) =>

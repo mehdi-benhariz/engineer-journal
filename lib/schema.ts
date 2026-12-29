@@ -181,6 +181,31 @@ export const contentSchema = z.array(
 );
 
 /* ------------------------------------------------------------------ */
+/* Collections                                                         */
+/* ------------------------------------------------------------------ */
+
+/** A playlist of articles and courses: hand-picked, gathered by topic or tag, or both. */
+export const collectionSchema = z
+  .strictObject({
+    slug,
+    title: z.string().min(1),
+    description: z.string().min(40).max(260),
+    /** Article and course slugs, in reading order. */
+    items: z.array(slug).default([]),
+    /** Adds every entry that has one of these topics or one of these tags. */
+    match: z
+      .strictObject({
+        topics: z.array(z.enum(CATEGORIES)).default([]),
+        tags: z.array(z.string().min(1)).default([]),
+      })
+      .default({ topics: [], tags: [] }),
+  })
+  .refine(
+    ({ items, match }) => items.length + match.topics.length + match.tags.length > 0,
+    'needs "items", "match.topics" or "match.tags"',
+  );
+
+/* ------------------------------------------------------------------ */
 /* Site                                                                */
 /* ------------------------------------------------------------------ */
 
@@ -229,4 +254,5 @@ export type Article = z.infer<typeof articleSchema>;
 export type Course = z.infer<typeof courseSchema>;
 export type CourseModule = Course["modules"][number];
 export type ContentItem = Article | Course;
+export type CollectionConfig = z.infer<typeof collectionSchema>;
 export type Site = z.infer<typeof siteSchema>;

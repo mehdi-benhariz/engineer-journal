@@ -52,18 +52,30 @@ export function PageHeader({
   title,
   lead,
 }: {
-  kicker: string;
+  kicker?: string;
   title: string;
   lead: string;
 }) {
   return (
     <header className="shell">
       <div className="border-b border-rule pt-14 pb-10 lg:pt-20 lg:pb-14">
-      <Kicker>{kicker}</Kicker>
+      {kicker && <Kicker>{kicker}</Kicker>}
       <h1 className="headline mt-5 text-[2.75rem] sm:text-6xl">{title}</h1>
       <p className="mt-5 max-w-[58ch] text-xl leading-[1.55] text-ink-2">{lead}</p>
       </div>
     </header>
+  );
+}
+
+/** Shown while a page has nothing published on it. */
+export function EmptyState({ title, headingLevel: H = "h2" }: { title: string; headingLevel?: "h2" | "h3" }) {
+  return (
+    <div className="py-14 lg:py-20">
+      <H className="headline text-3xl">{title}</H>
+      <p className="mt-4 max-w-[54ch] text-lg leading-normal text-ink-2">
+        Follow the <a href="/feed.xml" className="text-link">RSS feed</a> to hear when something is published.
+      </p>
+    </div>
   );
 }
 

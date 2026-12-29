@@ -1,14 +1,17 @@
 import fs from "node:fs";
 import path from "node:path";
+import collectionsJson from "@/data/collections.json";
 import contentJson from "@/data/content.json";
-import { itemHref, itemLength, itemMinutes, slugify } from "@/lib/format";
+import { collectionHref, itemHref, itemLength, itemMinutes, slugify } from "@/lib/format";
 import { markdownToBlocks, plainText } from "@/lib/markdown";
 import {
   CATEGORIES,
   blockSchema,
+  collectionSchema,
   contentSchema,
   type Article,
   type Block,
+  type CollectionConfig,
   type ContentItem,
   type Course,
 } from "@/lib/schema";
@@ -16,6 +19,7 @@ import { site } from "@/lib/site";
 import { fail, parseOrThrow } from "@/lib/validate";
 
 const FILE = "data/content.json";
+const COLLECTIONS_FILE = "data/collections.json";
 
 /** Names the entry by slug, because "3.modules.0" is hard to find in a long file. */
 function describe(pathParts: PropertyKey[]) {
@@ -87,6 +91,60 @@ function checkReferences() {
 checkReferences();
 
 /* ------------------------------------------------------------------ */
+/* Collections                                                         */
+/* ------------------------------------------------------------------ */
+
+export type Collection = { slug: string; title: string; description: string; items: ContentItem[] };
+
+/** Hand-picked entries first, in the order given, then matching ones from oldest to newest. */
+function resolveCollection({ slug, title, description, items: picked, match }: CollectionConfig): Collection {
+  const tags = new Set(match.tags.map((tag) => tag.toLowerCase()));
+  const matched = items
+    .filter(
+      (item) =>
+        !picked.includes(item.slug) &&
+        (match.topics.includes(item.category) || item.tags.some((tag) => tags.has(tag.toLowerCase()))),
+    )
+    .toReversed();
+  return {
+    slug,
+    title,
+    description,
+    items: [...picked.map((entry) => items.find((item) => item.slug === entry)!), ...matched],
+  };
+}
+
+function loadCollections() {
+  const configs = parseOrThrow(collectionSchema.array(), collectionsJson, COLLECTIONS_FILE);
+  const problems: string[] = [];
+  const seen = new Set<string>();
+
+  for (const { slug, items: picked } of configs) {
+    if (seen.has(slug)) problems.push(`slug "${slug}" is used more than once`);
+    seen.add(slug);
+    for (const [index, entry] of picked.entries()) {
+      if (picked.indexOf(entry) !== index) problems.push(`${slug}: "${entry}" is listed more than once`);
+      if (!items.some((item) => item.slug === entry)) problems.push(`${slug}: no article or course has the slug "${entry}"`);
+    }
+  }
+  if (problems.length) fail(COLLECTIONS_FILE, problems);
+
+  // A topic or tag with nothing published yet stays hidden until it has an entry.
+  return configs.map(resolveCollection).filter((collection) => collection.items.length > 0);
+}
+
+const collections = loadCollections();
+
+/** Collections in the order they are written in the file. */
+export const getCollections = () => collections;
+
+export const getCollection = (slug: string) => collections.find((c) => c.slug === slug);
+
+/** Every collection an entry belongs to. */
+export const getCollectionsOf = (item: ContentItem) =>
+  collections.filter((collection) => collection.items.some((other) => other.id === item.id));
+
+/* ------------------------------------------------------------------ */
 /* Queries                                                             */
 /* ------------------------------------------------------------------ */
 
@@ -99,7 +157,7 @@ export const getArticle = (slug: string) => getArticles().find((a) => a.slug ===
 export const getCourse = (slug: string) => getCourses().find((c) => c.slug === slug);
 
 /** Newest item flagged `featured`, or simply the newest item. */
-export const getFeatured = () => items.find((i) => i.featured) ?? items[0];
+export const getFeatured = (): ContentItem | undefined => items.find((i) => i.featured) ?? items[0];
 
 /** Categories that have at least one entry, in editorial order. */
 export const getTopics = () =>
@@ -170,7 +228,7 @@ export function getArticleBody(article: Article) {
 /** What the Cmd+K outline needs, and nothing more: this is sent to the browser. */
 export type OutlineEntry = {
   href: string;
-  type: ContentItem["type"];
+  type: ContentItem["type"] | "collection";
   issueNumber: string;
   title: string;
   category: string;
@@ -178,8 +236,8 @@ export type OutlineEntry = {
   sections: { label: string; href: string }[];
 };
 
-export const getOutline = (): OutlineEntry[] =>
-  items.map((item) => ({
+export const getOutline = (): OutlineEntry[] => [
+  ...items.map((item): OutlineEntry => ({
     href: itemHref(item),
     type: item.type,
     issueNumber: item.issueNumber,
@@ -195,7 +253,17 @@ export const getOutline = (): OutlineEntry[] =>
             label: m.title,
             href: `${itemHref(item)}#module-${i + 1}`,
           })),
-  }));
+  })),
+  ...collections.map((collection): OutlineEntry => ({
+    href: collectionHref(collection),
+    type: "collection",
+    issueNumber: "",
+    title: collection.title,
+    category: "",
+    keywords: "",
+    sections: [],
+  })),
+];
 
 /** The index filters in the browser, so it gets summaries and never article bodies. */
 export type IndexEntry = {

@@ -4,9 +4,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/article/article-body";
 import { Toc } from "@/components/article/toc";
+import { CollectionQueue } from "@/components/collections";
 import { EntryList } from "@/components/entries";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
-import { getArticle, getArticleBody, getArticles, getNeighbours, getRelated, toIndexEntry } from "@/lib/content";
+import { getArticle, getArticleBody, getArticles, getCollectionsOf, getNeighbours, getRelated, toIndexEntry } from "@/lib/content";
 import { formatDate, itemHref, slugify } from "@/lib/format";
 import type { Article } from "@/lib/schema";
 import { articleLd, breadcrumbLd, itemMetadata, personLd } from "@/lib/seo";
@@ -85,6 +86,8 @@ export default async function ArticlePage({ params }: Props) {
           </p>
         </div>
       </header>
+
+      <CollectionQueue collections={getCollectionsOf(article)} currentId={article.id} />
 
       <div className="shell">
         <div className="grid gap-10 border-t border-rule-strong pt-10 lg:grid-cols-[230px_minmax(0,1fr)] lg:gap-20 lg:pt-14">

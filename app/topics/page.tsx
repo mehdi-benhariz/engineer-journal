@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { EntryList } from "@/components/entries";
-import { JsonLd, PageHeader } from "@/components/ui";
+import { EmptyState, JsonLd, PageHeader } from "@/components/ui";
 import { getTopics, toIndexEntry } from "@/lib/content";
+import { plural } from "@/lib/format";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 const lead =
@@ -14,8 +15,9 @@ export default function TopicsPage() {
   return (
     <>
       <JsonLd graph={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Topics", path: "/topics" }])]} />
-      <PageHeader kicker={`${topics.length} TOPICS`} title="Topics" lead={lead} />
+      <PageHeader kicker={topics.length ? plural(topics.length, "topic").toUpperCase() : undefined} title="Topics" lead={lead} />
       <div className="shell pb-16">
+        {topics.length === 0 && <EmptyState title="No topics yet" />}
         {topics.map((topic) => (
           <section key={topic.id} id={topic.id} aria-labelledby={`${topic.id}-title`} className="pt-14">
             <h2 id={`${topic.id}-title`} className="headline border-b border-rule-strong pb-4 text-3xl">

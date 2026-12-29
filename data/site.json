@@ -16,6 +16,7 @@
   "nav": [
     { "label": "Journal", "href": "/articles" },
     { "label": "Courses", "href": "/courses" },
+    { "label": "Collections", "href": "/collections" },
     { "label": "Topics", "href": "/topics" },
     { "label": "About", "href": "/#about" }
   ],

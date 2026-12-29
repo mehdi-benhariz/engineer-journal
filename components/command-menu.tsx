@@ -7,6 +7,8 @@ import type { OutlineEntry } from "@/lib/content";
 
 type Row = { key: string; href: string; label: string; entry?: OutlineEntry; nested?: boolean; context?: boolean };
 
+const TYPE_LABEL = { article: "Article", course: "Course", collection: "Collection" };
+
 function buildRows(outline: OutlineEntry[], pages: { label: string; href: string }[], query: string) {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const matches = (text: string) => words.every((word) => text.toLowerCase().includes(word));
@@ -112,7 +114,7 @@ export function CommandMenu({
             aria-expanded="true"
             aria-controls="outline-list"
             aria-activedescendant={rows[active] ? `outline-${active}` : undefined}
-            aria-label="Search articles, courses and sections"
+            aria-label="Search articles, courses, collections and sections"
             autoComplete="off"
             spellCheck={false}
             value={query}
@@ -121,7 +123,7 @@ export function CommandMenu({
               setMoved(null);
             }}
             onKeyDown={onKeyDown}
-            placeholder="Articles, courses, sections"
+            placeholder="Articles, courses, collections"
             className="min-h-14 w-full bg-transparent text-lg outline-none placeholder:text-meta"
           />
           <button
@@ -168,7 +170,7 @@ export function CommandMenu({
               ) : (
                 row.entry && (
                   <span className="meta shrink-0 text-meta max-sm:hidden">
-                    {row.entry.type === "course" ? "Course" : "Article"}
+                    {TYPE_LABEL[row.entry.type]}
                   </span>
                 )
               )}
@@ -177,7 +179,7 @@ export function CommandMenu({
         </ul>
         {rows.length === 0 && (
           <p role="status" className="px-5 pb-8 text-center text-ink-2">
-            Nothing matches “{query}”. Try a topic such as Docker or RAG.
+            Nothing matches “{query}”. Try a shorter or different word.
           </p>
         )}
       </dialog>
