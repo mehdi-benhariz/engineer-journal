@@ -1,7 +1,7 @@
 # The Engineer Journal
 
 Engineering blog and video course site for Mehdi Ben Hariz ([mehdibenhariz.dev](https://mehdibenhariz.dev/)).
-Next.js App Router, TypeScript and Tailwind CSS. All content lives in `data/` and `public/assets/`; there is no CMS and no database.
+Next.js App Router, TypeScript and Tailwind CSS. The site starts empty, and each page shows a short notice until its first entry is added. All content lives in `data/` and `public/assets/`; there is no CMS and no database.
 
 ```bash
 npm install
@@ -20,7 +20,7 @@ npm run build      # validates all content, then renders every page to static HT
   "id": "article-my-article",
   "slug": "my-article",
   "type": "article",
-  "issueNumber": "08",
+  "issueNumber": "01",
   "title": "My Article",
   "subtitle": "One line under the title",
   "excerpt": "Between 40 and 260 characters. Used in lists, search results and share cards.",
@@ -64,7 +64,7 @@ Headings (`##`, `###`), paragraphs, lists, tables, quotes, links, bold, italic a
 
 If a code block has no colours, add its language to `LANGUAGES` in `lib/highlight.ts`.
 
-`body` can also be an array of blocks written directly in the JSON, with code kept in `codeSnippets`. The entry `idempotency-belongs-in-the-database` is a complete example.
+`body` can also be an array of blocks written directly in the JSON, with code kept in `codeSnippets`. See `blockSchema` in `lib/schema.ts` for every block type.
 
 ## Add a video course
 
@@ -101,6 +101,29 @@ If a code block has no colours, add its language to `LANGUAGES` in `lib/highligh
 - Resource `kind` is `docs`, `code`, `paper` or `download`. For a download, put the file in `public/assets/courses/` and link to it.
 - Viewers' progress is stored in their browser under the module titles, so renaming a module resets it.
 
+## Group entries into a collection
+
+A collection is a playlist of articles and courses. Add one to `data/collections.json`:
+
+```json
+[
+  {
+    "slug": "docker-from-zero",
+    "title": "Docker From Zero",
+    "description": "Between 40 and 260 characters. Shown on the card and in search results.",
+    "items": ["my-first-article", "my-course"],
+    "match": { "topics": ["DevOps"], "tags": ["Docker"] }
+  }
+]
+```
+
+- `items` lists slugs by hand, in reading order.
+- `match` adds every entry that has **any** of the topics or tags, oldest first. New entries join on their own.
+- Use either one or both. With both, the hand-picked entries come first.
+- An entry can be in several collections. Its page shows its position in each one, and what comes next.
+- The card uses the cover of the first entry.
+- A collection with no entries stays hidden, so check the spelling of a tag if one does not appear.
+
 ## When something is wrong
 
 The build stops and lists every problem with the entry it belongs to:
@@ -116,8 +139,6 @@ Missing images, missing Markdown files, duplicate slugs and duplicate issue numb
 ## Before you publish
 
 - [ ] **Domain.** Set `url` in `data/site.json`, or the `NEXT_PUBLIC_SITE_URL` variable at build time. Canonical links, the sitemap and the feed depend on it.
-- [ ] **Videos.** Both seed courses play a short title card. Replace every `*-slate.mp4` URL, or remove the courses until they are recorded.
-- [ ] **Seed text.** Review the starter articles and their dates, since they are published under your name.
 - [ ] **Portrait.** Replace `public/assets/author/portrait.webp` (4:5) and update `portraitAlt` in `data/site.json`.
 
 ## Where things are
@@ -125,10 +146,11 @@ Missing images, missing Markdown files, duplicate slugs and duplicate issue numb
 ```text
 data/site.json          Name, navigation, hero copy, author, audit offer, SEO defaults
 data/content.json       All articles and courses
+data/collections.json   Collections of articles and courses
 data/articles/          Article text in Markdown
 lib/schema.ts           The content rules (Zod)
 lib/content.ts          Loader, cross-checks and queries
 app/globals.css         Colour, type and prose tokens
 components/             UI, grouped by page where it is specific to one
-scripts/                npm run assets redraws missing placeholder art, and never overwrites a file
+scripts/                npm run assets draws the author monogram if it is missing
 ```

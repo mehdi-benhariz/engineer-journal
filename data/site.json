@@ -11,7 +11,7 @@
   "hero": {
     "kicker": "Field Notes & Courses",
     "headline": ["Backends, pipelines", "and AI that hold", "in production"],
-    "lead": "Working notes and video courses by Mehdi Ben Hariz on the parts of a system that fail quietly: retries, build caches, retrieval, and the contract between a model and your code."
+    "lead": "Working notes and video courses by Mehdi Ben Hariz on backend architecture, DevOps and running AI in production."
   },
   "nav": [
     { "label": "Journal", "href": "/articles" },

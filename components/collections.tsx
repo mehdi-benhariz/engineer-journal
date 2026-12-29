@@ -122,11 +122,13 @@ export function CollectionQueue({ collections, currentId }: { collections: Colle
                         href={itemHref(item)}
                         aria-current={current ? "page" : undefined}
                         className={`flex min-h-11 items-baseline gap-4 py-2.5 text-lg leading-snug transition-colors hover:text-gold-bright ${
-                          current ? "text-ink underline decoration-gold decoration-1 underline-offset-[6px]" : "text-ink-2"
+                          current ? "text-ink" : "text-ink-2"
                         }`}
                       >
                         <span className="meta w-6 shrink-0 text-gold">{number(index)}</span>
-                        <span className="flex-1">{item.title}</span>
+                        <span className={`flex-1 ${current ? "underline decoration-gold decoration-1 underline-offset-[6px]" : ""}`}>
+                          {item.title}
+                        </span>
                         <span className="meta shrink-0 text-meta">{itemLength(item)}</span>
                       </Link>
                     </li>
