@@ -1,0 +1,134 @@
+# The Engineer Journal
+
+Engineering blog and video course site for Mehdi Ben Hariz ([mehdibenhariz.dev](https://mehdibenhariz.dev/)).
+Next.js App Router, TypeScript and Tailwind CSS. All content lives in `data/` and `public/assets/`; there is no CMS and no database.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # validates all content, then renders every page to static HTML
+```
+
+## Add an article
+
+1. **Add a cover** to `public/assets/articles/`. Use 16:10, ideally 1600 × 1000, as WebP, PNG or JPG.
+2. **Write the text** in `data/articles/my-article.md`. Start at `##`, because the title comes from the JSON.
+3. **Add an entry** to `data/content.json`:
+
+```json
+{
+  "id": "article-my-article",
+  "slug": "my-article",
+  "type": "article",
+  "issueNumber": "08",
+  "title": "My Article",
+  "subtitle": "One line under the title",
+  "excerpt": "Between 40 and 260 characters. Used in lists, search results and share cards.",
+  "category": "Backend",
+  "tags": ["PostgreSQL"],
+  "coverImage": "/assets/articles/my-article-cover.webp",
+  "coverAlt": "What the picture shows",
+  "publishedAt": "2027-01-12",
+  "featured": true,
+  "level": "Production",
+  "readTimeMinutes": 6,
+  "body": "data/articles/my-article.md",
+  "keyTakeaways": ["The one thing to remember"]
+}
+```
+
+Order in the file does not matter, since pages sort by `publishedAt`. The homepage counts, index, topics, search, related reading, sitemap, RSS feed, share image and structured data all update from this entry.
+
+| Field | Allowed values |
+| --- | --- |
+| `category` | `AI & MCP`, `Backend`, `DevOps`, `RAG & LLMs`, `Architecture` |
+| `level` | `Foundations`, `Production`, `Deep Dive` |
+| `featured` | The newest entry set to `true` fills the homepage frame |
+| `posterImage` | Optional 4:5 image for that frame. Without it, the cover is cropped |
+| `updatedAt` | Optional ISO date, shown in the byline and sent to search engines |
+
+### What the Markdown supports
+
+Headings (`##`, `###`), paragraphs, lists, tables, quotes, links, bold, italic and inline code, plus:
+
+````md
+```ts title="src/server.ts"
+// A code block with a file name and a copy button
+```
+
+![Alt text](/assets/articles/diagram.webp "Caption under the diagram")
+
+> [!NOTE] Optional title
+> A callout. Use [!WARNING] for a warning.
+````
+
+If a code block has no colours, add its language to `LANGUAGES` in `lib/highlight.ts`.
+
+`body` can also be an array of blocks written directly in the JSON, with code kept in `codeSnippets`. The entry `idempotency-belongs-in-the-database` is a complete example.
+
+## Add a video course
+
+1. **Add a cover** to `public/assets/courses/` (16:10).
+2. **Add an entry** to `data/content.json`. It has the same shared fields as an article, plus:
+
+```json
+{
+  "type": "course",
+  "duration": "1h 5m",
+  "lessonCount": 2,
+  "videoUrl": "https://www.youtube.com/watch?v=VIDEO_ID_11",
+  "overview": ["One paragraph per string."],
+  "outcomes": ["What a viewer can do afterwards"],
+  "prerequisites": ["What they need first"],
+  "modules": [
+    {
+      "title": "First module",
+      "duration": "35m",
+      "videoUrl": "https://vimeo.com/123456789",
+      "summary": "What this module covers.",
+      "resources": [
+        { "label": "Example code", "url": "https://github.com/…", "kind": "code" }
+      ]
+    },
+    { "title": "Second module", "duration": "30m", "summary": "Plays the course videoUrl." }
+  ]
+}
+```
+
+- `videoUrl` takes a normal YouTube or Vimeo link, any other `https` embed URL, or a file such as `/assets/courses/intro.mp4`.
+- A module without its own `videoUrl` plays the one from the course.
+- `lessonCount` must equal the number of modules, and `duration` must equal their sum.
+- Resource `kind` is `docs`, `code`, `paper` or `download`. For a download, put the file in `public/assets/courses/` and link to it.
+- Viewers' progress is stored in their browser under the module titles, so renaming a module resets it.
+
+## When something is wrong
+
+The build stops and lists every problem with the entry it belongs to:
+
+```text
+data/content.json is not valid (2 problems):
+  - [0] my-article > category: Invalid option: expected one of "AI & MCP"|"Backend"|…
+  - [0] my-article > publishedAt: must be an ISO date, e.g. 2026-11-03
+```
+
+Missing images, missing Markdown files, duplicate slugs and duplicate issue numbers are caught as well.
+
+## Before you publish
+
+- [ ] **Domain.** Set `url` in `data/site.json`, or the `NEXT_PUBLIC_SITE_URL` variable at build time. Canonical links, the sitemap and the feed depend on it.
+- [ ] **Videos.** Both seed courses play a short title card. Replace every `*-slate.mp4` URL, or remove the courses until they are recorded.
+- [ ] **Seed text.** Review the starter articles and their dates, since they are published under your name.
+- [ ] **Portrait.** Replace `public/assets/author/portrait.webp` (4:5) and update `portraitAlt` in `data/site.json`.
+
+## Where things are
+
+```text
+data/site.json          Name, navigation, hero copy, author, audit offer, SEO defaults
+data/content.json       All articles and courses
+data/articles/          Article text in Markdown
+lib/schema.ts           The content rules (Zod)
+lib/content.ts          Loader, cross-checks and queries
+app/globals.css         Colour, type and prose tokens
+components/             UI, grouped by page where it is specific to one
+scripts/                npm run assets redraws missing placeholder art, and never overwrites a file
+```
