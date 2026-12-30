@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import collectionsJson from "@/data/collections.json";
 import contentJson from "@/data/content.json";
-import { collectionHref, itemHref, itemLength, itemMinutes, slugify } from "@/lib/format";
+import { collectionHref, itemHref, itemLength, itemMinutes, moduleHref, moduleSlug, slugify } from "@/lib/format";
 import { markdownToBlocks, plainText } from "@/lib/markdown";
 import {
   CATEGORIES,
@@ -66,6 +66,13 @@ function checkReferences() {
 
     if (item.type === "course") {
       checkAsset(item.slug, item.videoUrl);
+      const slugs = item.modules.map(moduleSlug);
+      for (const [index, value] of slugs.entries()) {
+        if (!value) problems.push(`${item.slug}: module ${index + 1} needs a "slug"`);
+        else if (slugs.indexOf(value) !== index) {
+          problems.push(`${item.slug}: two modules share the address "${value}". Give one a "slug"`);
+        }
+      }
       for (const m of item.modules) {
         checkAsset(item.slug, m.videoUrl);
         for (const r of m.resources) checkAsset(item.slug, r.url);
@@ -249,9 +256,9 @@ export const getOutline = (): OutlineEntry[] => [
         ? getArticleBody(item)
             .headings.filter((h) => h.level === 2)
             .map((h) => ({ label: h.text, href: `${itemHref(item)}#${h.id}` }))
-        : item.modules.map((m, i) => ({
+        : item.modules.map((m) => ({
             label: m.title,
-            href: `${itemHref(item)}#module-${i + 1}`,
+            href: moduleHref(item, m),
           })),
   })),
   ...collections.map((collection): OutlineEntry => ({
@@ -293,3 +300,11 @@ export const toIndexEntry = (item: ContentItem): IndexEntry => ({
   coverImage: item.coverImage,
   coverAlt: item.coverAlt,
 });
+
+export const toSyllabus = (course: Course) =>
+  course.modules.map((module) => ({
+    id: moduleSlug(module),
+    href: moduleHref(course, module),
+    title: module.title,
+    duration: module.duration,
+  }));

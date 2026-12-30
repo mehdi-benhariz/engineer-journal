@@ -91,6 +91,12 @@
     color: var(--bg-void);
   }
 
+  em,
+  .italic,
+  .prose blockquote {
+    font-family: var(--font-newsreader-italic), Georgia, serif;
+  }
+
   button:not(:disabled),
   summary {
     cursor: pointer;
@@ -164,9 +170,9 @@
   animation: reveal 600ms var(--ease-editorial) backwards;
 }
 
+/* Movement only. Fading in from zero would delay the largest paint. */
 @keyframes reveal {
   from {
-    opacity: 0;
     transform: translateY(12px);
   }
 }

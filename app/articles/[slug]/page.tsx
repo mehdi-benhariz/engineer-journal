@@ -78,6 +78,7 @@ export default async function ArticlePage({ params }: Props) {
             alt={article.coverAlt}
             fill
             preload
+            fetchPriority="high"
             sizes="(min-width: 1024px) 500px, 100vw"
             className="object-cover"
           />

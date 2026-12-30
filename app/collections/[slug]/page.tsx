@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: collection.title,
     description: collection.description,
     path: collectionHref(collection),
+    ownImage: true,
   });
 }
 

@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui";
-import { itemHref } from "@/lib/format";
+import { itemHref, moduleHref } from "@/lib/format";
 import type { Course } from "@/lib/schema";
 
 export function CourseShowcase({ courses, headingLevel: H = "h3" }: { courses: Course[]; headingLevel?: "h2" | "h3" }) {
@@ -43,7 +43,7 @@ export function CourseShowcase({ courses, headingLevel: H = "h3" }: { courses: C
               {course.modules.map((module, index) => (
                 <li key={module.title} className="border-b border-rule">
                   <Link
-                    href={`${itemHref(course)}#module-${index + 1}`}
+                    href={moduleHref(course, module)}
                     className="flex min-h-11 items-baseline gap-4 py-2.5 text-lg leading-snug text-ink-2 transition-colors hover:text-gold-bright"
                   >
                     <span className="meta w-6 text-gold">{String(index + 1).padStart(2, "0")}</span>

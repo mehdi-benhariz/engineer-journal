@@ -64,7 +64,7 @@ export function CommandMenu({
   const go = (href: string) => {
     dialog.current?.close();
     const url = new URL(href, window.location.href);
-    // On the same page a native hash change scrolls and notifies the course player.
+    // On the same page a native hash change scrolls to the section.
     if (url.pathname === window.location.pathname && url.hash) window.location.hash = url.hash;
     else router.push(href);
   };

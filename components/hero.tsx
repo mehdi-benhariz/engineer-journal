@@ -75,6 +75,7 @@ function FeatureFrame({ item }: { item: ContentItem }) {
           alt={item.coverAlt}
           fill
           preload
+          fetchPriority="high"
           sizes="(min-width: 1024px) 480px, (min-width: 560px) 500px, 100vw"
           className="object-cover"
         />

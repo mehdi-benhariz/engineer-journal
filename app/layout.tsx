@@ -10,9 +10,16 @@ import "./globals.css";
 const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo" });
 const newsreader = Newsreader({
   subsets: ["latin"],
-  style: ["normal", "italic"],
   axes: ["opsz"],
   variable: "--font-newsreader",
+});
+/** Loaded only on pages that use italics. It is as heavy as the upright face. */
+const newsreaderItalic = Newsreader({
+  subsets: ["latin"],
+  style: "italic",
+  axes: ["opsz"],
+  variable: "--font-newsreader-italic",
+  preload: false,
 });
 const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
@@ -23,6 +30,14 @@ export const metadata: Metadata = {
   applicationName: site.name,
   authors: [{ name: site.author.name, url: site.author.website }],
   creator: site.author.name,
+  // Allows large image, full text and video previews in results and Discover.
+  robots: {
+    index: true,
+    follow: true,
+    "max-image-preview": "large",
+    "max-snippet": -1,
+    "max-video-preview": -1,
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#0b0b0d", colorScheme: "dark" };
@@ -32,7 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${archivo.variable} ${newsreader.variable} ${jetbrains.variable}`}
+      className={`${archivo.variable} ${newsreader.variable} ${newsreaderItalic.variable} ${jetbrains.variable}`}
     >
       <body>
         <a

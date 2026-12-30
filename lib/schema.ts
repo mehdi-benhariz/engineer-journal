@@ -109,6 +109,13 @@ const base = {
   updatedAt: isoDate.optional(),
   featured: z.boolean().default(false),
   level: z.enum(LEVELS),
+  /** Optional wording for search results. Defaults to the title and excerpt. */
+  seo: z
+    .strictObject({
+      title: z.string().min(1).max(60).optional(),
+      description: z.string().min(50).max(160).optional(),
+    })
+    .optional(),
 };
 
 export const articleSchema = z.strictObject({
@@ -135,6 +142,8 @@ const resourceSchema = z.object({
 });
 
 const moduleSchema = z.object({
+  /** Address of the module page. Defaults to the title. */
+  slug: slug.optional(),
   title: z.string().min(1),
   duration,
   /** Leave out to play the course's own videoUrl. */

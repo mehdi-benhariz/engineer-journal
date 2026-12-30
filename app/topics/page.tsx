@@ -8,7 +8,12 @@ import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 const lead =
   "Everything in the journal by subject: AI and MCP, backend, DevOps, retrieval, and the architecture around them.";
 
-export const metadata: Metadata = pageMetadata({ title: "Topics", description: lead, path: "/topics" });
+export const metadata: Metadata = pageMetadata({
+  title: "Topics",
+  description: lead,
+  path: "/topics",
+  index: getTopics().length > 0,
+});
 
 export default function TopicsPage() {
   const topics = getTopics();

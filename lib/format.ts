@@ -1,5 +1,5 @@
 import { durationToMinutes, formatMinutes } from "@/lib/duration";
-import type { ContentItem } from "@/lib/schema";
+import type { ContentItem, CourseModule } from "@/lib/schema";
 
 const long = new Intl.DateTimeFormat("en-GB", {
   day: "2-digit",
@@ -29,6 +29,12 @@ export const collectionHref = (collection: { slug: string }) => `/collections/${
 
 export const itemHref = (item: Pick<ContentItem, "type" | "slug">) =>
   item.type === "article" ? `/articles/${item.slug}` : `/courses/${item.slug}`;
+
+/** Also the key for saved progress, so an explicit slug keeps both stable when a title changes. */
+export const moduleSlug = (module: Pick<CourseModule, "slug" | "title">) => module.slug ?? slugify(module.title);
+
+export const moduleHref = (course: { slug: string }, module: Pick<CourseModule, "slug" | "title">) =>
+  `/courses/${course.slug}/${moduleSlug(module)}`;
 
 export const itemMinutes = (item: ContentItem) =>
   item.type === "article" ? item.readTimeMinutes : durationToMinutes(item.duration);

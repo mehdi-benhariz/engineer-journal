@@ -7,7 +7,12 @@ import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 const lead = "Articles and courses on one subject, grouped like a playlist and put in the order to read them.";
 
-export const metadata: Metadata = pageMetadata({ title: "Collections", description: lead, path: "/collections" });
+export const metadata: Metadata = pageMetadata({
+  title: "Collections",
+  description: lead,
+  path: "/collections",
+  index: getCollections().length > 0,
+});
 
 export default function CollectionsPage() {
   const collections = getCollections();

@@ -4,9 +4,9 @@ import { CollectionQueue } from "@/components/collections";
 import { CoursePlayer } from "@/components/course/course-player";
 import { EntryList } from "@/components/entries";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
-import { getCollectionsOf, getCourse, getCourses, getRelated, toIndexEntry } from "@/lib/content";
+import { getCollectionsOf, getCourse, getCourses, getRelated, toIndexEntry, toSyllabus } from "@/lib/content";
 import { formatDate, itemHref, slugify } from "@/lib/format";
-import { breadcrumbLd, courseLd, itemMetadata, personLd } from "@/lib/seo";
+import { breadcrumbLd, courseLd, courseVideoLd, itemMetadata, personLd } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -32,7 +32,7 @@ export default async function CoursePage({ params }: Props) {
 
   return (
     <article>
-      <JsonLd graph={[courseLd(course), personLd(), breadcrumbLd(trail)]} />
+      <JsonLd graph={[courseLd(course), courseVideoLd(course), personLd(), breadcrumbLd(trail)]} />
 
       <header className="shell pt-8 pb-10 lg:pt-12">
         <Breadcrumbs
@@ -62,10 +62,10 @@ export default async function CoursePage({ params }: Props) {
       <div className="shell pb-16">
         <CoursePlayer
           slug={course.slug}
-          title={course.title}
+          videoUrl={course.videoUrl}
+          videoTitle={course.title}
           cover={course.coverImage}
-          fallbackVideo={course.videoUrl}
-          modules={course.modules}
+          modules={toSyllabus(course)}
         />
       </div>
 

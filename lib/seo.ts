@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import type { Collection } from "@/lib/content";
-import { collectionHref, isoDuration, itemHref } from "@/lib/format";
-import type { Article, ContentItem, Course } from "@/lib/schema";
+import { collectionHref, isoDuration, itemHref, moduleHref } from "@/lib/format";
+import type { Article, ContentItem, Course, CourseModule } from "@/lib/schema";
 import { absoluteUrl, site, siteUrl } from "@/lib/site";
+import { parseVideo } from "@/lib/video";
+
+/** Midnight UTC. Google asks for a time zone in structured data dates. */
+const isoDateTime = (date: string) => `${date}T00:00:00Z`;
 
 const personId = `${site.author.website}#person`;
 
@@ -10,20 +14,30 @@ export function pageMetadata({
   title,
   description,
   path,
+  index = true,
+  ownImage = false,
 }: {
   title: string;
   description: string;
   path: string;
+  /** false keeps an empty page out of search results until it has content. */
+  index?: boolean;
+  /** true when the route has its own opengraph-image file. An image set here would win over it. */
+  ownImage?: boolean;
 }): Metadata {
   return {
     title,
     description,
+    ...(!index && { robots: { index: false, follow: true } }),
     alternates: { canonical: path, types: { "application/rss+xml": "/feed.xml" } },
     openGraph: {
       title,
       description,
       url: path,
       siteName: site.name,
+      ...(!ownImage && {
+        images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.seo.title }],
+      }),
       locale: site.locale,
       type: "website",
     },
@@ -39,9 +53,10 @@ export function pageMetadata({
 
 export function itemMetadata(item: ContentItem): Metadata {
   const meta = pageMetadata({
-    title: item.title,
-    description: item.excerpt,
+    title: item.seo?.title ?? item.title,
+    description: item.seo?.description ?? item.excerpt,
     path: itemHref(item),
+    ownImage: true,
   });
   const shared = {
     ...meta,
@@ -94,8 +109,8 @@ export const articleLd = (article: Article) => ({
   alternativeHeadline: article.subtitle,
   description: article.excerpt,
   image: absoluteUrl(article.coverImage),
-  datePublished: article.publishedAt,
-  dateModified: article.updatedAt ?? article.publishedAt,
+  datePublished: isoDateTime(article.publishedAt),
+  dateModified: isoDateTime(article.updatedAt ?? article.publishedAt),
   author: { "@id": personId },
   publisher: { "@id": personId },
   mainEntityOfPage: absoluteUrl(itemHref(article)),
@@ -111,7 +126,9 @@ export const courseLd = (course: Course) => ({
   description: course.excerpt,
   url: absoluteUrl(itemHref(course)),
   image: absoluteUrl(course.coverImage),
-  datePublished: course.publishedAt,
+  datePublished: isoDateTime(course.publishedAt),
+  isAccessibleForFree: true,
+  offers: { "@type": "Offer", category: "Free", price: 0, priceCurrency: "EUR" },
   educationalLevel: course.level,
   coursePrerequisites: course.prerequisites,
   teaches: course.outcomes,
@@ -120,7 +137,7 @@ export const courseLd = (course: Course) => ({
   provider: { "@id": personId },
   hasCourseInstance: {
     "@type": "CourseInstance",
-    courseMode: "online",
+    courseMode: "Online",
     courseWorkload: isoDuration(course.duration),
     instructor: { "@id": personId },
   },
@@ -128,7 +145,54 @@ export const courseLd = (course: Course) => ({
     "@type": "Syllabus",
     name: m.title,
     description: m.summary,
+    url: absoluteUrl(moduleHref(course, m)),
     timeRequired: isoDuration(m.duration),
+  })),
+});
+
+/** One video on one page. `duration` is left out when it is not known. */
+const videoLd = (course: Course, video: { name: string; description: string; url: string; path: string; duration?: string }) => {
+  const source = parseVideo(video.url);
+  return {
+    "@type": "VideoObject",
+    name: video.name,
+    description: video.description,
+    url: absoluteUrl(video.path),
+    thumbnailUrl: absoluteUrl(course.coverImage),
+    uploadDate: isoDateTime(course.publishedAt),
+    ...(video.duration && { duration: isoDuration(video.duration) }),
+    ...(source.kind === "file"
+      ? { contentUrl: absoluteUrl(source.src) }
+      : { embedUrl: source.src }),
+    inLanguage: "en",
+    author: { "@id": personId },
+  };
+};
+
+export const courseVideoLd = (course: Course) =>
+  videoLd(course, {
+    name: course.title,
+    description: course.excerpt,
+    url: course.videoUrl,
+    path: itemHref(course),
+  });
+
+export const moduleVideoLd = (course: Course, module: CourseModule) =>
+  videoLd(course, {
+    name: `${module.title} (${course.title})`,
+    description: module.summary,
+    url: module.videoUrl ?? course.videoUrl,
+    path: moduleHref(course, module),
+    duration: module.duration,
+  });
+
+/** Google shows course lists from the summary page, once it has three courses. */
+export const courseListLd = (courses: Course[]) => ({
+  "@type": "ItemList",
+  itemListElement: courses.map((course, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    url: absoluteUrl(itemHref(course)),
   })),
 });
 

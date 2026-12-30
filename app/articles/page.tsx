@@ -8,7 +8,12 @@ import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 const lead =
   "Articles on backend architecture, delivery pipelines and running language models in production, newest first.";
 
-export const metadata: Metadata = pageMetadata({ title: "Journal", description: lead, path: "/articles" });
+export const metadata: Metadata = pageMetadata({
+  title: "Journal",
+  description: lead,
+  path: "/articles",
+  index: getArticles().length > 0,
+});
 
 export default function ArticlesPage() {
   const articles = getArticles();

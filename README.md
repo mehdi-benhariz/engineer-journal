@@ -45,7 +45,8 @@ Order in the file does not matter, since pages sort by `publishedAt`. The homepa
 | `level` | `Foundations`, `Production`, `Deep Dive` |
 | `featured` | The newest entry set to `true` fills the homepage frame |
 | `posterImage` | Optional 4:5 image for that frame. Without it, the cover is cropped |
-| `updatedAt` | Optional ISO date, shown in the byline and sent to search engines |
+| `updatedAt` | Optional ISO date, shown in the byline and sent to search engines. Set it when the content really changed |
+| `seo` | Optional `{ "title", "description" }` for search results: up to 60 and 50 to 160 characters. Useful when the excerpt is longer than 160, because Google cuts it |
 
 ### What the Markdown supports
 
@@ -95,11 +96,14 @@ If a code block has no colours, add its language to `LANGUAGES` in `lib/highligh
 }
 ```
 
-- `videoUrl` takes a normal YouTube or Vimeo link, any other `https` embed URL, or a file such as `/assets/courses/intro.mp4`.
-- A module without its own `videoUrl` plays the one from the course.
+- **Videos are hosted elsewhere.** `videoUrl` takes a normal YouTube, Vimeo or Bunny Stream link, or any other `https` embed URL. Keep recordings out of `public/`: they would be stored in git forever and served without adaptive quality. A file such as `/assets/courses/intro.mp4` works, but only suits very short clips.
+- The course `videoUrl` plays on the course page, so use an introduction or trailer there.
+- Every module has its own page at `/courses/<course>/<module>`, with its own title, description and video data for search engines. Write a `summary` that is unique to that module.
+- A module without its own `videoUrl` plays the course video and is left out of the sitemap.
+- A module's address comes from its title. Add `"slug": "first-module"` to keep the address when you reword the title later.
 - `lessonCount` must equal the number of modules, and `duration` must equal their sum.
 - Resource `kind` is `docs`, `code`, `paper` or `download`. For a download, put the file in `public/assets/courses/` and link to it.
-- Viewers' progress is stored in their browser under the module titles, so renaming a module resets it.
+- Viewers' progress is stored in their browser under the module address.
 
 ## Group entries into a collection
 
@@ -138,7 +142,8 @@ Missing images, missing Markdown files, duplicate slugs and duplicate issue numb
 
 ## Before you publish
 
-- [ ] **Domain.** Set `url` in `data/site.json`, or the `NEXT_PUBLIC_SITE_URL` variable at build time. Canonical links, the sitemap and the feed depend on it.
+- [ ] **Domain.** On Netlify, canonical links, the sitemap and the feed use the site's main address automatically. Add the custom domain under Domain management, then redeploy. Elsewhere, set `NEXT_PUBLIC_SITE_URL` at build time, or `url` in `data/site.json`.
+- [ ] **Search engines.** Add the domain to Google Search Console and Bing Webmaster Tools, and submit `/sitemap.xml`.
 - [ ] **Portrait.** Replace `public/assets/author/portrait.webp` (4:5) and update `portraitAlt` in `data/site.json`.
 
 ## Where things are
