@@ -115,7 +115,7 @@ Set `"comingSoon": true` on the course, a module or a resource. It is listed as 
 - On the course, the flag covers the course video and every lesson without its own `videoUrl`.
 - A course stays out of the RSS feed until one lesson can be watched. Set `publishedAt` to that day.
 
-To release Demo to Production:
+To release the Forward Deployed Engineer Course (Demo to Production):
 
 1. **Lesson 0 and the course video:** once the video is public on YouTube, remove `comingSoon` from the course.
 2. **Lessons 1 to 10:** add the lesson's `videoUrl` and remove its `comingSoon`.

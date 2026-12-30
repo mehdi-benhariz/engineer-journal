@@ -217,9 +217,9 @@
     "slug": "demo-to-production",
     "type": "course",
     "issueNumber": "08",
-    "title": "Demo to Production",
-    "subtitle": "A forward deployed engineer course: build an AI integration that survives real users",
-    "excerpt": "A free forward deployed engineer course. Take one AI assistant from a laptop demo to a deployed, tested and monitored system, in an introduction and 10 lessons of under five minutes each.",
+    "title": "Forward Deployed Engineer Course",
+    "subtitle": "Demo to Production: build an AI integration that survives real users",
+    "excerpt": "A free forward deployed engineer course in 11 short videos. Take one AI assistant from a customer's vague request to a deployed system: clean the data, show sources, connect MCP tools, test it, block an attack and roll back a bad release.",
     "category": "AI & MCP",
     "tags": [
       "Forward Deployed Engineering",
@@ -228,14 +228,14 @@
       "Python",
       "Docker"
     ],
-    "coverImage": "/assets/courses/demo-to-production-cover.webp",
-    "coverAlt": "A chat window torn in two, with an outlined upper half and a solid gold lower half",
+    "coverImage": "/assets/courses/forward-deployed-engineer-course-cover.webp",
+    "coverAlt": "Title card reading Forward Deployed Engineer, beside an engineer stepping from outside a customer's building to a desk inside it",
     "publishedAt": "2026-12-30",
     "featured": false,
     "level": "Production",
     "seo": {
       "title": "Free Forward Deployed Engineer Course: Demo to Production",
-      "description": "Free forward deployed engineer (FDE) course: take one AI assistant from laptop demo to production, from customer scoping to MCP tools, evals and handover."
+      "description": "Free forward deployed engineer (FDE) course: 11 short videos that take one AI assistant from a vague customer request to a tested, deployed system."
     },
     "videoUrl": "https://www.youtube.com/watch?v=nXPtvTynA9g",
     "comingSoon": true,
@@ -243,10 +243,10 @@
     "lessonCount": 11,
     "firstLessonNumber": 0,
     "overview": [
-      "Most AI demos break when they meet real data, real users and a security review. The model is rarely the problem. The work is in everything around it, and that is what this course covers.",
-      "That is the work of a forward deployed engineer (FDE): someone who builds inside a customer's own systems and stays until the thing works. The course follows the same path, from a vague customer request to a system you can hand over. It can't promise you a job, but it gives you a project worth showing.",
-      "You build one project from start to finish: an internal support assistant for Harbor & Pine, a fictional furniture shop. It finds the right policy, checks an order and drafts a reply, and a person approves every reply before it is sent.",
-      "Each lesson teaches one skill and fixes a weakness the previous one left visible. The example data is made up, and the narration is an AI-generated voice."
+      "A forward deployed engineer (FDE) builds inside a customer's own systems and stays until the thing works. This free course teaches that work through one project: taking an AI assistant from a laptop demo to a system that is deployed, tested and monitored.",
+      "It starts where a real engagement does, with a customer who says \"we need a chatbot\". You find the problem behind the request, clean the messy data, make answers show their sources and connect tools with MCP. Then you write 40 tests, block a prompt injection, roll back a bad release and find out why the app got slow.",
+      "You finish with a working system, a test report, a runbook and a one-page case study. The course can't promise you a job, but it gives you a project worth showing.",
+      "The customer, Harbor & Pine, is a fictional furniture shop, and its data is made up. The narration is an AI-generated voice."
     ],
     "outcomes": [
       "Turn \"we need a chatbot\" into a problem you can measure",
