@@ -1,6 +1,6 @@
 import { ArrowRight, ListVideo } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
+import { ThemedImage } from "@/components/themed-image";
 import type { Collection } from "@/lib/content";
 import { collectionHref, formatTotal, itemHref, itemLength, plural } from "@/lib/format";
 import type { ContentItem } from "@/lib/schema";
@@ -24,7 +24,7 @@ export function CollectionGrid({
             <div aria-hidden className="mx-6 h-2 rounded-t-md border border-b-0 border-rule bg-surface" />
             <div aria-hidden className="mx-3 h-2 rounded-t-md border border-b-0 border-rule-strong bg-elevated" />
             <div className="relative aspect-16/10 overflow-hidden rounded-md border border-rule-strong transition-colors duration-200 group-hover:border-gold">
-              <Image
+              <ThemedImage
                 src={collection.coverImage}
                 alt=""
                 fill
@@ -57,7 +57,7 @@ export function CollectionItems({ items }: { items: ContentItem[] }) {
           >
             <span className="meta pt-1 text-sm text-gold sm:pl-2">{number(index)}</span>
             <div className="relative aspect-16/10 overflow-hidden rounded-sm border border-rule-strong">
-              <Image src={item.coverImage} alt="" fill sizes="(min-width: 640px) 176px, 96px" className="object-cover" />
+              <ThemedImage src={item.coverImage} alt="" fill sizes="(min-width: 640px) 176px, 96px" className="object-cover" />
             </div>
             <div>
               <h2 className="headline text-xl transition-colors duration-150 group-hover:text-gold-bright sm:text-2xl">

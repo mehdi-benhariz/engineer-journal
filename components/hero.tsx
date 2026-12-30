@@ -1,6 +1,6 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
+import { ThemedImage } from "@/components/themed-image";
 import { ButtonLink, Kicker } from "@/components/ui";
 import { getArticles, getFeatured, getStats } from "@/lib/content";
 import { formatMonth, itemHref, itemLength } from "@/lib/format";
@@ -70,7 +70,7 @@ function FeatureFrame({ item }: { item: ContentItem }) {
         href={itemHref(item)}
         className="group relative mx-auto block aspect-4/5 w-full max-w-[500px] overflow-hidden rounded-lg border border-rule-strong transition-colors duration-200 hover:border-gold lg:mr-0"
       >
-        <Image
+        <ThemedImage
           src={item.posterImage ?? item.coverImage}
           alt={(item.posterImage && item.posterAlt) || item.coverAlt}
           fill
@@ -79,8 +79,8 @@ function FeatureFrame({ item }: { item: ContentItem }) {
           sizes="(min-width: 1024px) 480px, (min-width: 560px) 500px, 100vw"
           className="object-cover"
         />
-        <div aria-hidden className="absolute inset-0 bg-[linear-gradient(to_top,rgba(11,11,13,0.72),transparent_42%)]" />
-        <p className="meta absolute top-0 right-6 bg-gold px-4 pt-4 pb-2.5 text-center leading-tight font-medium text-void">
+        <div aria-hidden className="absolute inset-0 bg-[linear-gradient(to_top,var(--bg-cover),transparent_42%)]" />
+        <p className="meta absolute top-0 right-6 bg-brass px-4 pt-4 pb-2.5 text-center leading-tight font-medium text-on-brass">
           NO. {item.issueNumber}
           <br />
           {formatMonth(item.publishedAt).toUpperCase()}

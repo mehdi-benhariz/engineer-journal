@@ -1,29 +1,60 @@
 @import "tailwindcss";
 
+/* Follows data-theme when the reader has picked a theme, and the system setting otherwise. */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme]), :root:not([data-theme]) *) {
+      @slot;
+    }
+  }
+}
+
+/* Every colour is light-dark(light, dark). The color-scheme below picks the side. */
 :root {
   /* Surfaces */
-  --bg-void: #0b0b0d;
-  --bg-surface: #121216;
-  --bg-elevated: #18181d;
+  --bg-void: light-dark(#ffffff, #0b0b0d);
+  --bg-surface: light-dark(#f7f6f4, #121216);
+  --bg-elevated: light-dark(#eeece8, #18181d);
+  /* Matches the background painted into the cover images. */
+  --bg-cover: light-dark(#f7f6f4, #101013);
+  --bg-backdrop: light-dark(rgba(22, 21, 26, 0.42), rgba(5, 5, 6, 0.78));
 
   /* Rules */
-  --border-rule: #242329;
-  --border-strong: #3a3740;
-  --border-gold: rgba(201, 168, 92, 0.32);
+  --border-rule: light-dark(#e5e2dc, #242329);
+  --border-strong: light-dark(#cbc6bc, #3a3740);
+  --border-gold: light-dark(rgba(125, 95, 28, 0.38), rgba(201, 168, 92, 0.32));
 
   /* Ink */
-  --ink-primary: #f4f1ea;
-  --ink-secondary: #b5b0a6;
-  /* 5.9:1 on void. Use this for small captions and metadata. */
-  --ink-meta: #948e83;
-  /* 4.3:1 on void, below AA for small text. Decorative marks only. */
-  --ink-muted: #7a756c;
+  --ink-primary: light-dark(#16151a, #f4f1ea);
+  --ink-prose: light-dark(#2e2b30, #d9d5cc);
+  --ink-secondary: light-dark(#4d4942, #b5b0a6);
+  /* At least 4.5:1 on every surface. Use this for small captions and metadata. */
+  --ink-meta: light-dark(#66615a, #948e83);
+  /* Below AA for small text. Decorative marks only. */
+  --ink-muted: light-dark(#8a857b, #7a756c);
 
-  /* Brushed gold */
-  --gold-primary: #c9a85c;
-  --gold-bright: #e2c98a;
-  --gold-deep: #9b7b38;
+  /* Gold for text, icons and thin lines. Darker on white, where brushed gold is too faint. */
+  --gold-primary: light-dark(#7d5f1c, #c9a85c);
+  /* Hover: one step further from the background. */
+  --gold-bright: light-dark(#5a430f, #e2c98a);
 
+  /* Brushed gold as a fill, with dark text on it. The same in both themes. */
+  --brass: #c9a85c;
+  --brass-bright: #e2c98a;
+  --brass-deep: #9b7b38;
+  --on-brass: #0b0b0d;
+
+  color-scheme: light dark;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
   color-scheme: dark;
 }
 
@@ -31,6 +62,7 @@
   --color-void: var(--bg-void);
   --color-surface: var(--bg-surface);
   --color-elevated: var(--bg-elevated);
+  --color-cover: var(--bg-cover);
   --color-rule: var(--border-rule);
   --color-rule-strong: var(--border-strong);
   --color-rule-gold: var(--border-gold);
@@ -40,7 +72,10 @@
   --color-muted: var(--ink-muted);
   --color-gold: var(--gold-primary);
   --color-gold-bright: var(--gold-bright);
-  --color-gold-deep: var(--gold-deep);
+  --color-brass: var(--brass);
+  --color-brass-bright: var(--brass-bright);
+  --color-brass-deep: var(--brass-deep);
+  --color-on-brass: var(--on-brass);
 
   --font-display: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
   --font-serif: var(--font-newsreader), Georgia, serif;
@@ -87,8 +122,8 @@
   }
 
   ::selection {
-    background: var(--gold-primary);
-    color: var(--bg-void);
+    background: var(--brass);
+    color: var(--on-brass);
   }
 
   em,
@@ -184,7 +219,7 @@
 .prose {
   font-size: 1.1875rem;
   line-height: 1.7;
-  color: #d9d5cc;
+  color: var(--ink-prose);
 }
 
 .prose > * {
@@ -287,8 +322,10 @@
   overflow-wrap: anywhere;
 }
 
-.shiki {
-  background: transparent !important;
+.shiki,
+.shiki span {
+  color: light-dark(var(--shiki-light), var(--shiki-dark));
+  font-style: var(--shiki-dark-font-style, normal);
 }
 
 /* Show === and => as typed. */
@@ -304,7 +341,7 @@
 }
 
 dialog::backdrop {
-  background: rgba(5, 5, 6, 0.78);
+  background: var(--bg-backdrop);
 }
 
 @media print {

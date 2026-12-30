@@ -1,6 +1,7 @@
 /**
- * Draws the charts and diagrams used inside articles as 1600x760 WebP files.
- * Run with: node scripts/generate-article-figures.mjs
+ * Draws the charts and diagrams used inside articles as 1600x760 WebP files,
+ * once for the dark theme and once for the light theme (-light.webp).
+ * Run with: node scripts/generate-article-figures.mjs, then npm run assets:light
  *
  * The numbers are copied from the articles. Change both together.
  */
@@ -21,7 +22,12 @@ process.env.FONTCONFIG_FILE = fontConfig;
 process.env.PANGOCAIRO_BACKEND = "fontconfig";
 const { default: sharp } = await import("sharp");
 
-const C = { bg: "#121216", box: "#18181d", rule: "#3a3740", grid: "#242329", ink: "#f4f1ea", ink2: "#b5b0a6", mute: "#7d786f", gold: "#c9a85c", void: "#0b0b0d" };
+const THEMES = {
+  "": { bg: "#121216", box: "#18181d", rule: "#3a3740", grid: "#242329", ink: "#f4f1ea", ink2: "#b5b0a6", mute: "#7d786f", gold: "#c9a85c", goldText: "#c9a85c", void: "#0b0b0d" },
+  "-light": { bg: "#f7f6f4", box: "#ffffff", rule: "#cbc6bc", grid: "#e5e2dc", ink: "#16151a", ink2: "#4d4942", mute: "#a39d91", gold: "#c9a85c", goldText: "#7d5f1c", void: "#0b0b0d" },
+};
+/** The palette being drawn. The loop at the end of the file switches it. */
+let C = THEMES[""];
 const LEFT = 64;
 const RIGHT = 1536;
 
@@ -63,7 +69,7 @@ const figures = {
       const x = LEFT + i * step;
       const last = i === 4;
       b += box(x, 170, w, 350, last ? C.gold : C.rule);
-      b += text(x + 22, 226, i + 1, 34, { mono: true, fill: C.gold });
+      b += text(x + 22, 226, i + 1, 34, { mono: true, fill: C.goldText });
       b += lines(x + 22, 288, name, 34);
       b += lines(x + 22, 400, note, 25, { mono: true, fill: C.ink2 });
       if (!last) b += line(`M${x + w} 345H${x + step - 12}`, C.gold, 3) + arrow(x + step - 2, 345);
@@ -164,7 +170,7 @@ const figures = {
         b += text(x + k * 120 + 56, 214, n, 28, { mono: true, anchor: "middle", fill: last ? C.void : C.ink2 });
       }
       b += box(x, 256, 352, 420, last ? C.gold : C.rule);
-      b += mono(x + 26, 310, when, { fill: C.gold }) + lines(x + 26, 372, name, 36) + lines(x + 26, 494, note, 26, { mono: true, fill: C.ink2 });
+      b += mono(x + 26, 310, when, { fill: C.goldText }) + lines(x + 26, 372, name, 36) + lines(x + 26, 494, note, 26, { mono: true, fill: C.ink2 });
     });
     return figure("A 12-week plan to become an FDE", "For engineers who already write code at work", b);
   },
@@ -217,7 +223,7 @@ const figures = {
       b += line(`M730 ${y + 50}H1000`, C.gold, 3) + arrow(1012, y + 50);
       b += box(1014, y, 522, 100) + text(1042, y + 46, name, 32) + mono(1042, y + 80, note);
     });
-    b += text(1014, 218, "Servers", 38) + mono(1014, 258, "Programs that offer tools and data") + mono(872, 300, "MCP", { anchor: "middle", fill: C.gold });
+    b += text(1014, 218, "Servers", 38) + mono(1014, 258, "Programs that offer tools and data") + mono(872, 300, "MCP", { anchor: "middle", fill: C.goldText });
     return figure("How the parts of MCP connect", "The host creates one client for each server", b);
   },
 
@@ -230,7 +236,7 @@ const figures = {
     let b = "";
     cols.forEach(([name, what, examples, who], i) => {
       const x = LEFT + i * 498;
-      b += box(x, 164, 476, 520) + text(x + 32, 236, name, 44) + mono(x + 32, 280, what, { fill: C.gold });
+      b += box(x, 164, 476, 520) + text(x + 32, 236, name, 44) + mono(x + 32, 280, what, { fill: C.goldText });
       b += lines(x + 32, 366, examples, 30, { fill: C.ink2 });
       b += box(x + 24, 570, 428, 88, C.gold, C.bg) + text(x + 48, 625, who, 32);
     });
@@ -276,11 +282,11 @@ const figures = {
     steps.forEach(([name, note], i) => {
       const x = LEFT + i * 302;
       const own = i === 3;
-      b += box(x, 190, 264, 400, own ? C.gold : C.rule) + text(x + 22, 248, i + 1, 34, { mono: true, fill: C.gold });
+      b += box(x, 190, 264, 400, own ? C.gold : C.rule) + text(x + 22, 248, i + 1, 34, { mono: true, fill: C.goldText });
       b += lines(x + 22, 316, name, 34) + lines(x + 22, 440, note, 25, { mono: true, fill: C.ink2 });
       if (i < 4) b += line(`M${x + 264} 390H${x + 290}`, C.gold, 3) + arrow(x + 301, 390);
     });
-    b += mono(LEFT + 3 * 302 + 132, 640, "The part you write", { anchor: "middle", fill: C.gold });
+    b += mono(LEFT + 3 * 302 + 132, 640, "The part you write", { anchor: "middle", fill: C.goldText });
     return figure("One tool call, step by step", "Only step four is your code. The kit handles the messages", b);
   },
 
@@ -305,10 +311,10 @@ const figures = {
   "mcp-connector-routes"() {
     const cell = (x, y, name, note, stroke) => box(x, y, 420, 130, stroke) + text(x + 28, y + 58, name, 34) + mono(x + 28, y + 98, note);
     const link = (x, y) => line(`M${x} ${y}H${x + 94}`, C.gold, 3) + arrow(x + 105, y);
-    let b = text(LEFT, 196, "Remote connector", 34, { fill: C.gold }) + mono(RIGHT, 196, "Needs a public HTTPS address", { anchor: "end" });
+    let b = text(LEFT, 196, "Remote connector", 34, { fill: C.goldText }) + mono(RIGHT, 196, "Needs a public HTTPS address", { anchor: "end" });
     b += cell(LEFT, 224, "Claude", "Web, desktop, phone") + link(484, 289) + cell(590, 224, "Anthropic's cloud", "Makes the connection", C.gold) + link(1010, 289) + cell(1116, 224, "Remote server", "Notion, GitHub, yours");
     b += line(`M${LEFT} 412H${RIGHT}`, C.grid);
-    b += text(LEFT, 476, "Local server", 34, { fill: C.gold }) + mono(RIGHT, 476, "Works without a public address", { anchor: "end" });
+    b += text(LEFT, 476, "Local server", 34, { fill: C.goldText }) + mono(RIGHT, 476, "Works without a public address", { anchor: "end" });
     b += box(LEFT, 504, 1472, 190, C.rule, C.bg) + cell(94, 534, "Claude Desktop", "Or Claude Code") + link(514, 599) + cell(620, 534, "Local server", "Started by the app") + link(1040, 599);
     b += box(1146, 534, 360, 130) + text(1174, 592, "Your files", 34) + mono(1174, 632, "Same computer");
     return figure("Two ways to connect Claude to MCP", "The difference is where the connection starts", b);
@@ -348,7 +354,7 @@ const figures = {
       ["Too much access", "One key opens everything", "Small, read-only key"],
       ["Vulnerable code", "An honest server with a bug", "Update, isolate, limit folders"],
     ];
-    let b = mono(LEFT, 174, "Risk", { fill: C.gold }) + mono(430, 174, "What happens", { fill: C.gold }) + mono(1050, 174, "What helps most", { fill: C.gold });
+    let b = mono(LEFT, 174, "Risk", { fill: C.goldText }) + mono(430, 174, "What happens", { fill: C.goldText }) + mono(1050, 174, "What helps most", { fill: C.goldText });
     rows.forEach(([risk, what, help], i) => {
       const y = 200 + i * 100;
       b += line(`M${LEFT} ${y}H${RIGHT}`, C.rule) + text(LEFT, y + 62, risk, 32) + mono(430, y + 60, what) + mono(1050, y + 60, help, { fill: C.ink });
@@ -372,7 +378,10 @@ const figures = {
   },
 };
 
-for (const [name, draw] of Object.entries(figures)) {
-  await sharp(Buffer.from(draw())).webp({ quality: 90 }).toFile(path.join(OUT, `${name}.webp`));
-  console.log(`wrote  ${name}.webp`);
+for (const [suffix, palette] of Object.entries(THEMES)) {
+  C = palette;
+  for (const [name, draw] of Object.entries(figures)) {
+    await sharp(Buffer.from(draw())).webp({ quality: 90 }).toFile(path.join(OUT, `${name}${suffix}.webp`));
+    console.log(`wrote  ${name}${suffix}.webp`);
+  }
 }

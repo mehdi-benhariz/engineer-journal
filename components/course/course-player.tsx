@@ -1,9 +1,9 @@
 "use client";
 
 import { Check, Play } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import { useState, useSyncExternalStore, type ReactNode } from "react";
+import { ThemedImage } from "@/components/themed-image";
 import { ButtonLink } from "@/components/ui";
 import { parseVideo } from "@/lib/video";
 
@@ -98,7 +98,7 @@ export function CoursePlayer({
               className={`label inline-flex min-h-12 items-center gap-2.5 rounded-sm px-6 transition-colors ${
                 isWatched
                   ? "border border-rule-strong text-ink hover:border-gold"
-                  : "bg-gold text-void hover:bg-gold-bright active:bg-gold-deep"
+                  : "bg-brass text-on-brass hover:bg-brass-bright active:bg-brass-deep"
               }`}
             >
               <Check aria-hidden size={16} strokeWidth={1.5} />
@@ -181,7 +181,7 @@ const COVER_SIZES = "(min-width: 1024px) 800px, 100vw";
 function ComingSoonFrame({ cover }: { cover: string }) {
   return (
     <div className={FRAME}>
-      <Image src={cover} alt="" fill preload fetchPriority="high" sizes={COVER_SIZES} className="object-cover opacity-70" />
+      <ThemedImage src={cover} alt="" fill preload fetchPriority="high" sizes={COVER_SIZES} className="object-cover opacity-70" />
       <p className="meta absolute bottom-5 left-5 rounded-sm bg-void px-2.5 py-1 text-ink-2">Video coming soon</p>
     </div>
   );
@@ -214,8 +214,8 @@ function VideoFrame({
           aria-label={`Play ${title}. Loads from ${source.provider}`}
           className="group absolute inset-0 focus-visible:-outline-offset-4"
         >
-          <Image src={cover} alt="" fill preload fetchPriority="high" sizes={COVER_SIZES} className="object-cover opacity-70" />
-          <span className="absolute bottom-5 left-5 grid size-16 place-items-center rounded-sm bg-gold text-void transition-colors group-hover:bg-gold-bright">
+          <ThemedImage src={cover} alt="" fill preload fetchPriority="high" sizes={COVER_SIZES} className="object-cover opacity-70" />
+          <span className="absolute bottom-5 left-5 grid size-16 place-items-center rounded-sm bg-brass text-on-brass transition-colors group-hover:bg-brass-bright">
             <Play aria-hidden size={24} strokeWidth={1.5} />
           </span>
           <span className="meta absolute bottom-5 left-25 rounded-sm bg-void px-2.5 py-1 text-ink-2">

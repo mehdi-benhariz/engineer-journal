@@ -11,7 +11,7 @@ export function Kicker({ children }: { children: ReactNode }) {
 }
 
 const buttonStyles = {
-  solid: "bg-gold text-void hover:bg-gold-bright active:bg-gold-deep",
+  solid: "bg-brass text-on-brass hover:bg-brass-bright active:bg-brass-deep",
   outline: "border border-rule-strong text-ink hover:border-gold hover:text-gold-bright",
 };
 

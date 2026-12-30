@@ -1,8 +1,8 @@
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { CollectionItems } from "@/components/collections";
+import { ThemedImage } from "@/components/themed-image";
 import { Breadcrumbs, ButtonLink, JsonLd } from "@/components/ui";
 import { getCollection, getCollections } from "@/lib/content";
 import { collectionHref, formatTotal, itemHref, plural } from "@/lib/format";
@@ -42,7 +42,7 @@ export default async function CollectionPage({ params }: Props) {
         <header className="lg:sticky lg:top-10 lg:col-span-4 lg:self-start">
           <Breadcrumbs trail={[trail[1]]} />
           <div className="relative mt-5 aspect-16/10 overflow-hidden rounded-md border border-rule-strong">
-            <Image src={coverImage} alt={coverAlt} fill preload fetchPriority="high" sizes="(min-width: 1024px) 390px, 100vw" className="object-cover" />
+            <ThemedImage src={coverImage} alt={coverAlt} fill preload fetchPriority="high" sizes="(min-width: 1024px) 390px, 100vw" className="object-cover" />
           </div>
           <h1 className="headline mt-6 text-[2.75rem] sm:text-5xl">{title}</h1>
           <p className="mt-5 text-xl leading-normal text-ink-2">{description}</p>

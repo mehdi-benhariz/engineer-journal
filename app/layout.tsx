@@ -4,6 +4,7 @@ import { Analytics } from "@/components/analytics";
 import { Footer } from "@/components/footer";
 import { Masthead } from "@/components/masthead";
 import { ReadingProgress } from "@/components/reading-progress";
+import { ThemeScript } from "@/components/theme-toggle";
 import { site, siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -40,19 +41,28 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { themeColor: "#0b0b0d", colorScheme: "dark" };
+export const viewport: Viewport = {
+  colorScheme: "light dark",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b0b0d" },
+  ],
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
       data-scroll-behavior="smooth"
+      // ThemeScript sets data-theme before React hydrates.
+      suppressHydrationWarning
       className={`${archivo.variable} ${newsreader.variable} ${newsreaderItalic.variable} ${jetbrains.variable}`}
     >
       <body>
+        <ThemeScript />
         <a
           href="#content"
-          className="label fixed top-3 left-3 z-50 -translate-y-20 rounded-sm bg-gold px-5 py-3 text-void focus:translate-y-0"
+          className="label fixed top-3 left-3 z-50 -translate-y-20 rounded-sm bg-brass px-5 py-3 text-on-brass focus:translate-y-0"
         >
           Skip to content
         </a>

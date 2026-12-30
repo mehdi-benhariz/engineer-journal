@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
+import { ThemedImage } from "@/components/themed-image";
 import { ButtonLink } from "@/components/ui";
 import { itemHref, itemLength, lessonNumber, lessonVideo, moduleHref } from "@/lib/format";
 import type { Course } from "@/lib/schema";
@@ -17,7 +17,7 @@ export function CourseShowcase({ courses, headingLevel: H = "h3" }: { courses: C
               aria-hidden
               className="relative block aspect-16/10 overflow-hidden rounded-md border border-rule-strong transition-colors duration-200 hover:border-gold"
             >
-              <Image
+              <ThemedImage
                 src={course.coverImage}
                 alt=""
                 fill

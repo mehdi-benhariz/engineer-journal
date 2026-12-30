@@ -1,6 +1,6 @@
-import Image from "next/image";
 import { CopyButton } from "@/components/article/copy-button";
 import { Inline } from "@/components/article/inline";
+import { ThemedImage } from "@/components/themed-image";
 import type { RenderBlock } from "@/lib/content";
 import { highlight } from "@/lib/highlight";
 
@@ -55,7 +55,7 @@ function BlockView({ block }: { block: RenderBlock }) {
             className="no-scrollbar overflow-x-auto rounded-md border border-rule"
             {...(!isArt && { tabIndex: 0, role: "group", "aria-label": "Diagram" })}
           >
-            <Image
+            <ThemedImage
               src={block.src}
               alt={block.alt}
               width={1600}

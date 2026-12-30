@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
+import { ThemedImage } from "@/components/themed-image";
 import type { IndexEntry } from "@/lib/content";
 
 const kind = (entry: IndexEntry) =>
@@ -54,7 +54,7 @@ export function EntryGrid({ entries, headingLevel: H = "h3" }: { entries: IndexE
             className="group flex h-full flex-col overflow-hidden rounded-md border border-rule bg-surface transition-colors duration-200 hover:border-rule-gold"
           >
             <div className="relative aspect-16/10 border-b border-rule">
-              <Image
+              <ThemedImage
                 src={entry.coverImage}
                 alt={entry.coverAlt}
                 fill

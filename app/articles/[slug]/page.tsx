@@ -6,6 +6,7 @@ import { ArticleBody } from "@/components/article/article-body";
 import { Toc } from "@/components/article/toc";
 import { CollectionQueue } from "@/components/collections";
 import { EntryList } from "@/components/entries";
+import { ThemedImage } from "@/components/themed-image";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
 import { getArticle, getArticleBody, getArticles, getCollectionsOf, getNeighbours, getRelated, toIndexEntry } from "@/lib/content";
 import { formatDate, itemHref, slugify } from "@/lib/format";
@@ -41,10 +42,10 @@ export default async function ArticlePage({ params }: Props) {
       <JsonLd graph={[articleLd(article), personLd(), breadcrumbLd(trail)]} />
 
       {/* Banner: the cover fades into the background, so the title stays readable over any artwork. */}
-      <header className="relative mb-8 overflow-hidden border-b border-rule-strong bg-[#101013] lg:mb-12">
+      <header className="relative mb-8 overflow-hidden border-b border-rule-strong bg-cover lg:mb-12">
         <div className="relative mx-auto max-w-[1600px]">
           <div className="relative aspect-16/10 mask-b-from-50% mask-b-to-100% lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[62%] lg:mask-b-from-100% lg:mask-l-from-40% lg:mask-l-to-78% min-[1600px]:mask-r-from-85%">
-            <Image
+            <ThemedImage
               src={article.coverImage}
               alt={article.coverAlt}
               fill
@@ -87,7 +88,7 @@ export default async function ArticlePage({ params }: Props) {
               </div>
             </div>
           </div>
-          <p className="meta absolute top-0 right-4 bg-gold px-3 pt-3 pb-2 font-medium text-void sm:right-6 lg:right-8">
+          <p className="meta absolute top-0 right-4 bg-brass px-3 pt-3 pb-2 font-medium text-on-brass sm:right-6 lg:right-8">
             NO. {article.issueNumber}
           </p>
         </div>

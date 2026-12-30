@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "assets": "node scripts/generate-assets.mjs",
+    "assets:light": "node scripts/generate-light-images.mjs",
     "typecheck": "tsc --noEmit",
     "prose": "vale data/articles",
     "prose:setup": "vale sync"
