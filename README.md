@@ -65,7 +65,7 @@ Headings (`##`, `###`), paragraphs, lists, tables, quotes, links, bold, italic a
 
 Images are 1600×760. Charts and diagrams go in `public/assets/articles/` and scroll sideways on phones, so their labels stay readable. Drawings without labels go in `public/assets/art/` and shrink to fit.
 
-**Light and dark.** The site follows the reader's system setting, and the button in the header overrides it. An image can have a light version beside it, named `my-image-light.webp`. For a drawing in ink and gold on near-black, make one with:
+**Light and dark.** The site follows the reader's system setting, and the button in the header overrides it. An image can have a light version beside it, named `my-image-light.webp`. For a drawing on near-black, this command swaps the background for paper:
 
 ```bash
 npm run assets:light -- public/assets/art/my-image.webp
