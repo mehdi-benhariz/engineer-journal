@@ -63,6 +63,8 @@ Headings (`##`, `###`), paragraphs, lists, tables, quotes, links, bold, italic a
 > A callout. Use [!WARNING] for a warning.
 ````
 
+Images are 1600×760. Charts and diagrams go in `public/assets/articles/` and scroll sideways on phones, so their labels stay readable. Drawings without labels go in `public/assets/art/` and shrink to fit.
+
 If a code block has no colours, add its language to `LANGUAGES` in `lib/highlight.ts`.
 
 `body` can also be an array of blocks written directly in the JSON, with code kept in `codeSnippets`. See `blockSchema` in `lib/schema.ts` for every block type.
@@ -137,7 +139,7 @@ A collection is a playlist of articles and courses. Add one to `data/collections
 - `match` adds every entry that has **any** of the topics or tags, oldest first. New entries join on their own.
 - Use either one or both. With both, the hand-picked entries come first.
 - An entry can be in several collections. Its page shows its position in each one, and what comes next.
-- The card uses the cover of the first entry.
+- `coverImage` and `coverAlt` give the collection its own 16:10 artwork. Without them, it uses the cover of the first entry.
 - A collection with no entries stays hidden, so check the spelling of a tag if one does not appear.
 
 ## When something is wrong

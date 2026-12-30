@@ -2,6 +2,8 @@ A forward deployed engineer (FDE) is a software engineer who works inside a cust
 
 The title comes from Palantir. AI companies have since adopted it, because buying a model is easy and putting one into production isn't.
 
+![Engraved drawing of a small workshop joined by a stone bridge to a factory, with a gold ribbon running to a workbench inside](/assets/art/what-is-a-forward-deployed-engineer.webp "The workbench moves to where the problem is.")
+
 ## What does a forward deployed engineer do?
 
 An FDE takes one customer from a vague problem to software in daily use. OpenAI's [FDE posting](https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688) lists the stages: "discovery, technical scoping, system design, build, and production rollout."

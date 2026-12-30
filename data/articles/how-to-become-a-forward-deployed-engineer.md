@@ -1,5 +1,7 @@
 To become a forward deployed engineer (FDE), get good at three things: shipping production code, working with unclear requirements and explaining technical choices to people who aren't engineers. Then show proof of all three in one project. OpenAI, Anthropic, and Databricks usually ask for four or more years of experience. Palantir and Databricks also advertise new graduate roles.
 
+![Engraved drawing of a half-built wooden bridge between two cliffs, with a gold ribbon stretching to a doorway on the far side](/assets/art/how-to-become-a-forward-deployed-engineer.webp "Start building from the side you already stand on.")
+
 ## What skills do you need?
 
 We read [155 FDE engineering postings](/articles/forward-deployed-engineer-jobs) from public job boards. Python appears in 83% of them, JavaScript or TypeScript in 71%, and communication in 76%.

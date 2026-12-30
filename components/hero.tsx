@@ -72,7 +72,7 @@ function FeatureFrame({ item }: { item: ContentItem }) {
       >
         <Image
           src={item.posterImage ?? item.coverImage}
-          alt={item.coverAlt}
+          alt={(item.posterImage && item.posterAlt) || item.coverAlt}
           fill
           preload
           fetchPriority="high"

@@ -39,6 +39,12 @@ function readBlocks(article: Article): Block[] {
   return parseOrThrow(blockSchema.array().min(1), markdownToBlocks(source, article.body), article.body);
 }
 
+/** True for a file in public/assets, and for anything that is not a local asset. */
+function assetExists(file: string | undefined) {
+  if (!file?.startsWith("/assets/")) return true;
+  return fs.existsSync(path.join(process.cwd(), "public", "assets", file.slice("/assets/".length)));
+}
+
 /** Checks a schema cannot make: uniqueness, files on disk, and cross references. */
 function checkReferences() {
   const problems: string[] = [];
@@ -52,10 +58,7 @@ function checkReferences() {
   }
 
   const checkAsset = (owner: string, file: string | undefined) => {
-    if (!file?.startsWith("/assets/")) return;
-    if (!fs.existsSync(path.join(process.cwd(), "public", "assets", file.slice("/assets/".length)))) {
-      problems.push(`${owner}: public${file} does not exist`);
-    }
+    if (!assetExists(file)) problems.push(`${owner}: public${file} does not exist`);
   };
 
   checkAsset("site.json", site.author.portrait);
@@ -101,10 +104,17 @@ checkReferences();
 /* Collections                                                         */
 /* ------------------------------------------------------------------ */
 
-export type Collection = { slug: string; title: string; description: string; items: ContentItem[] };
+export type Collection = {
+  slug: string;
+  title: string;
+  description: string;
+  coverImage: string;
+  coverAlt: string;
+  items: ContentItem[];
+};
 
 /** Hand-picked entries first, in the order given, then matching ones from oldest to newest. */
-function resolveCollection({ slug, title, description, items: picked, match }: CollectionConfig): Collection {
+function resolveCollection({ items: picked, match, ...config }: CollectionConfig): Collection | undefined {
   const tags = new Set(match.tags.map((tag) => tag.toLowerCase()));
   const matched = items
     .filter(
@@ -113,11 +123,16 @@ function resolveCollection({ slug, title, description, items: picked, match }: C
         (match.topics.includes(item.category) || item.tags.some((tag) => tags.has(tag.toLowerCase()))),
     )
     .toReversed();
+  const entries = [...picked.map((entry) => items.find((item) => item.slug === entry)!), ...matched];
+  // A topic or tag with nothing published yet stays hidden until it has an entry.
+  if (entries.length === 0) return undefined;
   return {
-    slug,
-    title,
-    description,
-    items: [...picked.map((entry) => items.find((item) => item.slug === entry)!), ...matched],
+    slug: config.slug,
+    title: config.title,
+    description: config.description,
+    coverImage: config.coverImage ?? entries[0].coverImage,
+    coverAlt: config.coverImage ? config.coverAlt! : entries[0].coverAlt,
+    items: entries,
   };
 }
 
@@ -126,7 +141,8 @@ function loadCollections() {
   const problems: string[] = [];
   const seen = new Set<string>();
 
-  for (const { slug, items: picked } of configs) {
+  for (const { slug, items: picked, coverImage } of configs) {
+    if (!assetExists(coverImage)) problems.push(`${slug}: public${coverImage} does not exist`);
     if (seen.has(slug)) problems.push(`slug "${slug}" is used more than once`);
     seen.add(slug);
     for (const [index, entry] of picked.entries()) {
@@ -136,8 +152,7 @@ function loadCollections() {
   }
   if (problems.length) fail(COLLECTIONS_FILE, problems);
 
-  // A topic or tag with nothing published yet stays hidden until it has an entry.
-  return configs.map(resolveCollection).filter((collection) => collection.items.length > 0);
+  return configs.map(resolveCollection).filter((collection) => collection !== undefined);
 }
 
 const collections = loadCollections();

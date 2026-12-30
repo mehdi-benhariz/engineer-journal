@@ -1,5 +1,7 @@
 A software engineer builds one product for many customers. A forward deployed engineer (FDE) makes many parts of a product work for one customer. Both write production code. The difference is who you answer to, how you choose the work and how much time you spend with users.
 
+![Engraved drawing: a printing press serving a row of identical houses, next to one house served by six different tools](/assets/art/forward-deployed-engineer-vs-software-engineer.webp "One product for many customers, or many tools for one customer.")
+
 ## How do the roles compare?
 
 | Role | Main question | Writes production code | Success looks like |

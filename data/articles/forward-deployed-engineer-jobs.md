@@ -2,6 +2,8 @@ On December 30, 2026, ten companies had 215 open postings with a forward deploye
 
 We read every posting to find out who is hiring, what they ask for and how much of the work is remote.
 
+![Engraved drawing of a wall of card-catalog drawers, three of them open, with a gold ribbon leading to a magnifying glass](/assets/art/forward-deployed-engineer-jobs.webp "We opened every posting, one by one.")
+
 ## Who is hiring forward deployed engineers?
 
 | Company | Forward deployed postings | Engineering roles |

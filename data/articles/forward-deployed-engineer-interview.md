@@ -1,5 +1,7 @@
 A forward deployed engineer (FDE) interview tests whether you can take an unclear customer problem and turn it into working software. Expect coding and system design, plus two rounds that many engineers haven't practiced: problem decomposition and a customer role-play.
 
+![Engraved drawing of two empty chairs at a table, with a large cube above it separating into small blocks](/assets/art/forward-deployed-engineer-interview.webp "The interview is about how you take the problem apart.")
+
 ## What are the interview rounds?
 
 There's no standard process. An [interview guide from Aced](https://www.aced.io/blog/forward-deployed-engineer-interview-the-definitive-2026-guide-fde), a prep company formerly called Exponent, describes a typical loop as [five to eight stages over three to six weeks](https://careerservices.fas.harvard.edu/blog/2026/08/01/forward-deployed-engineer-interview-the-definitive-2026-guide-fde/):

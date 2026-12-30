@@ -1,5 +1,7 @@
 You don't need a certification to become a forward deployed engineer (FDE). In 155 FDE engineering postings we read, Databricks was the only company asking about its own product certification, usually as a preference. A course can still help if you have a specific gap, but a shipped project is stronger evidence.
 
+![Engraved drawing of a rolled diploma on a stack of books, tied by a gold ribbon that also drives a working machine](/assets/art/forward-deployed-engineer-courses-certifications.webp "A certificate helps most when it's connected to something that runs.")
+
 ## Do employers ask for FDE certifications?
 
 Rarely. We read [155 engineering postings from nine companies](/articles/forward-deployed-engineer-jobs) on December 30, 2026. The only certification we saw named repeatedly was Databricks' own, in 19 of its 41 roles. Some of those postings call it "preferred but not essential."

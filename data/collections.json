@@ -3,6 +3,8 @@
     "slug": "forward-deployed-engineer",
     "title": "The Forward Deployed Engineer Guide",
     "description": "What the role is, what it pays, who is hiring, and how to get in. Seven articles built on 215 live job postings from 10 companies.",
+    "coverImage": "/assets/art/forward-deployed-engineer-collection.webp",
+    "coverAlt": "Engraved drawing of a stone staircase past a drafting table, a bridge, scales, and a notice board, with a gold ribbon climbing to a tower door",
     "items": [
       "what-is-a-forward-deployed-engineer",
       "forward-deployed-engineer-vs-software-engineer",

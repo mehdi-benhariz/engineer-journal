@@ -2,6 +2,8 @@ Most US forward deployed engineer (FDE) roles in our sample advertise base pay b
 
 The sample is 71 US pay ranges from FDE engineering postings, read from seven companies' job boards on December 30, 2026.
 
+![Engraved drawing of a balance scale with coins in one pan, and a suitcase, a map, and a toolbox in the other](/assets/art/forward-deployed-engineer-salary.webp "Pay is one side of the offer. Travel and responsibility sit on the other.")
+
 ## How much does each company pay?
 
 | Company | Role | Advertised US base pay |

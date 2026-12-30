@@ -25,7 +25,7 @@ export function CollectionGrid({
             <div aria-hidden className="mx-3 h-2 rounded-t-md border border-b-0 border-rule-strong bg-elevated" />
             <div className="relative aspect-16/10 overflow-hidden rounded-md border border-rule-strong transition-colors duration-200 group-hover:border-gold">
               <Image
-                src={collection.items[0].coverImage}
+                src={collection.coverImage}
                 alt=""
                 fill
                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"

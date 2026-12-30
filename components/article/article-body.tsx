@@ -46,18 +46,22 @@ function BlockView({ block }: { block: RenderBlock }) {
           <p className="mt-1.5 text-[1.0625rem] leading-relaxed"><Inline text={block.text} /></p>
         </aside>
       );
-    case "image":
+    case "image": {
+      // Drawings shrink to fit. Diagrams keep a readable width on phones and scroll instead.
+      const isArt = block.src.startsWith("/assets/art/");
       return (
         <figure className="wide !my-10">
-          {/* Diagrams keep a readable width on phones and scroll instead of shrinking. */}
-          <div className="no-scrollbar overflow-x-auto rounded-md border border-rule" tabIndex={0} role="group" aria-label="Diagram">
+          <div
+            className="no-scrollbar overflow-x-auto rounded-md border border-rule"
+            {...(!isArt && { tabIndex: 0, role: "group", "aria-label": "Diagram" })}
+          >
             <Image
               src={block.src}
               alt={block.alt}
               width={1600}
               height={760}
               sizes="(min-width: 1024px) 860px, 640px"
-              className="h-auto w-full min-w-[600px]"
+              className={`h-auto w-full ${isArt ? "" : "min-w-[600px]"}`}
             />
           </div>
           {block.caption && (
@@ -67,6 +71,7 @@ function BlockView({ block }: { block: RenderBlock }) {
           )}
         </figure>
       );
+    }
     case "table":
       return (
         <div className="wide overflow-x-auto" tabIndex={0} role="group" aria-label="Table">

@@ -106,6 +106,8 @@ const base = {
   coverAlt: z.string().min(1),
   /** Optional 4:5 crop for the homepage feature frame. Falls back to coverImage. */
   posterImage: assetPath.optional(),
+  /** Describes posterImage when it shows something else than the cover. */
+  posterAlt: z.string().min(1).optional(),
   publishedAt: isoDate,
   updatedAt: isoDate.optional(),
   featured: z.boolean().default(false),
@@ -200,6 +202,9 @@ export const collectionSchema = z
     slug,
     title: z.string().min(1),
     description: z.string().min(40).max(260),
+    /** Optional 16:10 artwork. Falls back to the cover of the first entry. */
+    coverImage: assetPath.optional(),
+    coverAlt: z.string().min(1).optional(),
     /** Article and course slugs, in reading order. */
     items: z.array(slug).default([]),
     /** Adds every entry that has one of these topics or one of these tags. */
@@ -213,7 +218,8 @@ export const collectionSchema = z
   .refine(
     ({ items, match }) => items.length + match.topics.length + match.tags.length > 0,
     'needs "items", "match.topics" or "match.tags"',
-  );
+  )
+  .refine(({ coverImage, coverAlt }) => !coverImage || coverAlt, '"coverImage" needs a "coverAlt"');
 
 /* ------------------------------------------------------------------ */
 /* Site                                                                */

@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getCollections().map((collection) => ({
       url: absoluteUrl(collectionHref(collection)),
       lastModified: collection.items.map(changed).sort().at(-1),
+      images: [absoluteUrl(collection.coverImage)],
     })),
   ];
 }

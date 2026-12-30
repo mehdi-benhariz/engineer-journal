@@ -15,6 +15,8 @@
     ],
     "coverImage": "/assets/articles/what-is-a-forward-deployed-engineer-cover.webp",
     "coverAlt": "A gold square inside a customer's frame, linked by a line back to the product it came from",
+    "posterImage": "/assets/art/what-is-a-forward-deployed-engineer-poster.webp",
+    "posterAlt": "Engraved drawing of a workshop tower in cutaway, with a gold ribbon climbing its staircase to an open door",
     "publishedAt": "2026-12-30",
     "featured": true,
     "level": "Foundations",
