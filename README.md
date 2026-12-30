@@ -100,12 +100,26 @@ If a code block has no colours, add its language to `LANGUAGES` in `lib/highligh
 
 - **Videos are hosted elsewhere.** `videoUrl` takes a normal YouTube, Vimeo or Bunny Stream link, or any other `https` embed URL. Keep recordings out of `public/`: they would be stored in git forever and served without adaptive quality. A file such as `/assets/courses/intro.mp4` works, but only suits very short clips.
 - The course `videoUrl` plays on the course page, so use an introduction or trailer there.
-- Every module has its own page at `/courses/<course>/<module>`, with its own title, description and video data for search engines. Write a `summary` that is unique to that module.
+- The site calls each entry in `modules` a lesson. Set `"firstLessonNumber": 0` when the first one is an introduction.
+- Every lesson that can be watched has its own page at `/courses/<course>/<module>`, with its own title, description and video data for search engines. Write a `summary` that is unique to that module.
 - A module without its own `videoUrl` plays the course video and is left out of the sitemap.
 - A module's address comes from its title. Add `"slug": "first-module"` to keep the address when you reword the title later.
 - `lessonCount` must equal the number of modules, and `duration` must equal their sum.
-- Resource `kind` is `docs`, `code`, `paper` or `download`. For a download, put the file in `public/assets/courses/` and link to it.
+- `resources` also works on the course itself, for links such as the playlist. Resource `kind` is `docs`, `code`, `paper`, `playlist` or `download`. For a download, put the file in `public/assets/courses/` and link to it.
 - Viewers' progress is stored in their browser under the module address.
+
+### Announce a course before its videos are public
+
+Set `"comingSoon": true` on the course, a module or a resource. It is listed as "Coming soon", without a link, a player or a page of its own. You can already fill in its `videoUrl` or `url`: it stays hidden until you remove the flag.
+
+- On the course, the flag covers the course video and every lesson without its own `videoUrl`.
+- A course stays out of the RSS feed until one lesson can be watched. Set `publishedAt` to that day.
+
+To release Demo to Production:
+
+1. **Lesson 0 and the course video:** once the video is public on YouTube, remove `comingSoon` from the course.
+2. **Lessons 1 to 10:** add the lesson's `videoUrl` and remove its `comingSoon`.
+3. **Playlist and code:** remove `comingSoon` from the entry in `resources`. The code also needs a `url`.
 
 ## Check the writing
 

@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui";
-import { itemHref, moduleHref } from "@/lib/format";
+import { itemHref, itemLength, lessonNumber, lessonVideo, moduleHref } from "@/lib/format";
 import type { Course } from "@/lib/schema";
 
 export function CourseShowcase({ courses, headingLevel: H = "h3" }: { courses: Course[]; headingLevel?: "h2" | "h3" }) {
@@ -27,8 +27,8 @@ export function CourseShowcase({ courses, headingLevel: H = "h3" }: { courses: C
             </Link>
             <p className="meta mt-4 flex flex-wrap gap-x-5 gap-y-1 text-meta">
               <span className="text-gold">No. {course.issueNumber}</span>
-              <span>{course.lessonCount} modules</span>
-              <span>{course.duration}</span>
+              <span>{course.lessonCount} lessons</span>
+              <span>{itemLength(course)}</span>
               <span>{course.level}</span>
             </p>
           </div>
@@ -40,18 +40,30 @@ export function CourseShowcase({ courses, headingLevel: H = "h3" }: { courses: C
             </H>
             <p className="mt-3 max-w-[56ch] text-lg leading-normal text-ink-2">{course.excerpt}</p>
             <ol className="mt-7 border-t border-rule-strong">
-              {course.modules.map((module, index) => (
-                <li key={module.title} className="border-b border-rule">
-                  <Link
-                    href={moduleHref(course, module)}
-                    className="flex min-h-11 items-baseline gap-4 py-2.5 text-lg leading-snug text-ink-2 transition-colors hover:text-gold-bright"
-                  >
-                    <span className="meta w-6 text-gold">{String(index + 1).padStart(2, "0")}</span>
+              {course.modules.map((module, index) => {
+                const released = lessonVideo(course, module);
+                const row = "flex min-h-11 items-baseline gap-4 py-2.5 text-lg leading-snug text-ink-2";
+                const content = (
+                  <>
+                    <span className="meta w-6 shrink-0 text-gold">
+                      {String(lessonNumber(course, index)).padStart(2, "0")}
+                    </span>
                     <span className="flex-1">{module.title}</span>
-                    <span className="meta text-meta">{module.duration}</span>
-                  </Link>
-                </li>
-              ))}
+                    <span className="meta shrink-0 text-meta">{released ? module.duration : "Coming soon"}</span>
+                  </>
+                );
+                return (
+                  <li key={module.title} className="border-b border-rule">
+                    {released ? (
+                      <Link href={moduleHref(course, module)} className={`${row} transition-colors hover:text-gold-bright`}>
+                        {content}
+                      </Link>
+                    ) : (
+                      <p className={row}>{content}</p>
+                    )}
+                  </li>
+                );
+              })}
             </ol>
             <div className="mt-7">
               <ButtonLink href={itemHref(course)}>

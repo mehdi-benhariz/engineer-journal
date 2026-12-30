@@ -49,7 +49,7 @@ export default function HomePage() {
           <div className="shell">
             <h2 id="courses-title" className="headline text-4xl sm:text-5xl">Video courses</h2>
             <p className="mt-4 max-w-[58ch] text-xl leading-[1.55] text-ink-2">
-              Longer work, one project per course. Start at any module, and your progress stays in this browser.
+              Longer work, one project per course. Start at any lesson, and your progress stays in this browser.
             </p>
             <div className="mt-10 border-t border-rule-strong">
               <CourseShowcase courses={courses} />

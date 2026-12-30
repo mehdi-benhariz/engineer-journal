@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllItems, getArticles, getCollections, getCourses } from "@/lib/content";
-import { collectionHref, itemHref, moduleHref } from "@/lib/format";
+import { collectionHref, itemHref, moduleHref, ownVideo } from "@/lib/format";
 import { absoluteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -25,10 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: changed(item),
       images: [absoluteUrl(item.coverImage)],
     })),
-    // A module that only replays the course video has its canonical on the course page.
+    // A lesson that only replays the course video has its canonical on the course page.
     ...getCourses().flatMap((course) =>
       course.modules
-        .filter((module) => module.videoUrl)
+        .filter(ownVideo)
         .map((module) => ({
           url: absoluteUrl(moduleHref(course, module)),
           lastModified: changed(course),

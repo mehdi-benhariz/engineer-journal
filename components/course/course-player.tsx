@@ -44,11 +44,12 @@ function useWatched(courseSlug: string) {
   return [watched, setWatched] as const;
 }
 
-export type SyllabusEntry = { id: string; href: string; title: string; duration: string };
+/** An entry without `href` is announced, but cannot be watched yet. */
+export type SyllabusEntry = { id: string; number: number; href?: string; title: string; duration: string };
 
 /**
  * Video beside the syllabus. The course page shows the course video, and each
- * module page passes `current` and its own text as children.
+ * lesson page passes `current` and its own text as children.
  */
 export function CoursePlayer({
   slug,
@@ -60,7 +61,8 @@ export function CoursePlayer({
   children,
 }: {
   slug: string;
-  videoUrl: string;
+  /** Leave out while the video is not public. */
+  videoUrl?: string;
   videoTitle: string;
   cover: string;
   modules: SyllabusEntry[];
@@ -68,20 +70,25 @@ export function CoursePlayer({
   children?: ReactNode;
 }) {
   const [watched, setWatched] = useWatched(slug);
-  const done = modules.filter((m) => watched.has(m.id)).length;
+  const released = modules.filter((m) => m.href);
+  const done = released.filter((m) => watched.has(m.id)).length;
   const active = current === undefined ? undefined : modules[current];
-  const next = modules[current === undefined ? 0 : current + 1];
+  const next = modules.slice(current === undefined ? 0 : current + 1).find((m) => m.href);
   const isWatched = active !== undefined && watched.has(active.id);
 
   return (
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-0">
       <div className="lg:col-span-8 lg:pr-8">
-        <VideoFrame
-          url={videoUrl}
-          title={videoTitle}
-          cover={cover}
-          onEnded={() => active && setWatched(active.id, true)}
-        />
+        {videoUrl ? (
+          <VideoFrame
+            url={videoUrl}
+            title={videoTitle}
+            cover={cover}
+            onEnded={() => active && setWatched(active.id, true)}
+          />
+        ) : (
+          <ComingSoonFrame cover={cover} />
+        )}
         {children}
         <div className="mt-7 flex flex-wrap gap-3">
           {active && (
@@ -98,58 +105,84 @@ export function CoursePlayer({
               {isWatched ? "Mark as not watched" : "Mark as watched"}
             </button>
           )}
-          {next && (
+          {next?.href && (
             <ButtonLink href={next.href} variant={active ? "outline" : "solid"}>
-              {active ? `Open module ${current! + 2}` : "Start module 1"}
+              {active ? `Open lesson ${next.number}` : `Start lesson ${next.number}`}
             </ButtonLink>
           )}
         </div>
       </div>
 
-      <nav aria-label="Modules" className="self-start border-rule lg:col-span-4 lg:border-l lg:pl-8">
+      <nav aria-label="Lessons" className="self-start border-rule lg:col-span-4 lg:border-l lg:pl-8">
         <div className="meta flex justify-between pb-3">
           <span className="text-gold">Syllabus</span>
-          <span role="status" className="text-meta">{done} of {modules.length} watched</span>
+          <span role="status" className="text-meta">
+            {released.length > 0 ? `${done} of ${released.length} watched` : `${modules.length} lessons`}
+          </span>
         </div>
         <div aria-hidden className="h-0.5 bg-rule">
           <div
             className="h-full origin-left bg-gold transition-transform duration-300 ease-editorial"
-            style={{ transform: `scaleX(${done / modules.length})` }}
+            style={{ transform: `scaleX(${released.length > 0 ? done / released.length : 0})` }}
           />
         </div>
         <ol>
-          {modules.map((module, index) => (
-            <li key={module.id} className="border-b border-rule">
-              <Link
-                href={module.href}
-                aria-current={index === current ? "page" : undefined}
-                className="group flex items-baseline gap-3.5 py-4"
-              >
-                <span className={`meta w-6 shrink-0 ${index === current ? "text-gold" : "text-meta"}`}>
-                  {watched.has(module.id) ? (
-                    <>
-                      <Check aria-hidden size={16} strokeWidth={1.5} className="inline text-gold" />
-                      <span className="sr-only">Watched</span>
-                    </>
-                  ) : (
-                    String(index + 1).padStart(2, "0")
-                  )}
-                </span>
-                <span
-                  className={`flex-1 text-lg leading-snug transition-colors group-hover:text-gold-bright ${
-                    index === current
-                      ? "text-ink underline decoration-gold decoration-1 underline-offset-[6px]"
-                      : "text-ink-2"
-                  }`}
+          {modules.map((module, index) => {
+            const number = String(module.number).padStart(2, "0");
+            if (!module.href) {
+              return (
+                <li key={module.id} className="flex items-baseline gap-3.5 border-b border-rule py-4">
+                  <span className="meta w-6 shrink-0 text-meta">{number}</span>
+                  <span className="flex-1 text-lg leading-snug text-ink-2">{module.title}</span>
+                  <span className="meta shrink-0 text-meta">Coming soon</span>
+                </li>
+              );
+            }
+            return (
+              <li key={module.id} className="border-b border-rule">
+                <Link
+                  href={module.href}
+                  aria-current={index === current ? "page" : undefined}
+                  className="group flex items-baseline gap-3.5 py-4"
                 >
-                  {module.title}
-                </span>
-                <span className="meta text-meta">{module.duration}</span>
-              </Link>
-            </li>
-          ))}
+                  <span className={`meta w-6 shrink-0 ${index === current ? "text-gold" : "text-meta"}`}>
+                    {watched.has(module.id) ? (
+                      <>
+                        <Check aria-hidden size={16} strokeWidth={1.5} className="inline text-gold" />
+                        <span className="sr-only">Watched</span>
+                      </>
+                    ) : (
+                      number
+                    )}
+                  </span>
+                  <span
+                    className={`flex-1 text-lg leading-snug transition-colors group-hover:text-gold-bright ${
+                      index === current
+                        ? "text-ink underline decoration-gold decoration-1 underline-offset-[6px]"
+                        : "text-ink-2"
+                    }`}
+                  >
+                    {module.title}
+                  </span>
+                  <span className="meta shrink-0 text-meta">{module.duration}</span>
+                </Link>
+              </li>
+            );
+          })}
         </ol>
       </nav>
+    </div>
+  );
+}
+
+const FRAME = "relative aspect-video overflow-hidden rounded-md border border-rule-strong bg-surface";
+const COVER_SIZES = "(min-width: 1024px) 800px, 100vw";
+
+function ComingSoonFrame({ cover }: { cover: string }) {
+  return (
+    <div className={FRAME}>
+      <Image src={cover} alt="" fill preload fetchPriority="high" sizes={COVER_SIZES} className="object-cover opacity-70" />
+      <p className="meta absolute bottom-5 left-5 rounded-sm bg-void px-2.5 py-1 text-ink-2">Video coming soon</p>
     </div>
   );
 }
@@ -169,7 +202,7 @@ function VideoFrame({
   const source = parseVideo(url);
 
   return (
-    <div className="relative aspect-video overflow-hidden rounded-md border border-rule-strong bg-surface">
+    <div className={FRAME}>
       {source.kind === "file" && (
         <video src={source.src} title={title} poster={cover} controls playsInline preload="none" onEnded={onEnded} className="size-full object-cover" />
       )}
@@ -181,7 +214,7 @@ function VideoFrame({
           aria-label={`Play ${title}. Loads from ${source.provider}`}
           className="group absolute inset-0 focus-visible:-outline-offset-4"
         >
-          <Image src={cover} alt="" fill preload fetchPriority="high" sizes="(min-width: 1024px) 800px, 100vw" className="object-cover opacity-70" />
+          <Image src={cover} alt="" fill preload fetchPriority="high" sizes={COVER_SIZES} className="object-cover opacity-70" />
           <span className="absolute bottom-5 left-5 grid size-16 place-items-center rounded-sm bg-gold text-void transition-colors group-hover:bg-gold-bright">
             <Play aria-hidden size={24} strokeWidth={1.5} />
           </span>

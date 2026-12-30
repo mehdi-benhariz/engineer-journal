@@ -137,12 +137,18 @@ export const articleSchema = z.strictObject({
 
 const videoUrl = z.union([z.url({ protocol: /^https$/ }), assetPath]);
 
-const resourceSchema = z.object({
-  label: z.string().min(1),
-  /** An external URL, a page on this site ("/articles/…") or a file in /assets. */
-  url: z.union([z.url(), z.string().regex(/^\/[\w./-]+$/, "must be a URL or a path starting with /")]),
-  kind: z.enum(["docs", "code", "paper", "download"]),
-});
+/** Announces something that visitors cannot open yet. A URL next to it is kept, but never shown. */
+const comingSoon = z.boolean().default(false);
+
+const resourceSchema = z
+  .object({
+    label: z.string().min(1),
+    /** An external URL, a page on this site ("/articles/…") or a file in /assets. */
+    url: z.union([z.url(), z.string().regex(/^\/[\w./-]+$/, "must be a URL or a path starting with /")]).optional(),
+    kind: z.enum(["docs", "code", "paper", "download", "playlist"]),
+    comingSoon,
+  })
+  .refine(({ url, comingSoon }) => url || comingSoon, 'needs a "url", or "comingSoon": true');
 
 const moduleSchema = z.object({
   /** Address of the module page. Defaults to the title. */
@@ -151,6 +157,7 @@ const moduleSchema = z.object({
   duration,
   /** Leave out to play the course's own videoUrl. */
   videoUrl: videoUrl.optional(),
+  comingSoon,
   summary: z.string().min(1),
   resources: z.array(resourceSchema).default([]),
 });
@@ -159,15 +166,24 @@ export const courseSchema = z
   .strictObject({
     ...base,
     type: z.literal("course"),
-    videoUrl,
+    videoUrl: videoUrl.optional(),
+    /** The course video is not public yet. Lessons that play it wait as well. */
+    comingSoon,
     duration,
     lessonCount: z.number().int().positive(),
     overview: z.array(z.string().min(1)).min(1),
     outcomes: z.array(z.string().min(1)).default([]),
     prerequisites: z.array(z.string().min(1)).default([]),
+    /** Links for the whole course, such as the playlist and the code. */
+    resources: z.array(resourceSchema).default([]),
+    /** 0 when the first lesson is an introduction. */
+    firstLessonNumber: z.union([z.literal(0), z.literal(1)]).default(1),
     modules: z.array(moduleSchema).min(1),
   })
   .superRefine((course, ctx) => {
+    if (!course.videoUrl && !course.comingSoon) {
+      ctx.addIssue({ code: "custom", path: ["videoUrl"], message: 'is missing. Add it, or set "comingSoon": true' });
+    }
     if (course.lessonCount !== course.modules.length) {
       ctx.addIssue({
         code: "custom",
@@ -269,6 +285,7 @@ export type Block = z.infer<typeof blockSchema>;
 export type Article = z.infer<typeof articleSchema>;
 export type Course = z.infer<typeof courseSchema>;
 export type CourseModule = Course["modules"][number];
+export type CourseResource = Course["resources"][number];
 export type ContentItem = Article | Course;
 export type CollectionConfig = z.infer<typeof collectionSchema>;
 export type Site = z.infer<typeof siteSchema>;

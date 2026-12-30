@@ -211,5 +211,145 @@
       "title": "Forward Deployed Engineer Interview: Questions & Answers",
       "description": "Prepare for a forward deployed engineer interview: the rounds, a worked decomposition answer, a coding example, and a one-week practice plan."
     }
+  },
+  {
+    "id": "course-demo-to-production",
+    "slug": "demo-to-production",
+    "type": "course",
+    "issueNumber": "08",
+    "title": "Demo to Production",
+    "subtitle": "Build an AI integration that survives real users",
+    "excerpt": "A free video course that takes one AI assistant from a laptop demo to a deployed, tested and monitored system. An introduction and 10 lessons, each under five minutes.",
+    "category": "AI & MCP",
+    "tags": [
+      "AI Engineering",
+      "Forward Deployed Engineering",
+      "MCP",
+      "Python",
+      "Docker"
+    ],
+    "coverImage": "/assets/courses/demo-to-production-cover.webp",
+    "coverAlt": "A chat window torn in two, with an outlined upper half and a solid gold lower half",
+    "publishedAt": "2026-12-30",
+    "featured": false,
+    "level": "Production",
+    "seo": {
+      "title": "Demo to Production: Free AI Engineering Course",
+      "description": "Free video course: take one AI assistant from laptop demo to a deployed, tested and monitored system, with sources, MCP tools, evals and rollback."
+    },
+    "videoUrl": "https://www.youtube.com/watch?v=nXPtvTynA9g",
+    "comingSoon": true,
+    "duration": "41m",
+    "lessonCount": 11,
+    "firstLessonNumber": 0,
+    "overview": [
+      "Most AI demos break when they meet real data, real users and a security review. The model is rarely the problem. The work is in everything around it, and that is what this course covers.",
+      "You build one project from start to finish: an internal support assistant for Harbor & Pine, a fictional furniture shop. It finds the right policy, checks an order and drafts a reply, and a person approves every reply before it is sent.",
+      "Each lesson teaches one skill and fixes a weakness the previous one left visible. The example data is made up, and the narration is an AI-generated voice."
+    ],
+    "outcomes": [
+      "Turn \"we need a chatbot\" into a problem you can measure",
+      "Load messy data without guessing or losing rows",
+      "Make an assistant cite its sources, and check them in code",
+      "Give a model tools through MCP, with limits on what it can reach",
+      "Score an AI app with 40 test cases",
+      "Deploy, roll back, trace and hand over the finished system"
+    ],
+    "prerequisites": [
+      "Some Python and basic Git",
+      "Python 3.11 or newer, and Docker from lesson 3",
+      "No model training or advanced maths"
+    ],
+    "resources": [
+      {
+        "label": "Full playlist on YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLNdE0GuqsKfg",
+        "kind": "playlist",
+        "comingSoon": true
+      },
+      {
+        "label": "Project code",
+        "kind": "code",
+        "comingSoon": true
+      }
+    ],
+    "modules": [
+      {
+        "slug": "why-your-ai-demo-will-fail",
+        "title": "Why your AI demo will fail at work (and how to fix it)",
+        "duration": "4m",
+        "summary": "What a demo needs, what production needs, and the gap between them. Meet the project: a support assistant for Harbor & Pine, a fictional furniture shop."
+      },
+      {
+        "slug": "thin-version",
+        "title": "Get a thin version of your AI assistant running today",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "Connect a command line, an app, some data and a model straight away. Then watch it give a very polite wrong answer, and write down what to fix."
+      },
+      {
+        "slug": "find-the-real-problem",
+        "title": "Your client asked for a chatbot. Find the real problem first.",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "\"We need a chatbot\" is a request, not a problem. Watch the work, find the real problem, and put a number on it. You finish with a one-page scope."
+      },
+      {
+        "slug": "clean-messy-data",
+        "title": "Clean messy customer data before your AI reads it",
+        "duration": "3m",
+        "comingSoon": true,
+        "summary": "A real export has mixed dates, repeated rows and missing values. Load it into Postgres so every row is either stored properly or listed with a reason."
+      },
+      {
+        "slug": "show-sources",
+        "title": "Make your AI assistant show its sources (and catch the fake ones)",
+        "duration": "3m",
+        "comingSoon": true,
+        "summary": "Give the model only the passages that matter, make it name its source, and check that source with ordinary code. See a real made-up citation get caught."
+      },
+      {
+        "slug": "tools-with-mcp",
+        "title": "Give your AI model tools with MCP, step by step",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "Turn two Python functions into tools with MCP, the Model Context Protocol, and keep control of what runs. Then see how a new tool broke an answer that used to be right."
+      },
+      {
+        "slug": "test-an-ai-app",
+        "title": "How to test an AI app when the answers keep changing",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "Write 40 questions with known answers, get a score, change one thing, and prove it helped. Also covers why going from 18 to 19 isn't an improvement."
+      },
+      {
+        "slug": "stop-prompt-injection",
+        "title": "A customer message just tricked your AI. Here's how to stop it.",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "One hidden line in a support ticket makes an assistant refund an order. Run that attack on made-up data, then block it in four layers: tools, app, login and a person."
+      },
+      {
+        "slug": "deploy-and-roll-back",
+        "title": "Deploy your AI app, break it, and roll it back in seconds",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "Package the assistant in a container, release it with a script that asks real questions, and watch it undo a bad release by itself."
+      },
+      {
+        "slug": "find-out-why-it-is-slow",
+        "title": "Your AI app got slow. Here's how to find out why.",
+        "duration": "4m",
+        "comingSoon": true,
+        "summary": "Use a trace to follow one request and find the slow step. Then set up four numbers to check each morning, and an alert that tells you first."
+      },
+      {
+        "slug": "runbook-and-case-study",
+        "title": "Finish your AI project: the runbook and the case study",
+        "duration": "3m",
+        "comingSoon": true,
+        "summary": "Write a one-page runbook so someone else can run the system, and a one-page case study with honest numbers: what improved, what didn't, and what went wrong."
+      }
+    ]
   }
 ]

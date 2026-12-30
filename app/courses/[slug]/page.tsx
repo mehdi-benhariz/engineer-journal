@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CollectionQueue } from "@/components/collections";
 import { CoursePlayer } from "@/components/course/course-player";
+import { ResourceList } from "@/components/course/resource-list";
 import { EntryList } from "@/components/entries";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
 import { getCollectionsOf, getCourse, getCourses, getRelated, toIndexEntry, toSyllabus } from "@/lib/content";
-import { formatDate, itemHref, slugify } from "@/lib/format";
+import { courseVideo, formatDate, itemHref, releasedLessons, slugify } from "@/lib/format";
 import { breadcrumbLd, courseLd, courseVideoLd, itemMetadata, personLd } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -32,7 +33,7 @@ export default async function CoursePage({ params }: Props) {
 
   return (
     <article>
-      <JsonLd graph={[courseLd(course), courseVideoLd(course), personLd(), breadcrumbLd(trail)]} />
+      <JsonLd graph={[courseLd(course), ...courseVideoLd(course), personLd(), breadcrumbLd(trail)]} />
 
       <header className="shell pt-8 pb-10 lg:pt-12">
         <Breadcrumbs
@@ -48,7 +49,9 @@ export default async function CoursePage({ params }: Props) {
               ["Issue", `No. ${course.issueNumber}`],
               ["Length", course.duration],
               ["Level", course.level],
-              ["Published", formatDate(course.publishedAt)],
+              releasedLessons(course).length > 0
+                ? ["Published", formatDate(course.publishedAt)]
+                : ["Status", "Coming soon"],
             ].map(([term, value]) => (
               <div key={term} className="border-t border-rule py-2.5">
                 <dt className="text-meta">{term}</dt>
@@ -62,11 +65,13 @@ export default async function CoursePage({ params }: Props) {
       <div className="shell pb-16">
         <CoursePlayer
           slug={course.slug}
-          videoUrl={course.videoUrl}
+          videoUrl={courseVideo(course)}
           videoTitle={course.title}
           cover={course.coverImage}
           modules={toSyllabus(course)}
-        />
+        >
+          <ResourceList items={course.resources} />
+        </CoursePlayer>
       </div>
 
       <CollectionQueue collections={getCollectionsOf(course)} currentId={course.id} />

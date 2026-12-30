@@ -2,7 +2,18 @@ import fs from "node:fs";
 import path from "node:path";
 import collectionsJson from "@/data/collections.json";
 import contentJson from "@/data/content.json";
-import { collectionHref, itemHref, itemLength, itemMinutes, moduleHref, moduleSlug, slugify } from "@/lib/format";
+import { durationToMinutes } from "@/lib/duration";
+import {
+  collectionHref,
+  itemHref,
+  itemLength,
+  lessonNumber,
+  lessonVideo,
+  moduleHref,
+  moduleSlug,
+  releasedLessons,
+  slugify,
+} from "@/lib/format";
 import { markdownToBlocks, plainText } from "@/lib/markdown";
 import {
   CATEGORIES,
@@ -76,6 +87,7 @@ function checkReferences() {
           problems.push(`${item.slug}: two modules share the address "${value}". Give one a "slug"`);
         }
       }
+      for (const r of item.resources) checkAsset(item.slug, r.url);
       for (const m of item.modules) {
         checkAsset(item.slug, m.videoUrl);
         for (const r of m.resources) checkAsset(item.slug, r.url);
@@ -189,8 +201,19 @@ export const getTopics = () =>
     items: items.filter((i) => i.category === name),
   })).filter((topic) => topic.items.length > 0);
 
+/** Entries with something to read or watch today, for the feed. */
+export const getReleasedItems = () =>
+  items.filter((item) => item.type === "article" || releasedLessons(item).length > 0);
+
 export function getStats() {
-  const minutes = items.reduce((sum, item) => sum + itemMinutes(item), 0);
+  const minutes = items.reduce(
+    (sum, item) =>
+      sum +
+      (item.type === "article"
+        ? item.readTimeMinutes
+        : releasedLessons(item).reduce((total, m) => total + durationToMinutes(m.duration), 0)),
+    0,
+  );
   return {
     articles: getArticles().length,
     courses: getCourses().length,
@@ -271,7 +294,7 @@ export const getOutline = (): OutlineEntry[] => [
         ? getArticleBody(item)
             .headings.filter((h) => h.level === 2)
             .map((h) => ({ label: h.text, href: `${itemHref(item)}#${h.id}` }))
-        : item.modules.map((m) => ({
+        : releasedLessons(item).map((m) => ({
             label: m.title,
             href: moduleHref(item, m),
           })),
@@ -317,9 +340,11 @@ export const toIndexEntry = (item: ContentItem): IndexEntry => ({
 });
 
 export const toSyllabus = (course: Course) =>
-  course.modules.map((module) => ({
+  course.modules.map((module, index) => ({
     id: moduleSlug(module),
-    href: moduleHref(course, module),
+    number: lessonNumber(course, index),
+    /** Left out until the lesson can be watched. */
+    href: lessonVideo(course, module) ? moduleHref(course, module) : undefined,
     title: module.title,
     duration: module.duration,
   }));

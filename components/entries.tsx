@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { IndexEntry } from "@/lib/content";
 
 const kind = (entry: IndexEntry) =>
-  entry.type === "course" ? `Course, ${entry.lessons} modules` : "Article";
+  entry.type === "course" ? `Course, ${entry.lessons} lessons` : "Article";
 
 export function EntryList({ entries, headingLevel: H = "h3" }: { entries: IndexEntry[]; headingLevel?: "h2" | "h3" }) {
   return (
@@ -29,7 +29,7 @@ export function EntryList({ entries, headingLevel: H = "h3" }: { entries: IndexE
             </p>
             <p className="meta hidden text-meta md:block">
               <span className="block text-ink-2">{entry.length}</span>
-              <span className="mt-1 block">{entry.type === "course" ? `${entry.lessons} modules` : "Article"}</span>
+              <span className="mt-1 block">{entry.type === "course" ? `${entry.lessons} lessons` : "Article"}</span>
             </p>
             <ArrowRight
               aria-hidden

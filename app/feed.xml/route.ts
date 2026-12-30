@@ -1,4 +1,4 @@
-import { getAllItems } from "@/lib/content";
+import { getReleasedItems } from "@/lib/content";
 import { itemHref } from "@/lib/format";
 import { absoluteUrl, site } from "@/lib/site";
 
@@ -10,7 +10,7 @@ const escape = (text: string) =>
 const rfc822 = (iso: string) => new Date(iso).toUTCString();
 
 export function GET() {
-  const items = getAllItems();
+  const items = getReleasedItems();
   const entries = items.map((item) => {
     const url = absoluteUrl(itemHref(item));
     return `    <item>

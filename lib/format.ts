@@ -1,5 +1,5 @@
 import { durationToMinutes, formatMinutes } from "@/lib/duration";
-import type { ContentItem, CourseModule } from "@/lib/schema";
+import type { ContentItem, Course, CourseModule } from "@/lib/schema";
 
 const long = new Intl.DateTimeFormat("en-GB", {
   day: "2-digit",
@@ -36,11 +36,30 @@ export const moduleSlug = (module: Pick<CourseModule, "slug" | "title">) => modu
 export const moduleHref = (course: { slug: string }, module: Pick<CourseModule, "slug" | "title">) =>
   `/courses/${course.slug}/${moduleSlug(module)}`;
 
+/** The course video, once visitors can play it. */
+export const courseVideo = (course: Course) => (course.comingSoon ? undefined : course.videoUrl);
+
+/** A lesson's own video, once visitors can play it. */
+export const ownVideo = (module: CourseModule) => (module.comingSoon ? undefined : module.videoUrl);
+
+/** What a lesson plays: its own video, or else the course's. Undefined while it is coming soon. */
+export const lessonVideo = (course: Course, module: CourseModule) =>
+  module.comingSoon ? undefined : (module.videoUrl ?? courseVideo(course));
+
+/** The lessons that can be watched today. Only these have a page. */
+export const releasedLessons = (course: Course) => course.modules.filter((m) => lessonVideo(course, m));
+
+export const lessonNumber = (course: Pick<Course, "firstLessonNumber">, index: number) => course.firstLessonNumber + index;
+
 export const itemMinutes = (item: ContentItem) =>
   item.type === "article" ? item.readTimeMinutes : durationToMinutes(item.duration);
 
 export const itemLength = (item: ContentItem) =>
-  item.type === "article" ? `${item.readTimeMinutes} min read` : item.duration;
+  item.type === "article"
+    ? `${item.readTimeMinutes} min read`
+    : releasedLessons(item).length > 0
+      ? item.duration
+      : "Coming soon";
 
 export const formatTotal = (items: ContentItem[]) =>
   formatMinutes(items.reduce((sum, item) => sum + itemMinutes(item), 0));

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Collection } from "@/lib/content";
-import { collectionHref, isoDuration, itemHref, moduleHref } from "@/lib/format";
+import { collectionHref, courseVideo, isoDuration, itemHref, lessonVideo, moduleHref, releasedLessons } from "@/lib/format";
 import type { Article, ContentItem, Course, CourseModule } from "@/lib/schema";
 import { absoluteUrl, site, siteUrl } from "@/lib/site";
 import { parseVideo } from "@/lib/video";
@@ -126,7 +126,7 @@ export const courseLd = (course: Course) => ({
   description: course.excerpt,
   url: absoluteUrl(itemHref(course)),
   image: absoluteUrl(course.coverImage),
-  datePublished: isoDateTime(course.publishedAt),
+  ...(releasedLessons(course).length > 0 && { datePublished: isoDateTime(course.publishedAt) }),
   isAccessibleForFree: true,
   offers: { "@type": "Offer", category: "Free", price: 0, priceCurrency: "EUR" },
   educationalLevel: course.level,
@@ -144,8 +144,7 @@ export const courseLd = (course: Course) => ({
   syllabusSections: course.modules.map((m) => ({
     "@type": "Syllabus",
     name: m.title,
-    description: m.summary,
-    url: absoluteUrl(moduleHref(course, m)),
+    ...(lessonVideo(course, m) && { description: m.summary, url: absoluteUrl(moduleHref(course, m)) }),
     timeRequired: isoDuration(m.duration),
   })),
 });
@@ -169,19 +168,19 @@ const videoLd = (course: Course, video: { name: string; description: string; url
   };
 };
 
-export const courseVideoLd = (course: Course) =>
-  videoLd(course, {
-    name: course.title,
-    description: course.excerpt,
-    url: course.videoUrl,
-    path: itemHref(course),
-  });
+/** Empty until the video is public: search engines reject a video nobody can open. */
+export const courseVideoLd = (course: Course) => {
+  const url = courseVideo(course);
+  return url
+    ? [videoLd(course, { name: course.title, description: course.excerpt, url, path: itemHref(course) })]
+    : [];
+};
 
-export const moduleVideoLd = (course: Course, module: CourseModule) =>
+export const moduleVideoLd = (course: Course, module: CourseModule, url: string) =>
   videoLd(course, {
     name: `${module.title} (${course.title})`,
     description: module.summary,
-    url: module.videoUrl ?? course.videoUrl,
+    url,
     path: moduleHref(course, module),
     duration: module.duration,
   });
