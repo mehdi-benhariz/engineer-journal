@@ -1,0 +1,21 @@
+Mehdi Ben Hariz
+PostgreSQL
+Postgres
+Kubernetes
+Docker
+Dockerfile
+Next\.js
+TypeScript
+Tailwind
+Redis
+Netlify
+GoatCounter
+(?i)backend
+(?i)frontend
+(?i)middleware
+(?i)webhooks?
+(?i)idempoten(t|cy)
+(?i)embeddings?
+LLMs?
+MCP
+RAG

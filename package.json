@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "assets": "node scripts/generate-assets.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prose": "vale data/articles",
+    "prose:setup": "vale sync"
   },
   "dependencies": {
     "lucide-react": "^1.96.0",

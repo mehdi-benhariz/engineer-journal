@@ -105,6 +105,18 @@ If a code block has no colours, add its language to `LANGUAGES` in `lib/highligh
 - Resource `kind` is `docs`, `code`, `paper` or `download`. For a download, put the file in `public/assets/courses/` and link to it.
 - Viewers' progress is stored in their browser under the module address.
 
+## Check the writing
+
+[Vale](https://vale.sh/) checks spelling and style in `data/articles/` against Google's developer style guide.
+
+```bash
+brew install vale      # once per machine
+npm run prose:setup    # once per checkout, downloads the style rules
+npm run prose          # checks every article
+```
+
+If it flags a correct technical word, add the word to `.vale/styles/config/vocabularies/Journal/accept.txt`. Rules are switched on and off in `.vale.ini`.
+
 ## Group entries into a collection
 
 A collection is a playlist of articles and courses. Add one to `data/collections.json`:

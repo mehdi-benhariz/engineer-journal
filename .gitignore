@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# vale (packages are downloaded by npm run prose:setup)
+/.vale/styles/*
+!/.vale/styles/config/
