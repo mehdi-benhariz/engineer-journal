@@ -15,5 +15,24 @@
       "demo-to-production",
       "forward-deployed-engineer-interview"
     ]
+  },
+  {
+    "slug": "model-context-protocol",
+    "title": "The Model Context Protocol (MCP) Guide",
+    "description": "What MCP is, how to connect it, build with it, and keep it safe. Ten articles with a tested tutorial, measured token costs, and an analysis of 110,000 registry listings.",
+    "coverImage": "/assets/art/mcp-collection.webp",
+    "coverAlt": "Engraved drawing of a hill town with a domed hall, a workshop, an archive, a vault, and a water gate, all joined by one gold ribbon",
+    "items": [
+      "what-is-mcp",
+      "mcp-server",
+      "mcp-connectors-claude",
+      "mcp-vs-api",
+      "mcp-vs-cli-vs-skills",
+      "how-to-build-an-mcp-server",
+      "mcp-inspector",
+      "mcp-registry",
+      "mcp-security",
+      "mcp-gateway"
+    ]
   }
 ]

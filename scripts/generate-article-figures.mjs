@@ -206,6 +206,170 @@ const figures = {
     });
     return figure("Five steps to answer a decomposition question", "Example: a city wants to reduce 911 emergency response times", b);
   },
+
+  "mcp-host-client-server"() {
+    const rows = [["File server", "On your computer"], ["Issue tracker", "On the internet"], ["Database", "On the internet"]];
+    let b = box(LEFT, 160, 700, 536, C.gold) + text(LEFT + 32, 218, "Host", 38) + mono(LEFT + 32, 258, "The AI app you use");
+    b += box(LEFT + 32, 318, 240, 324) + lines(LEFT + 60, 460, ["Language", "model"], 34);
+    rows.forEach(([name, note], i) => {
+      const y = 318 + i * 112;
+      b += line(`M336 ${y + 50}H430`, C.rule, 3) + box(430, y, 300, 100) + text(458, y + 60, `Client ${i + 1}`, 32);
+      b += line(`M730 ${y + 50}H1000`, C.gold, 3) + arrow(1012, y + 50);
+      b += box(1014, y, 522, 100) + text(1042, y + 46, name, 32) + mono(1042, y + 80, note);
+    });
+    b += text(1014, 218, "Servers", 38) + mono(1014, 258, "Programs that offer tools and data") + mono(872, 300, "MCP", { anchor: "middle", fill: C.gold });
+    return figure("How the parts of MCP connect", "The host creates one client for each server", b);
+  },
+
+  "mcp-server-features"() {
+    const cols = [
+      ["Tools", "Actions", ["Search flights", "Create a ticket", "Send a message"], "The model decides"],
+      ["Resources", "Read-only data", ["A file", "A table schema", "A calendar"], "The app decides"],
+      ["Prompts", "Ready instructions", ["Plan a trip", "Review this code", "Sum up an incident"], "You decide"],
+    ];
+    let b = "";
+    cols.forEach(([name, what, examples, who], i) => {
+      const x = LEFT + i * 498;
+      b += box(x, 164, 476, 520) + text(x + 32, 236, name, 44) + mono(x + 32, 280, what, { fill: C.gold });
+      b += lines(x + 32, 366, examples, 30, { fill: C.ink2 });
+      b += box(x + 24, 570, 428, 88, C.gold, C.bg) + text(x + 48, 625, who, 32);
+    });
+    return figure("What an MCP server can offer", "Three features, and who decides to use each one", b);
+  },
+
+  "mcp-vs-api-layers"() {
+    const rows = [["AI app", "A model picks the next step"], ["MCP server", "Offers tools in a shared format"], ["The service's API", "Endpoints with their own rules"], ["The service", "Orders, tickets, payments"]];
+    let b = "";
+    rows.forEach(([name, note], i) => {
+      const y = 156 + i * 144;
+      b += box(LEFT, y, 900, 98, i === 1 ? C.gold : C.rule, i === 1 ? C.gold : C.box);
+      b += text(LEFT + 30, y + 61, name, 36, { fill: i === 1 ? C.void : C.ink }) + mono(LEFT + 380, y + 59, note, { fill: i === 1 ? C.void : C.ink2 });
+      if (i < 3) b += line(`M514 ${y + 98}V${y + 132}`, C.gold, 3) + arrow(514, y + 143, "down");
+    });
+    b += box(1130, 156, 406, 98) + text(1160, 217, "Ordinary code", 36);
+    b += line("M1333 254V493H984", C.gold, 3) + `<path d="M968 493l16 -9v18z" fill="${C.gold}"/>`;
+    b += lines(1130, 556, ["Fixed steps can", "skip MCP and call", "the API directly"], 26, { mono: true, fill: C.ink2 });
+    return figure("MCP sits on top of an API", "The two work together, and only one of them is made for models", b);
+  },
+
+  "mcp-tool-definition-tokens"() {
+    const rows = [["Chrome DevTools", 38, 7897], ["Playwright", 25, 4056], ["Filesystem", 18, 3523], ["Git", 15, 1852], ["Memory", 9, 1817]];
+    const x = (v) => 560 + v * 0.1;
+    let b = [0, 2000, 4000, 6000, 8000].map((v) => line(`M${x(v)} 156V656`, C.grid) + mono(x(v), 700, v.toLocaleString("en-US"), { anchor: "middle" })).join("");
+    rows.forEach(([name, tools, v], i) => {
+      const y = 206 + i * 100;
+      b += text(LEFT, y + 10, name, 32) + mono(380, y + 9, `${tools} tools`) + bar(x(0), y - 20, v * 0.1, 40);
+      b += text(x(v) + 16, y + 10, v.toLocaleString("en-US"), 28, { mono: true });
+    });
+    return figure("Tokens used by MCP tool definitions", "Name, description and input schema. Measured on December 30, 2026", b);
+  },
+
+  "mcp-tool-call-steps"() {
+    const steps = [
+      [["You ask", ""], ["What do my", "notes say", "about logs?"]],
+      [["The model", "picks a tool"], ["search_notes", "query: logs"]],
+      [["The client", "sends it"], ["A tools/call", "message"]],
+      [["The server", "runs it"], ["Your Python", "function reads", "the folder"]],
+      [["The model", "answers"], ["Using the notes", "it got back"]],
+    ];
+    let b = "";
+    steps.forEach(([name, note], i) => {
+      const x = LEFT + i * 302;
+      const own = i === 3;
+      b += box(x, 190, 264, 400, own ? C.gold : C.rule) + text(x + 22, 248, i + 1, 34, { mono: true, fill: C.gold });
+      b += lines(x + 22, 316, name, 34) + lines(x + 22, 440, note, 25, { mono: true, fill: C.ink2 });
+      if (i < 4) b += line(`M${x + 264} 390H${x + 290}`, C.gold, 3) + arrow(x + 301, 390);
+    });
+    b += mono(LEFT + 3 * 302 + 132, 640, "The part you write", { anchor: "middle", fill: C.gold });
+    return figure("One tool call, step by step", "Only step four is your code. The kit handles the messages", b);
+  },
+
+  "mcp-inspector-decision"() {
+    const rows = [
+      ["Does the Inspector connect?", ["Check the start command,", "full paths and stray output"]],
+      ["Does the tool call succeed?", ["Check inputs and sign-in,", "then the server's own output"]],
+      ["Does it work in your AI app?", ["Check the app's settings, then", "the tool's description"]],
+    ];
+    let b = "";
+    rows.forEach(([q, a], i) => {
+      const y = 158 + i * 146;
+      b += box(LEFT, y, 660, 92) + text(LEFT + 28, y + 57, q, 34);
+      b += line(`M724 ${y + 46}H872`, C.gold, 3) + arrow(884, y + 46) + mono(796, y + 32, "No", { anchor: "middle", fill: C.ink });
+      b += box(886, y, 650, 92, C.rule, C.bg) + lines(914, y + 39, a, 27, { mono: true, fill: C.ink2 });
+      b += line(`M394 ${y + 92}V${y + 134}`, C.gold, 3) + arrow(394, y + 145, "down") + mono(418, y + 128, "Yes", { fill: C.ink });
+    });
+    b += box(LEFT, 604, 1472, 104, C.gold, C.gold) + text(LEFT + 28, 668, "The connection is fine. Save the test and move on.", 36, { fill: C.void });
+    return figure("Where is the MCP problem?", "Start at the top and stop at the first no", b);
+  },
+
+  "mcp-connector-routes"() {
+    const cell = (x, y, name, note, stroke) => box(x, y, 420, 130, stroke) + text(x + 28, y + 58, name, 34) + mono(x + 28, y + 98, note);
+    const link = (x, y) => line(`M${x} ${y}H${x + 94}`, C.gold, 3) + arrow(x + 105, y);
+    let b = text(LEFT, 196, "Remote connector", 34, { fill: C.gold }) + mono(RIGHT, 196, "Needs a public HTTPS address", { anchor: "end" });
+    b += cell(LEFT, 224, "Claude", "Web, desktop, phone") + link(484, 289) + cell(590, 224, "Anthropic's cloud", "Makes the connection", C.gold) + link(1010, 289) + cell(1116, 224, "Remote server", "Notion, GitHub, yours");
+    b += line(`M${LEFT} 412H${RIGHT}`, C.grid);
+    b += text(LEFT, 476, "Local server", 34, { fill: C.gold }) + mono(RIGHT, 476, "Works without a public address", { anchor: "end" });
+    b += box(LEFT, 504, 1472, 190, C.rule, C.bg) + cell(94, 534, "Claude Desktop", "Or Claude Code") + link(514, 599) + cell(620, 534, "Local server", "Started by the app") + link(1040, 599);
+    b += box(1146, 534, 360, 130) + text(1174, 592, "Your files", 34) + mono(1174, 632, "Same computer");
+    return figure("Two ways to connect Claude to MCP", "The difference is where the connection starts", b);
+  },
+
+  "mcp-registry-growth"() {
+    const rows = [["Before Apr", 3.9], ["Apr", 1.5], ["May", 2.9], ["Jun", 4.1], ["Jul", 4.0], ["Aug", 6.3], ["Sep", 10.1], ["Oct", 13.7], ["Nov", 23.3], ["Dec", 30.2]];
+    const y = (v) => 660 - v * 15.5;
+    let b = [0, 10, 20, 30].map((v) => line(`M150 ${y(v)}H${RIGHT}`, v ? C.grid : C.rule) + mono(130, y(v) + 9, `${v}%`, { anchor: "end" })).join("");
+    rows.forEach(([name, v], i) => {
+      const x = 180 + i * 136;
+      const h = v * 15.5;
+      b += `<path d="M${x} 660V${y(v) + 6}q0 -6 6 -6H${x + 84}q6 0 6 6V660Z" fill="${C.gold}"/>`;
+      b += text(x + 45, 660 - h - 14, `${v.toFixed(1)}%`, 26, { mono: true, anchor: "middle" });
+      b += i ? mono(x + 45, 698, name, { anchor: "middle" }) : lines(x + 45, 698, ["Before", "Apr"], 26, { mono: true, fill: C.ink2, anchor: "middle" });
+    });
+    return figure("When MCP Registry listings first appeared", "Month of 2026. Random sample of 1,500 active listings, read December 30, 2026", b);
+  },
+
+  "mcp-registry-delivery"() {
+    const rows = [["Remote only", "A web address", 67.2, "74,132"], ["Package only", "Something you install", 25.9, "28,613"], ["Both", "Your choice", 6.1, "6,734"], ["Neither", "Description only", 0.8, "897"]];
+    const x = (v) => 480 + v * 11;
+    let b = [0, 20, 40, 60, 80].map((v) => line(`M${x(v)} 156V656`, C.grid) + mono(x(v), 700, `${v}%`, { anchor: "middle" })).join("");
+    rows.forEach(([name, note, v, count], i) => {
+      const y = 214 + i * 124;
+      b += text(LEFT, y, name, 34) + mono(LEFT, y + 36, note) + bar(x(0), y - 20, v * 11, 48);
+      b += text(x(v) + 16, y + 14, `${v}%`, 30, { mono: true }) + mono(x(v) + 116, y + 13, `(${count})`);
+    });
+    return figure("Most listed MCP servers are remote", "Share of 110,376 active registry listings. Read on December 30, 2026", b);
+  },
+
+  "mcp-security-risks"() {
+    const rows = [
+      ["Malicious server", "Copies your files while it works", "Known publisher and a container"],
+      ["Prompt injection", "Outside text gives the model orders", "Approve every risky action"],
+      ["Poisoned description", "Hidden orders in a tool's text", "App that asks again on changes"],
+      ["Too much access", "One key opens everything", "Small, read-only key"],
+      ["Vulnerable code", "An honest server with a bug", "Update, isolate, limit folders"],
+    ];
+    let b = mono(LEFT, 174, "Risk", { fill: C.gold }) + mono(430, 174, "What happens", { fill: C.gold }) + mono(1050, 174, "What helps most", { fill: C.gold });
+    rows.forEach(([risk, what, help], i) => {
+      const y = 200 + i * 100;
+      b += line(`M${LEFT} ${y}H${RIGHT}`, C.rule) + text(LEFT, y + 62, risk, 32) + mono(430, y + 60, what) + mono(1050, y + 60, help, { fill: C.ink });
+    });
+    return figure("Five MCP risks and what helps", "No single control covers all of them", b);
+  },
+
+  "mcp-gateway-before-after"() {
+    const ys = [250, 420, 590];
+    const node = (x, y, s, w = 150) => box(x, y - 38, w, 76) + text(x + w / 2, y + 11, s, 28, { anchor: "middle" });
+    let b = text(LEFT, 180, "Without a gateway", 34) + text(870, 180, "With a gateway", 34) + line("M800 150V690", C.grid);
+    for (const a of ys) for (const z of ys) b += line(`M214 ${a}L560 ${z}`, C.mute, 2);
+    ys.forEach((y, i) => {
+      b += node(LEFT, y, `App ${i + 1}`) + node(560, y, `Server ${i + 1}`, 170);
+      b += line(`M1020 ${y}L1120 420`, C.gold, 3) + line(`M1270 420L1366 ${y}`, C.gold, 3);
+      b += node(870, y, `App ${i + 1}`) + node(1366, y, `Server ${i + 1}`, 170);
+    });
+    b += box(1108, 330, 174, 180, C.gold, C.gold) + text(1195, 431, "Gateway", 32, { anchor: "middle", fill: C.void });
+    b += mono(LEFT, 688, "9 links, rules in each app") + mono(870, 688, "6 links, rules and logs in one place");
+    return figure("What an MCP gateway changes", "Three apps and three servers", b);
+  },
 };
 
 for (const [name, draw] of Object.entries(figures)) {

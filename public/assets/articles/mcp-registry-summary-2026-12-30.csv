@@ -1,0 +1,36 @@
+group,item,count
+listings,all latest versions,112091
+listings,active,110376
+listings,deprecated,1715
+delivery (active),remote only,74132
+delivery (active),package only,28613
+delivery (active),both,6734
+delivery (active),neither,897
+package type (active),npm,23985
+package type (active),PyPI,7096
+package type (active),OCI container,3084
+package type (active),MCPB,3040
+package type (active),Cargo,258
+package type (active),NuGet,237
+other (active),links a repository,64178
+other (active),namespaces,69117
+other (active),namespaces with one listing,62880
+"first published, sample of 1500",2025-09,6
+"first published, sample of 1500",2025-10,5
+"first published, sample of 1500",2025-11,3
+"first published, sample of 1500",2025-12,4
+"first published, sample of 1500",2026-01,6
+"first published, sample of 1500",2026-02,15
+"first published, sample of 1500",2026-03,20
+"first published, sample of 1500",2026-04,23
+"first published, sample of 1500",2026-05,44
+"first published, sample of 1500",2026-06,61
+"first published, sample of 1500",2026-07,60
+"first published, sample of 1500",2026-08,94
+"first published, sample of 1500",2026-09,151
+"first published, sample of 1500",2026-10,205
+"first published, sample of 1500",2026-11,350
+"first published, sample of 1500",2026-12,453
+other (active),listings in ten largest namespaces,15690
+other (active),placeholder description,23
+sample of 1500,only one version published,869

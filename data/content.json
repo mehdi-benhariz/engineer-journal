@@ -352,5 +352,299 @@
         "summary": "Write a one-page runbook so someone else can run the system, and a one-page case study with honest numbers: what improved, what didn't, and what went wrong."
       }
     ]
+  },
+  {
+    "id": "article-what-is-mcp",
+    "slug": "what-is-mcp",
+    "type": "article",
+    "issueNumber": "09",
+    "title": "What Is MCP (Model Context Protocol)?",
+    "subtitle": "How AI apps connect to tools and data, explained in plain words",
+    "excerpt": "Model Context Protocol (MCP) is an open standard that connects AI apps to outside tools and data. Here's how it works, who made it, and when you need it.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "AI Agents"
+    ],
+    "coverImage": "/assets/articles/what-is-mcp-cover.webp",
+    "coverAlt": "A gold square linked by thin lines to three small squares on each side",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/what-is-mcp.md",
+    "keyTakeaways": [
+      "MCP is one shared way for AI apps to reach tools and data.",
+      "A host app creates one client for each server it connects to.",
+      "The current version is dated July 28, 2026. There's no official MCP 2.0."
+    ],
+    "seo": {
+      "title": "What Is MCP? Model Context Protocol Explained",
+      "description": "Learn what MCP (Model Context Protocol) means, how hosts, clients and servers work together, who created it, and when you need it."
+    }
+  },
+  {
+    "id": "article-mcp-server",
+    "slug": "mcp-server",
+    "type": "article",
+    "issueNumber": "10",
+    "title": "What Is an MCP Server?",
+    "subtitle": "Tools, resources, and prompts, and how to pick a server",
+    "excerpt": "An MCP server is a program that offers tools and data to AI apps. Learn what it does, how local and remote servers differ, what it costs, and how to choose one.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "MCP Servers"
+    ],
+    "coverImage": "/assets/articles/mcp-server-cover.webp",
+    "coverAlt": "A frame holding three stacked bars, with the top one in gold and linked to a square outside",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-server.md",
+    "keyTakeaways": [
+      "A server can offer tools, resources, and prompts.",
+      "Local stdio servers use no port. Remote servers normally use HTTPS.",
+      "Prefer the server published by the company that owns the service."
+    ],
+    "seo": {
+      "title": "What Is an MCP Server? Tools, Examples and Costs",
+      "description": "An MCP server offers tools and data to AI apps. See what it does, local vs remote, which port it uses, whether it's free, and how to choose."
+    }
+  },
+  {
+    "id": "article-mcp-vs-api",
+    "slug": "mcp-vs-api",
+    "type": "article",
+    "issueNumber": "11",
+    "title": "MCP vs API: What's the Difference?",
+    "subtitle": "When to call an API directly, and when to put MCP on top",
+    "excerpt": "MCP doesn't replace APIs. It sits on top of them so an AI model can use them. See the differences, when to use each, and how MCP compares with RAG and A2A.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "APIs"
+    ],
+    "coverImage": "/assets/articles/mcp-vs-api-cover.webp",
+    "coverAlt": "Tangled lines between squares on the left, and one gold block that fans out neatly on the right",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-vs-api.md",
+    "keyTakeaways": [
+      "Most MCP servers call an ordinary API behind the scenes.",
+      "Use an API for fixed steps, and MCP when a model picks the steps.",
+      "MCP connects agents to tools. A2A connects agents to each other."
+    ],
+    "seo": {
+      "title": "MCP vs API: Differences and When to Use Each",
+      "description": "MCP and APIs work together. Compare them side by side, learn when to use each, and see how MCP differs from function calling, RAG and A2A."
+    }
+  },
+  {
+    "id": "article-mcp-vs-cli-vs-skills",
+    "slug": "mcp-vs-cli-vs-skills",
+    "type": "article",
+    "issueNumber": "12",
+    "title": "MCP vs CLI vs Skills: Which One Should Your Agent Use?",
+    "subtitle": "A comparison with measured token counts",
+    "excerpt": "CLIs and MCP servers give an agent abilities. Skills teach it how to work. Compare all three, with token counts measured on five public MCP servers.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "coverImage": "/assets/articles/mcp-vs-cli-vs-skills-cover.webp",
+    "coverAlt": "A terminal prompt, a solid gold square, and a page of text, joined by a line",
+    "publishedAt": "2026-12-30",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-vs-cli-vs-skills.md",
+    "keyTakeaways": [
+      "Use a CLI when the agent has a terminal and a good command exists.",
+      "Five public servers used about 19,000 tokens for tool definitions.",
+      "Loading tools on demand removes most of that cost."
+    ],
+    "seo": {
+      "title": "MCP vs CLI vs Skills: Which Should You Use?",
+      "description": "Compare MCP servers, command-line tools and agent skills, with token counts measured on five public servers and a clear rule for each."
+    }
+  },
+  {
+    "id": "article-how-to-build-an-mcp-server",
+    "slug": "how-to-build-an-mcp-server",
+    "type": "article",
+    "issueNumber": "13",
+    "title": "How to Build an MCP Server in Python",
+    "subtitle": "A tested tutorial with about 30 lines of code",
+    "excerpt": "Build an MCP server that searches a folder of notes, test it, and connect it to Claude. About 30 lines of Python, using the current version of the official kit.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "Python",
+      "Tutorial"
+    ],
+    "coverImage": "/assets/articles/how-to-build-an-mcp-server-cover.webp",
+    "coverAlt": "A wall of outlined blocks being built row by row, with the newest block in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Production",
+    "readTimeMinutes": 3,
+    "body": "data/articles/how-to-build-an-mcp-server.md",
+    "keyTakeaways": [
+      "The docstring is the description that the model reads.",
+      "Check file names against an allowed list to block path traversal.",
+      "Use ToolError so the model learns what went wrong."
+    ],
+    "seo": {
+      "title": "How to Build an MCP Server in Python (Tutorial)",
+      "description": "Build, test and connect an MCP server in about 30 lines of Python with the current official SDK. Every build and test command was run."
+    }
+  },
+  {
+    "id": "article-mcp-inspector",
+    "slug": "mcp-inspector",
+    "type": "article",
+    "issueNumber": "14",
+    "title": "How to Use the MCP Inspector",
+    "subtitle": "Test and debug an MCP server without an AI model",
+    "excerpt": "The MCP Inspector lets you call an MCP server's tools yourself. Learn how to start it, test local and remote servers, script it, and find where a problem is.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "Testing"
+    ],
+    "coverImage": "/assets/articles/mcp-inspector-cover.webp",
+    "coverAlt": "A grid of small squares under a gold magnifying frame, with one square lit in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Production",
+    "readTimeMinutes": 3,
+    "body": "data/articles/mcp-inspector.md",
+    "keyTakeaways": [
+      "Start it with npx. There's nothing to install.",
+      "The command-line mode returns exit codes for automated checks.",
+      "If a call works here but not in your app, check the app's settings, then the tool's description."
+    ],
+    "seo": {
+      "title": "MCP Inspector: How to Test and Debug MCP Servers",
+      "description": "Learn how to run the MCP Inspector, test local and remote servers, use it from the command line, and find where an MCP problem comes from."
+    }
+  },
+  {
+    "id": "article-mcp-connectors-claude",
+    "slug": "mcp-connectors-claude",
+    "type": "article",
+    "issueNumber": "15",
+    "title": "How to Add MCP Connectors to Claude",
+    "subtitle": "Remote connectors, local servers, and Claude Code",
+    "excerpt": "Connect Claude to a web service, your own files, or a server you built. Step-by-step setup for claude.ai, Claude Desktop, and Claude Code, plus common fixes.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "Claude"
+    ],
+    "coverImage": "/assets/articles/mcp-connectors-claude-cover.webp",
+    "coverAlt": "Two panels joined by a gold line, with a gold plug on the left and an empty socket on the right",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-connectors-claude.md",
+    "keyTakeaways": [
+      "Remote connectors run from Anthropic's cloud, so the server must be public.",
+      "Local servers go in Claude Desktop's settings file or Claude Code.",
+      "Free accounts can add one custom connector."
+    ],
+    "seo": {
+      "title": "How to Add MCP Connectors to Claude, Step by Step",
+      "description": "Add an MCP connector to Claude: remote connectors, local servers in Claude Desktop, and Claude Code commands, with fixes for common errors."
+    }
+  },
+  {
+    "id": "article-mcp-registry",
+    "slug": "mcp-registry",
+    "type": "article",
+    "issueNumber": "16",
+    "title": "The MCP Registry: What 110,000 Listings Show",
+    "subtitle": "How many servers there are, how new they are, and who checks them",
+    "excerpt": "We analyzed every active listing in the official MCP Registry. Two-thirds are remote, a sample suggests that more than half are under two months old, and none are reviewed for safety.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "MCP Servers",
+      "Data"
+    ],
+    "coverImage": "/assets/articles/mcp-registry-cover.webp",
+    "coverAlt": "A wall of small drawers with a single drawer in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Deep Dive",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-registry.md",
+    "keyTakeaways": [
+      "The registry had 110,376 active listings on December 30, 2026.",
+      "About 30% of sampled listings first appeared in December 2026.",
+      "A listing proves who controls the name, not that the server is safe."
+    ],
+    "seo": {
+      "title": "MCP Registry: Analysis of 110,000 Server Listings",
+      "description": "How many MCP servers exist? Our analysis of the official registry covers 110,376 listings: growth, local vs remote, publishers and safety."
+    }
+  },
+  {
+    "id": "article-mcp-security",
+    "slug": "mcp-security",
+    "type": "article",
+    "issueNumber": "17",
+    "title": "MCP Security: Are MCP Servers Safe?",
+    "subtitle": "The main risks, and the checks that prevent most of them",
+    "excerpt": "MCP servers aren't safe or unsafe by default. Learn the five main risks, how to check a server before you install it, and how to use MCP safely every day.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "Security"
+    ],
+    "coverImage": "/assets/articles/mcp-security-cover.webp",
+    "coverAlt": "Three nested walls with an opening, and a gold line passing through to a gold square",
+    "publishedAt": "2026-12-30",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-security.md",
+    "keyTakeaways": [
+      "A local server can read anything your account can read.",
+      "Use official servers, pinned versions, and small read-only keys.",
+      "Don't mix private data, untrusted text, and a way to send data out."
+    ],
+    "seo": {
+      "title": "MCP Security: Are MCP Servers Safe to Use?",
+      "description": "Are MCP servers safe? See the five main risks, from prompt injection to tool poisoning, with checks to run before you install a server."
+    }
+  },
+  {
+    "id": "article-mcp-gateway",
+    "slug": "mcp-gateway",
+    "type": "article",
+    "issueNumber": "18",
+    "title": "What Is an MCP Gateway, and Do You Need One?",
+    "subtitle": "One place for sign-in, rules, and logs",
+    "excerpt": "An MCP gateway puts sign-in, tool permissions, and logs for many MCP servers in one place. Learn what it does, when it's worth it, and what to ask vendors.",
+    "category": "AI & MCP",
+    "tags": [
+      "MCP",
+      "Security",
+      "Architecture"
+    ],
+    "coverImage": "/assets/articles/mcp-gateway-cover.webp",
+    "coverAlt": "Lines from five squares meeting at a tall gold gate, with one path continuing in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/mcp-gateway.md",
+    "keyTakeaways": [
+      "A gateway pays off when several people share several servers.",
+      "It adds one place for sign-in, tool rules, and logs.",
+      "It limits the damage from prompt injection, but doesn't stop it."
+    ],
+    "seo": {
+      "title": "What Is an MCP Gateway? When You Need One",
+      "description": "An MCP gateway controls who can use which MCP tools and logs each call. See how it differs from an API gateway and when it's worth adding."
+    }
   }
 ]

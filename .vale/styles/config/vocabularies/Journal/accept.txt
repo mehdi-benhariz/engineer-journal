@@ -34,3 +34,11 @@ Cohere
 (?i)evals?
 (?i)bootcamps?
 Google Cloud
+uv
+Checkly
+Minecraft
+Soria Parra
+Soria
+Parra
+Spahr-Summers
+(?i)preprints?

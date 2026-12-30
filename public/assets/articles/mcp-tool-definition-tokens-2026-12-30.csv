@@ -1,0 +1,7 @@
+server,package,version,tools,tokens_o200k_base
+Chrome DevTools,chrome-devtools-mcp,1.17.0,38,7897
+Playwright,@playwright/mcp,0.0.88,25,4056
+Filesystem,@modelcontextprotocol/server-filesystem,2.6.0,18,3523
+Git,mcp-server-git,2026.12.25,15,1852
+Memory,@modelcontextprotocol/server-memory,2.2.4,9,1817
+All five: names only,,,105,275
