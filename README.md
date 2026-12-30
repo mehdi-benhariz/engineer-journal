@@ -65,11 +65,13 @@ Headings (`##`, `###`), paragraphs, lists, tables, quotes, links, bold, italic a
 
 Images are 1600×760. Charts and diagrams go in `public/assets/articles/` and scroll sideways on phones, so their labels stay readable. Drawings without labels go in `public/assets/art/` and shrink to fit.
 
-**Light and dark.** The site follows the reader's system setting, and the button in the header overrides it. An image can have a light version beside it, named `my-image-light.webp`. For a drawing on near-black, this command swaps the background for paper:
+**Light and dark.** The site follows the reader's system setting, and the button in the header overrides it. An image can have a light version beside it, named `my-image-light.webp`. For a flat cover on near-black, make one with:
 
 ```bash
-npm run assets:light -- public/assets/art/my-image.webp
+npm run assets:light -- public/assets/articles/my-cover.webp
 ```
+
+The engravings in `public/assets/art/` are drawn twice, once in ivory on near-black and once in dark ink on paper (`#F7F6F4`). Don't recolour them with the script.
 
 Without a light version, an image is the same in both themes, which is right for photos. If you add a `-light.webp` file by hand, run `npm run assets:light` with no file to list it in `data/light-images.json`.
 
@@ -194,5 +196,5 @@ lib/content.ts          Loader, cross-checks and queries
 app/globals.css         Colour (light and dark), type and prose tokens
 components/             UI, grouped by page where it is specific to one
 scripts/                npm run assets draws the author monogram if it is missing
-                        npm run assets:light makes light versions of dark artwork
+                        npm run assets:light makes light versions of flat covers
 ```
