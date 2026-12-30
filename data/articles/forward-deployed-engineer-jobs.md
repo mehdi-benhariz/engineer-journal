@@ -18,6 +18,8 @@ We read every posting to find out who is hiring, what they ask for and how much 
 | Ramp | 2 | 2 |
 | **Total** | **215** | **155** |
 
+![Bar chart of 215 forward deployed job postings at ten companies, led by Palantir with 68, Databricks with 57, and OpenAI with 46](/assets/articles/fde-job-postings-by-company.webp "Three companies account for 171 of the 215 postings.")
+
 The second column leaves out managers, internships, strategists and other roles that aren't hands-on engineering. The rest of this article uses those 155 engineering postings unless it says otherwise.
 
 Harvey shows how far the title has spread. Its three roles are for finance professionals, not software engineers.
@@ -33,6 +35,8 @@ Harvey shows how far the title has spread. Its three roles are for finance profe
 | Java | 45% |
 | AWS, Azure, or Google Cloud | 33% |
 | Security clearance | 33% |
+
+![Bar chart of skills in forward deployed engineer postings, led by Python at 83%, communication at 76%, and JavaScript or TypeScript at 71%](/assets/articles/fde-skills-in-job-postings.webp "A mention isn't always a requirement, but it shows what employers think about.")
 
 Palantir's shared template drives some of these figures, including most of the Java mentions. Evaluation is the one to notice. About half of the postings mention it, which suggests that measuring an AI system matters as much as building it.
 

@@ -37,6 +37,8 @@ It depends on the company. We compared US base pay ranges published on the same 
 
 Each cell shows the most common published range for that role, or one of the most common where several tie. Ranges mix different levels, so don't read this as like-for-like pay. You can check every software engineer, architect, and strategist range in our [comparison data (CSV)](/assets/articles/fde-pay-comparison-2026-12-30.csv).
 
+![Chart comparing advertised base pay for forward deployed engineers and software engineers at Palantir, OpenAI, Anthropic, and Databricks](/assets/articles/fde-vs-software-engineer-pay.webp "OpenAI and Anthropic advertise more for software engineers. Palantir's ranges match.")
+
 One pattern stands out. In this sample, the two AI labs advertise higher ranges for software engineers than for FDEs. Palantir advertises the same range for both. Databricks advertises slightly more for senior FDEs than for many senior software engineers.
 
 The [salary article](/articles/forward-deployed-engineer-salary) breaks these numbers down further.

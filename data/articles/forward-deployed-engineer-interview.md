@@ -36,6 +36,8 @@ Don't propose a solution first. Work through five steps out loud:
 4. **Split the problem.** Break the total time into stages, and find the one with the most avoidable delay.
 5. **Propose a first version.** Pick something small that you could test in weeks, and name its main risk.
 
+![Five steps for a decomposition interview question: clarify the goal, find the people, map the data, split the problem, and propose a first version](/assets/articles/fde-decomposition-steps.webp "The five steps applied to the 911 example.")
+
 A strong first version might be: "I'd start with dispatch in one district. I'd show the dispatcher the three nearest free crews and compare assignment times with last month. The main risk is stale vehicle locations, so I'd check those first."
 
 That answer has a scope, a user, a measure, and a risk. It's also easy to challenge, which gives the interviewer a way to continue.

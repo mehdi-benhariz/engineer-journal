@@ -35,6 +35,8 @@ Each background covers part of the job and leaves a gap:
 
 This plan assumes you already write code at work. If you're new to programming, spend several months on Python, SQL, and web basics first.
 
+![Timeline of a 12-week plan to become a forward deployed engineer in four blocks: engineering gap, applied AI, a real user, then shipping and writing it up](/assets/articles/fde-12-week-plan.webp "Four blocks of three weeks. Each one ends with something you can show.")
+
 **Weeks 1 to 3: close the engineering gap.** Build and deploy a small service with authentication, a database, logs, and tests. Use a cloud platform you haven't tried.
 
 **Weeks 4 to 6: add applied AI.** Connect a model to private documents or an internal tool. Write 50 test cases with expected answers, and track the pass rate as you make changes.

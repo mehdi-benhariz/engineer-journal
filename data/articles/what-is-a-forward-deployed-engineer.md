@@ -14,6 +14,8 @@ In practice, the work falls into five parts:
 4. **Get it adopted.** Fix what breaks, train users, and stay until the workflow changes.
 5. **Bring it home.** Turn repeated patterns into tools, and tell the product team what the field needs.
 
+![Diagram of a forward deployed engineer's five stages: find the real problem, scope it, build it, get it adopted, and bring it home](/assets/articles/fde-five-stages.webp "The five stages. The last one sends what the field learned back to the product team.")
+
 The fifth part separates the role from contract work. Anthropic asks its FDEs to ["identify and codify repeatable deployment patterns"](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) and pass them to product and engineering.
 
 ## What does an FDE deliver?

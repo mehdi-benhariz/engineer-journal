@@ -40,49 +40,54 @@ export default async function ArticlePage({ params }: Props) {
     <article>
       <JsonLd graph={[articleLd(article), personLd(), breadcrumbLd(trail)]} />
 
-      <header className="shell grid gap-10 pt-8 pb-12 lg:grid-cols-12 lg:items-end lg:gap-12 lg:pt-12 lg:pb-16">
-        <div className="lg:col-span-7">
-          <Breadcrumbs
-            trail={[trail[1], { name: article.category, path: `/topics#${slugify(article.category)}` }]}
-          />
-          <h1 className="headline mt-6 text-[2.75rem] sm:text-6xl xl:text-[4.25rem]">{article.title}</h1>
-          <p className="mt-5 max-w-[46ch] text-xl leading-normal text-ink-2 sm:text-[1.4rem]">{article.subtitle}</p>
-          <div className="mt-8 flex items-center gap-4">
+      {/* Banner: the cover fades into the background, so the title stays readable over any artwork. */}
+      <header className="relative mb-8 overflow-hidden border-b border-rule-strong bg-[#101013] lg:mb-12">
+        <div className="relative mx-auto max-w-[1600px]">
+          <div className="relative aspect-16/10 mask-b-from-50% mask-b-to-100% lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[62%] lg:mask-b-from-100% lg:mask-l-from-40% lg:mask-l-to-78% min-[1600px]:mask-r-from-85%">
             <Image
-              src={site.author.portrait}
-              alt=""
-              width={48}
-              height={48}
-              className="size-12 rounded-sm border border-rule-strong object-cover"
+              src={article.coverImage}
+              alt={article.coverAlt}
+              fill
+              preload
+              fetchPriority="high"
+              sizes="(min-width: 1600px) 992px, (min-width: 1024px) 62vw, 100vw"
+              className="object-cover"
             />
-            <div>
-              <a href={site.author.website} rel="author" className="font-display text-base font-semibold tracking-tight transition-colors hover:text-gold-bright">
-                {site.author.name}
-              </a>
-              <p className="meta mt-0.5 flex flex-wrap gap-x-4 text-meta">
-                <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>
-                {article.updatedAt && (
-                  <span>
-                    Updated <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time>
-                  </span>
-                )}
-                <span>{article.readTimeMinutes} min read</span>
-                <span>{article.level}</span>
-              </p>
+          </div>
+          <div className="shell relative -mt-7 pb-10 sm:-mt-14 lg:mt-0 lg:flex lg:min-h-[560px] lg:flex-col lg:justify-end lg:pt-12 lg:pb-14">
+            <div className="lg:max-w-[540px] xl:max-w-[640px]">
+              <Breadcrumbs
+                trail={[trail[1], { name: article.category, path: `/topics#${slugify(article.category)}` }]}
+              />
+              <h1 className="headline mt-6 text-[2.75rem] sm:text-6xl lg:text-[3.25rem] xl:text-[4.25rem]">{article.title}</h1>
+              <p className="mt-5 max-w-[46ch] text-xl leading-normal text-ink-2 sm:text-[1.4rem]">{article.subtitle}</p>
+              <div className="mt-8 flex items-center gap-4">
+                <Image
+                  src={site.author.portrait}
+                  alt=""
+                  width={48}
+                  height={48}
+                  className="size-12 rounded-sm border border-rule-strong object-cover"
+                />
+                <div>
+                  <a href={site.author.website} rel="author" className="font-display text-base font-semibold tracking-tight transition-colors hover:text-gold-bright">
+                    {site.author.name}
+                  </a>
+                  <p className="meta mt-0.5 flex flex-wrap gap-x-4 text-meta">
+                    <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>
+                    {article.updatedAt && (
+                      <span>
+                        Updated <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time>
+                      </span>
+                    )}
+                    <span>{article.readTimeMinutes} min read</span>
+                    <span>{article.level}</span>
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-        <div className="relative aspect-16/10 overflow-hidden rounded-md border border-rule-strong lg:col-span-5">
-          <Image
-            src={article.coverImage}
-            alt={article.coverAlt}
-            fill
-            preload
-            fetchPriority="high"
-            sizes="(min-width: 1024px) 500px, 100vw"
-            className="object-cover"
-          />
-          <p className="meta absolute top-0 right-5 bg-gold px-3 pt-3 pb-2 font-medium text-void">
+          <p className="meta absolute top-0 right-4 bg-gold px-3 pt-3 pb-2 font-medium text-void sm:right-6 lg:right-8">
             NO. {article.issueNumber}
           </p>
         </div>

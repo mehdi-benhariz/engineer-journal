@@ -72,4 +72,6 @@ A certificate is a reasonable choice in three cases:
 - **You're targeting one platform.** A Databricks or cloud certification fits roles on that platform.
 - **You need structure.** A course with deadlines helps if you don't finish things alone.
 
+![Decision chart: three questions about your employer, platform, and deadlines, ending in a project if every answer is no](/assets/articles/fde-certification-decision.webp "Three questions to ask before you pay for a certificate.")
+
 Otherwise, spend the time on a project. The [12-week plan](/articles/how-to-become-a-forward-deployed-engineer#a-12-week-plan) shows one way to do it.

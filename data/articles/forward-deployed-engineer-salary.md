@@ -19,6 +19,8 @@ The sample is 71 US pay ranges from FDE engineering postings, read from seven co
 | Palantir | Forward deployed software engineer | $135,000 to $200,000 |
 | Palantir | FDSE, new graduate | $135,000 to $145,000 |
 
+![Chart of advertised US base pay for 12 forward deployed engineer roles, from $135K for Palantir new graduates to $445K for OpenAI security](/assets/articles/fde-salary-ranges.webp "The same ranges side by side. Figures are rounded to the nearest thousand dollars.")
+
 Cohere, the seventh company, published one range in US dollars: $140,000 to $415,000 for an inference role. A range that wide says little about a likely offer.
 
 > [!NOTE] Check the live posting
