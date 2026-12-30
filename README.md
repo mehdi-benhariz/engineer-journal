@@ -41,7 +41,7 @@ Order in the file does not matter, since pages sort by `publishedAt`. The homepa
 
 | Field | Allowed values |
 | --- | --- |
-| `category` | `AI & MCP`, `Backend`, `DevOps`, `RAG & LLMs`, `Architecture` |
+| `category` | `AI & MCP`, `Backend`, `DevOps`, `RAG & LLMs`, `Architecture`, `Careers` |
 | `level` | `Foundations`, `Production`, `Deep Dive` |
 | `featured` | The newest entry set to `true` fills the homepage frame |
 | `posterImage` | Optional 4:5 image for that frame. Without it, the cover is cropped |

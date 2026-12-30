@@ -11,6 +11,7 @@ export const CATEGORIES = [
   "DevOps",
   "RAG & LLMs",
   "Architecture",
+  "Careers",
 ] as const;
 
 export const LEVELS = ["Foundations", "Production", "Deep Dive"] as const;

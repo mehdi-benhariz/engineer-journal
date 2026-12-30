@@ -19,3 +19,18 @@ GoatCounter
 LLMs?
 MCP
 RAG
+FDEs?
+FDSE
+AWS
+IBM
+Palantir
+Revelio
+Coursera
+Databricks
+Anthropic
+OpenAI
+ElevenLabs
+Cohere
+(?i)evals?
+(?i)bootcamps?
+Google Cloud

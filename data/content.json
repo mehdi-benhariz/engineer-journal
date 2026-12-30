@@ -1,1 +1,213 @@
-[]
+[
+  {
+    "id": "article-what-is-a-forward-deployed-engineer",
+    "slug": "what-is-a-forward-deployed-engineer",
+    "type": "article",
+    "issueNumber": "01",
+    "title": "What Is a Forward Deployed Engineer?",
+    "subtitle": "What FDEs do, where the role came from, and why AI companies want them",
+    "excerpt": "A forward deployed engineer works inside a customer's environment to get software running on a real problem. Here's what the job involves, where it came from, and its downsides.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Palantir",
+      "AI Engineering"
+    ],
+    "coverImage": "/assets/articles/what-is-a-forward-deployed-engineer-cover.webp",
+    "coverAlt": "A gold square inside a customer's frame, linked by a line back to the product it came from",
+    "publishedAt": "2026-12-30",
+    "featured": true,
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/what-is-a-forward-deployed-engineer.md",
+    "keyTakeaways": [
+      "An FDE owns one customer's outcome, from discovery to production.",
+      "The role started at Palantir, which called it Delta.",
+      "It differs from consulting because lessons go back into the product."
+    ],
+    "seo": {
+      "title": "What Is a Forward Deployed Engineer? Role Explained",
+      "description": "Learn what a forward deployed engineer (FDE) does, what they deliver, where the role came from, and how it differs from consulting."
+    }
+  },
+  {
+    "id": "article-forward-deployed-engineer-vs-software-engineer",
+    "slug": "forward-deployed-engineer-vs-software-engineer",
+    "type": "article",
+    "issueNumber": "02",
+    "title": "Forward Deployed Engineer vs Software Engineer",
+    "subtitle": "How the FDE role compares with software engineers, solutions architects, and AI engineers",
+    "excerpt": "Both roles write production code, but they answer to different people. Compare the daily work, pay, and career fit of FDEs, software engineers, and solutions architects.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Career Comparison",
+      "AI Engineering"
+    ],
+    "coverImage": "/assets/articles/forward-deployed-engineer-vs-software-engineer-cover.webp",
+    "coverAlt": "One point linked to many points, next to many points linked to one",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 3,
+    "body": "data/articles/forward-deployed-engineer-vs-software-engineer.md",
+    "keyTakeaways": [
+      "Software engineers build for many customers. FDEs make things work for one.",
+      "OpenAI and Anthropic advertise higher pay ranges for software engineers than for FDEs.",
+      "Ownership of the running system separates an FDE from a solutions architect."
+    ],
+    "seo": {
+      "title": "Forward Deployed Engineer vs Software Engineer",
+      "description": "Compare forward deployed engineers with software engineers, solutions architects, and AI engineers: daily work, ownership, and published pay."
+    }
+  },
+  {
+    "id": "article-forward-deployed-engineer-salary",
+    "slug": "forward-deployed-engineer-salary",
+    "type": "article",
+    "issueNumber": "03",
+    "title": "Forward Deployed Engineer Salary",
+    "subtitle": "Published US pay ranges at OpenAI, Anthropic, Palantir, Databricks, and more",
+    "excerpt": "We read 71 US pay ranges from forward deployed engineering postings. Most sit between $135,000 and $320,000 in base pay, and the employer matters more than the title.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Salary",
+      "Job Market"
+    ],
+    "coverImage": "/assets/articles/forward-deployed-engineer-salary-cover.webp",
+    "coverAlt": "Seven horizontal gold bars of different lengths, like salary ranges on a scale",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/forward-deployed-engineer-salary.md",
+    "keyTakeaways": [
+      "Most advertised US base ranges fall between $135,000 and $320,000.",
+      "Anthropic advertises $280,000 to $320,000, and Palantir $135,000 to $200,000.",
+      "Your employer and level change your pay more than the FDE title does."
+    ],
+    "seo": {
+      "title": "Forward Deployed Engineer Salary: 71 US Pay Ranges",
+      "description": "See what OpenAI, Anthropic, Palantir, Databricks, and others advertise for forward deployed engineers, based on 71 published US pay ranges."
+    }
+  },
+  {
+    "id": "article-forward-deployed-engineer-jobs",
+    "slug": "forward-deployed-engineer-jobs",
+    "type": "article",
+    "issueNumber": "04",
+    "title": "Forward Deployed Engineer Jobs: What 215 Postings Ask For",
+    "subtitle": "Who is hiring, which skills they name, and how much of the work is remote",
+    "excerpt": "We read 215 forward deployed postings from 10 companies. See who is hiring, the skills and experience they ask for, and what they say about travel and remote work.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Job Market",
+      "Hiring"
+    ],
+    "coverImage": "/assets/articles/forward-deployed-engineer-jobs-cover.webp",
+    "coverAlt": "A grid of 215 squares, with 155 of them filled in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/forward-deployed-engineer-jobs.md",
+    "keyTakeaways": [
+      "Palantir, Databricks, and OpenAI posted 171 of the 215 roles.",
+      "Python appears in 83% of the engineering postings.",
+      "Two thirds of the engineering postings state a travel percentage."
+    ],
+    "seo": {
+      "title": "Forward Deployed Engineer Jobs: 215 Postings Analyzed",
+      "description": "Who is hiring forward deployed engineers? We analyzed 215 postings for skills, experience, travel, remote work, internships, and new grad roles."
+    }
+  },
+  {
+    "id": "article-how-to-become-a-forward-deployed-engineer",
+    "slug": "how-to-become-a-forward-deployed-engineer",
+    "type": "article",
+    "issueNumber": "05",
+    "title": "How to Become a Forward Deployed Engineer",
+    "subtitle": "The skills, project, and 12-week plan that prepare you for the role",
+    "excerpt": "Learn the four skill groups employers ask for, how to build one project that proves them, and how to get in from software, data, consulting, or college.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Career Guide",
+      "Hiring"
+    ],
+    "coverImage": "/assets/articles/how-to-become-a-forward-deployed-engineer-cover.webp",
+    "coverAlt": "Six steps rising to the right, with the last one in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/how-to-become-a-forward-deployed-engineer.md",
+    "keyTakeaways": [
+      "Prove three things: production code, unclear requirements, and clear explanations.",
+      "One project with a real user beats five demos.",
+      "Entry-level routes exist, but most of those in our sample are at Palantir."
+    ],
+    "seo": {
+      "title": "How to Become a Forward Deployed Engineer: 12-Week Plan",
+      "description": "A practical plan to become a forward deployed engineer: the skills to learn, the project to build, resume advice, and entry-level routes."
+    }
+  },
+  {
+    "id": "article-forward-deployed-engineer-courses-certifications",
+    "slug": "forward-deployed-engineer-courses-certifications",
+    "type": "article",
+    "issueNumber": "06",
+    "title": "Forward Deployed Engineer Courses and Certifications",
+    "subtitle": "Which programs exist, who can join them, and whether employers ask for them",
+    "excerpt": "Employers rarely ask for a forward deployed engineer certificate. Compare the IBM, AWS, and Claude programs, and learn how to judge a paid bootcamp.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Career Guide",
+      "Certifications"
+    ],
+    "coverImage": "/assets/articles/forward-deployed-engineer-courses-certifications-cover.webp",
+    "coverAlt": "A stack of outlined cards with one solid gold card among them",
+    "publishedAt": "2026-12-30",
+    "level": "Foundations",
+    "readTimeMinutes": 3,
+    "body": "data/articles/forward-deployed-engineer-courses-certifications.md",
+    "keyTakeaways": [
+      "None of the postings we read asked for a general FDE certificate.",
+      "IBM's Coursera program is open to anyone. The AWS and Claude programs reportedly need a partner employer.",
+      "Pick a course for a specific gap, then prove the skill with a project."
+    ],
+    "seo": {
+      "title": "Forward Deployed Engineer Courses & Certifications",
+      "description": "Do you need a forward deployed engineer certification? Compare IBM, AWS, and Claude programs, and see what 155 job postings really ask for."
+    }
+  },
+  {
+    "id": "article-forward-deployed-engineer-interview",
+    "slug": "forward-deployed-engineer-interview",
+    "type": "article",
+    "issueNumber": "07",
+    "title": "Forward Deployed Engineer Interview Guide",
+    "subtitle": "The rounds, sample questions, and worked answers",
+    "excerpt": "FDE interviews often add two rounds many engineers haven't practiced: decomposition and a customer role-play. See worked answers, sample code, and a one-week plan.",
+    "category": "Careers",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Interviews",
+      "Python"
+    ],
+    "coverImage": "/assets/articles/forward-deployed-engineer-interview-cover.webp",
+    "coverAlt": "A problem splitting into smaller branches, with one path picked out in gold",
+    "publishedAt": "2026-12-30",
+    "level": "Production",
+    "readTimeMinutes": 5,
+    "body": "data/articles/forward-deployed-engineer-interview.md",
+    "keyTakeaways": [
+      "Prepare for decomposition and customer role-play, not only coding.",
+      "Clarify the goal before you propose a solution.",
+      "Practice code that handles failures, retries, and duplicates."
+    ],
+    "seo": {
+      "title": "Forward Deployed Engineer Interview: Questions & Answers",
+      "description": "Prepare for a forward deployed engineer interview: the rounds, a worked decomposition answer, a coding example, and a one-week practice plan."
+    }
+  }
+]

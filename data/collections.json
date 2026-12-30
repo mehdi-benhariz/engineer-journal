@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "slug": "forward-deployed-engineer",
+    "title": "The Forward Deployed Engineer Guide",
+    "description": "What the role is, what it pays, who is hiring, and how to get in. Seven articles built on 215 live job postings from 10 companies.",
+    "items": [
+      "what-is-a-forward-deployed-engineer",
+      "forward-deployed-engineer-vs-software-engineer",
+      "forward-deployed-engineer-salary",
+      "forward-deployed-engineer-jobs",
+      "how-to-become-a-forward-deployed-engineer",
+      "forward-deployed-engineer-courses-certifications",
+      "forward-deployed-engineer-interview"
+    ]
+  }
+]

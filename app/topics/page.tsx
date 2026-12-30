@@ -6,7 +6,7 @@ import { plural } from "@/lib/format";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 const lead =
-  "Everything in the journal by subject: AI and MCP, backend, DevOps, retrieval, and the architecture around them.";
+  "Everything in the journal by subject: AI and MCP, backend, DevOps, retrieval, the architecture around them, and engineering careers.";
 
 export const metadata: Metadata = pageMetadata({
   title: "Topics",

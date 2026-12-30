@@ -29,6 +29,8 @@ function render(tokens: Token[]): ReactNode[] {
         return <br key={i} />;
       case "link": {
         const { href, tokens: children } = token as Tokens.Link;
+        // Files in /assets are downloads, so they skip the client router.
+        if (href.startsWith("/assets/")) return <a key={i} href={href}>{render(children)}</a>;
         return /^https?:/.test(href) ? (
           <a key={i} href={href} target="_blank" rel="noopener noreferrer">{render(children)}</a>
         ) : (

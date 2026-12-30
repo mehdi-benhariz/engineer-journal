@@ -1,0 +1,433 @@
+company,role_group,title,location,published_us_dollar_pay,url
+Palantir,Software engineer,Backend Software Engineer - Application Development,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb
+Palantir,Software engineer,Backend Software Engineer - Data Connectors,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0
+Palantir,Software engineer,Backend Software Engineer - Defense,"Washington, D.C.","$135,000 - $200,000",https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c
+Palantir,Software engineer,Backend Software Engineer - Defense,"Palo Alto, CA","$135,000 - $200,000",https://jobs.lever.co/palantir/a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb
+Palantir,Software engineer,Backend Software Engineer - Defense,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5
+Palantir,Software engineer,Backend Software Engineer - Infrastructure,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/6fe5515f-f677-4d98-8ac2-1775a425f5e7
+Palantir,Software engineer,"Backend Software Engineer - Infrastructure, Foundations","New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/fb2d3222-dbd8-4e03-8d39-47b820e9509c
+Palantir,Software engineer,Full Stack Software Engineer - Application Development,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7
+Palantir,Software engineer,Full Stack Software Engineer - Sovereign AI Platform,"New York, NY","$145,000 - $200,000",https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c
+Palantir,Software engineer,Full Stack Software Engineer - Sovereign AI Platform,"London, United Kingdom","$145,000 - $200,000",https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878
+Palantir,Software engineer,Senior Backend Software Engineer - Application Development,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/7177acab-5c64-4005-9b28-93f33b3e172a
+Palantir,Software engineer,Senior Backend Software Engineer - Infrastructure,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/b5ad6660-8145-4be5-97e2-3799f2912f5b
+Palantir,Software engineer,Senior Front End Software Engineer - Application Development,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/d2a87a1d-63f4-4dcd-b0d0-f6be91fed4d3
+Palantir,Software engineer,Senior Software Engineer - Autonomous Systems,"Seattle, WA","$145,000 - $200,000",https://jobs.lever.co/palantir/88f8f593-af1f-4d27-9042-454c24a64d3f
+Palantir,Software engineer,Senior Software Engineer - Autonomous Systems,"New York, NY","$145,000 - $200,000",https://jobs.lever.co/palantir/bba1ecbc-e56d-48b0-b33a-aefcbffbd655
+Palantir,Software engineer,Senior Software Engineer - Autonomous Systems,"Washington, D.C.","$145,000 - $200,000",https://jobs.lever.co/palantir/d40d5d19-8f9e-4e6b-b4d3-b7457c90adec
+Palantir,Software engineer,Senior Software Engineer - Autonomous Systems,"Palo Alto, CA","$145,000 - $200,000",https://jobs.lever.co/palantir/d7030550-f80f-422c-965f-3120db433dea
+Palantir,Software engineer,Senior Software Engineer - Observability,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/8a95dba1-b814-4243-be14-eba1df340ceb
+Palantir,Software engineer,"Senior Software Engineer, Network Infrastructure","Seattle, WA","$135,000 - $200,000",https://jobs.lever.co/palantir/39c57909-ae76-4c86-9290-9fb50c689c4f
+Palantir,Software engineer,"Senior Software Engineer, Network Infrastructure","New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/55005ee7-4e06-4520-b569-f6e8f26745cb
+Palantir,Software engineer,"Senior Software Engineer, Network Infrastructure","Washington, D.C.","$135,000 - $200,000",https://jobs.lever.co/palantir/89a77547-8b74-45b2-8590-f04b16e19a59
+Palantir,Software engineer,"Senior Software Engineer, Substrate","Washington, D.C.","$145,000 - $200,000",https://jobs.lever.co/palantir/26176860-7b27-412a-9959-d8b8705acf53
+Palantir,Software engineer,"Senior Software Engineer, Substrate","New York, NY","$145,000 - $200,000",https://jobs.lever.co/palantir/68d690cf-fc8a-4755-9b69-abe13f93d262
+Palantir,Software engineer,"Senior Software Engineer, Substrate","Seattle, WA","$145,000 - $200,000",https://jobs.lever.co/palantir/c38bb622-6f8e-43a1-8ae7-32291da328a8
+Palantir,Software engineer,Software Engineer - Apollo Platform,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/8f308f3e-43d2-49c9-accd-cc7af0f1565c
+Palantir,Software engineer,Software Engineer - Apollo Platform,"Seattle, WA","$135,000 - $200,000",https://jobs.lever.co/palantir/afea07a8-2721-45e6-a9ca-6580f3f9783c
+Palantir,Software engineer,Software Engineer - Apollo Systems,"New York, NY","$145,000 - $200,000",https://jobs.lever.co/palantir/832e4652-5088-4e5b-aeac-1e82ec3ebad4
+Palantir,Software engineer,Software Engineer - Apollo Systems,"Seattle, WA","$145,000 - $200,000",https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821
+Palantir,Software engineer,"Software Engineer - Applied AI, Defense Applications","New York, NY","$145,000 - $200,000",https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a
+Palantir,Software engineer,"Software Engineer - Applied AI, Defense Applications","Washington, D.C.","$145,000 - $200,000",https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8
+Palantir,Software engineer,Software Engineer - Connectivity Platform and Product,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b
+Palantir,Software engineer,Software Engineer - Core Interfaces,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa
+Palantir,Software engineer,Software Engineer - Core Interfaces,"Palo Alto, CA","$135,000 - $200,000",https://jobs.lever.co/palantir/cf76738e-3030-42fa-92ac-a9446df956fc
+Palantir,Software engineer,Software Engineer - Defense Applications,"New York, NY","$145,000 - $200,000",https://jobs.lever.co/palantir/c288bb43-3c63-4557-bd96-600ef0d1b7a6
+Palantir,Software engineer,Software Engineer - Defense Applications,"Washington, D.C.","$145,000 - $200,000",https://jobs.lever.co/palantir/f7dbfdf1-0bb1-4c11-ac15-6a139cee3410
+Palantir,Software engineer,Software Engineer - Developer Productivity,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/3c84af24-b7aa-483e-b2c3-e1d83494fe15
+Palantir,Software engineer,Software Engineer - Edge AI Systems,"Seattle, WA","$145,000 - $200,000",https://jobs.lever.co/palantir/67110929-adea-41c3-851a-8882e222d9e4
+Palantir,Software engineer,Software Engineer - Environment Platform,"Seattle, WA","$135,000 - $200,000",https://jobs.lever.co/palantir/cd2423c6-da68-430c-8be5-0ae7eea36497
+Palantir,Software engineer,Software Engineer - Environment Platform,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/d5d83a8f-cb96-41cc-9612-c7224fbb2fbc
+Palantir,Software engineer,Software Engineer - Frontend Developer Productivity,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/71ed917e-850a-484b-9454-fa66bdf24540
+Palantir,Software engineer,Software Engineer – Query Engines,"New York, NY","$135,000 - $200,000",https://jobs.lever.co/palantir/a576c5ef-2a51-4522-9c98-bca5ac2abbb3
+Palantir,Deployment strategist,Deployment Strategist,"Chicago, IL","$110,000 - $170,000",https://jobs.lever.co/palantir/bc087dba-1e41-49e0-83bd-36832122363d
+Palantir,Deployment strategist,Deployment Strategist,"New York, NY","$110,000 - $170,000",https://jobs.lever.co/palantir/e0ab8226-b928-4e3a-bf87-08fe7b1ea595
+Palantir,Deployment strategist,Deployment Strategist - Intel,"Washington, D.C.","$110,000 - $170,000",https://jobs.lever.co/palantir/e5b8c2f0-aa26-4615-ba92-f4b5c175c112
+Palantir,Deployment strategist,Deployment Strategist - US Government,"New York, NY","$110,000 - $170,000",https://jobs.lever.co/palantir/30c2563d-9a16-4dd7-81e8-b6f646384199
+Palantir,Deployment strategist,Deployment Strategist - US Government,"Norfolk, VA","$110,000 - $170,000",https://jobs.lever.co/palantir/44d3394e-003e-4609-b864-ff141e233635
+Palantir,Deployment strategist,Deployment Strategist - US Government,"Laurel, MD","$110,000 - $170,000",https://jobs.lever.co/palantir/4775e970-ade8-4a0d-8145-9255dc4cbac9
+Palantir,Deployment strategist,Deployment Strategist - US Government,"Fayetteville, NC","$110,000 - $170,000",https://jobs.lever.co/palantir/5f39f83b-ef08-4ee8-afda-a2c77440598f
+Palantir,Deployment strategist,Deployment Strategist - US Government,"Honolulu, HI","$110,000 - $170,000",https://jobs.lever.co/palantir/6f5cf287-1d3e-4c10-abf6-18cf4c955ded
+Palantir,Deployment strategist,Deployment Strategist - US Government,"Kitsap, WA","$110,000 - $170,000",https://jobs.lever.co/palantir/802add74-04cf-479c-9479-ff3043940e29
+Palantir,Deployment strategist,Deployment Strategist - US Government,"Washington, D.C.","$110,000 - $170,000",https://jobs.lever.co/palantir/ead4e034-e6e1-4993-86d1-ad9b8e2933a5
+Palantir,Deployment strategist,Deployment Strategist - Warp Speed,"New York, NY","$110,000 - $170,000",https://jobs.lever.co/palantir/8c95f750-9d42-456e-91fd-464ad87e4b83
+Anthropic,Software engineer,"Model Performance Software Engineer, Claude Code","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5098025008
+Anthropic,Software engineer,"Security Software Engineer, Claude Code","San Francisco, CA | New York City, NY","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5501749008
+Anthropic,Software engineer,"Security Software Engineer, Detection & Response Platform","New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/4595463008
+Anthropic,Software engineer,"Senior Software Engineer, Full-stack","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $320,000",https://job-boards.greenhouse.io/anthropic/jobs/5174743008
+Anthropic,Software engineer,"Senior+ Software Engineer, Legal Tech","Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5435665008
+Anthropic,Software engineer,"Senior + Software Engineer, Search","San Francisco, CA | New York City, NY","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5422684008
+Anthropic,Software engineer,"Senior Staff Software Engineer, API","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5134895008
+Anthropic,Software engineer,"Software Engineer, Beneficial Deployments","San Francisco, CA | New York City, NY","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/4942024008
+Anthropic,Software engineer,"Software Engineer, Business Technology","New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5400153008
+Anthropic,Software engineer,"Software Engineer, Education","San Francisco, CA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5389305008
+Anthropic,Software engineer,"Software Engineer, Labs","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5017202008
+Anthropic,Software engineer,"Software Engineer, Model-to-Product Behavior Engineering","San Francisco, CA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5487188008
+Anthropic,Software engineer,"Software Engineer, Research Productivity","San Francisco, CA | New York City, NY","$405,000 — $625,000",https://job-boards.greenhouse.io/anthropic/jobs/5283063008
+Anthropic,Software engineer,"Software Engineer, Research Tools","San Francisco, CA | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA","$300,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/4981828008
+Anthropic,Software engineer,"Software Engineer, Tokens and Prompt Structures","San Francisco, CA | New York City, NY","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5421263008
+Anthropic,Software engineer,"Staff + Senior Software Engineer, Inference Infrastructure","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5245851008
+Anthropic,Software engineer,"Staff / Senior Software Engineer, Security Fusion Platform","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5434559008
+Anthropic,Software engineer,"Staff+ Software Engineer, Access Programs","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5433814008
+Anthropic,Software engineer,"Staff+ Software Engineer, Account Abuse","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5123039008
+Anthropic,Software engineer,"Staff+ Software Engineer, Account Abuse (Machine Learning)","San Francisco, CA | New York City, NY","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5436293008
+Anthropic,Software engineer,"Staff+ Software Engineer, Account Creation","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5433813008
+Anthropic,Software engineer,"Staff Software Engineer, Android","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/4899511008
+Anthropic,Software engineer,"Staff+ Software Engineer, Auth & Identity","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5398227008
+Anthropic,Software engineer,"Staff+ Software Engineer, Backend","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5174755008
+Anthropic,Software engineer,"Staff+ Software Engineer, Billing Platform","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5146298008
+Anthropic,Software engineer,"Staff+ Software Engineer, Caching","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5301737008
+Anthropic,Software engineer,"Staff+ Software Engineer, Capacity Engineering","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5310731008
+Anthropic,Software engineer,"Staff+ Software Engineer, Claude App Infrastructure","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5065894008
+Anthropic,Software engineer,"Staff Software Engineer, Claude Code","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $625,000",https://job-boards.greenhouse.io/anthropic/jobs/5383610008
+Anthropic,Software engineer,"Staff+ Software Engineer, Claude Design","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5477746008
+Anthropic,Software engineer,"Staff+ Software Engineer, Claude for Platforms","San Francisco, CA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5392335008
+Anthropic,Software engineer,"Staff+ Software Engineer, Claude Managed Agents","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5395767008
+Anthropic,Software engineer,"Staff+ Software Engineer, Claude Science","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5412734008
+Anthropic,Software engineer,"Staff Software Engineer, Code RL","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $625,000",https://job-boards.greenhouse.io/anthropic/jobs/5370690008
+Anthropic,Software engineer,"Staff+ Software Engineer, Consumer","New York City, NY; San Francisco, CA; Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5477652008
+Anthropic,Software engineer,"Staff+ Software Engineer, Cybersecurity Products","San Francisco, CA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5063007008
+Anthropic,Software engineer,"Staff+ Software Engineer, Databases","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5301750008
+Anthropic,Software engineer,"Staff+ Software Engineer, Data Infrastructure","Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5114768008
+Anthropic,Software engineer,"Staff+ Software Engineer, Deployment","Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5466480008
+Anthropic,Software engineer,"Staff+ Software Engineer, Developer Acceleration","San Francisco, CA | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5290360008
+Anthropic,Software engineer,"Staff+ Software Engineer, Developer Experience","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5510980008
+Anthropic,Software engineer,"Staff+ Software Engineer, Developer Productivity","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $625,000",https://job-boards.greenhouse.io/anthropic/jobs/5110511008
+Anthropic,Software engineer,"Staff+ Software Engineer, Distributed Systems","New York City, NY; San Francisco, CA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5424404008
+Anthropic,Software engineer,"Staff+ Software Engineer, Enterprise AI Products","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5368034008
+Anthropic,Software engineer,"Staff+ Software Engineer, Enterprise Connectivity","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5173120008
+Anthropic,Software engineer,"Staff+ Software Engineer, Enterprise (Full Stack)","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5454882008
+Anthropic,Software engineer,"Staff+ Software Engineer, Enterprise Knowledge Work","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5289450008
+Anthropic,Software engineer,"Staff+ Software Engineer, Enterprise (Platform)","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5288742008
+Anthropic,Software engineer,"Staff Software Engineer, Environments Infrastructure","San Francisco, CA | New York City, NY","$405,000 — $605,000",https://job-boards.greenhouse.io/anthropic/jobs/5367436008
+Anthropic,Software engineer,"Staff+ Software Engineer, Experimentation","San Francisco, CA | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5290468008
+Anthropic,Software engineer,"Staff Software Engineer, Finance Engineering","New York City, NY; San Francisco, CA; Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5457716008
+Anthropic,Software engineer,"Staff+ Software Engineer, Full-stack","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5174747008
+Anthropic,Software engineer,"Staff+ Software Engineer, GRC Platform","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5250091008
+Anthropic,Software engineer,"Staff Software Engineer, Growth","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5363469008
+Anthropic,Software engineer,"Staff Software Engineer, GTM AI Engineering","Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5390966008
+Anthropic,Software engineer,"Staff+ Software Engineer, Inference Velocity","Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5257650008
+Anthropic,Software engineer,"Staff+ Software Engineer, Infrastructure (Distributed Systems)","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/4970314008
+Anthropic,Software engineer,"Staff Software Engineer, iOS","San Francisco, CA, New York City, NY, Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/4572744008
+Anthropic,Software engineer,"Staff+ Software Engineer, Memory & Search","New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5456453008
+Anthropic,Software engineer,"Staff+ Software Engineer, ML Inference Path","San Francisco, CA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5419869008
+Anthropic,Software engineer,"Staff+ Software Engineer, ML Sampling Path","San Francisco, CA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5419868008
+Anthropic,Software engineer,"Staff+ Software Engineer, Multi-Agent Systems","New York City, NY; San Francisco, CA; Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5505465008
+Anthropic,Software engineer,"Staff+ Software Engineer, Observability","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5139910008
+Anthropic,Software engineer,"Staff+ Software Engineer, Payment Fraud","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5325909008
+Anthropic,Software engineer,"Staff+ Software Engineer, People Products","Remote-Friendly (Travel Required) | San Francisco, CA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5119468008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5157847008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform Acceleration","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5451889008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform Connectivity","London, UK; San Francisco, CA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5394948008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform Distribution","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5397005008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform Intelligence","San Francisco, CA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5472201008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform Portability","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5397131008
+Anthropic,Software engineer,"Staff+ Software Engineer, Platform Safety","New York City, NY; San Francisco, CA; Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5458794008
+Anthropic,Software engineer,"Staff+ Software Engineer, Privacy","London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5383114008
+Anthropic,Software engineer,"Staff Software Engineer, Product","San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5026097008
+Anthropic,Software engineer,"Staff+ Software Engineer, Product Sandboxing","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5394943008
+Anthropic,Software engineer,"Staff+ Software Engineer, Public Sector","Remote-Friendly, United States; San Francisco, CA | New York City, NY | Washington, DC","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5205704008
+Anthropic,Software engineer,"Staff+ Software Engineer, Safeguards","San Francisco, CA | New York City, NY","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/4951844008
+Anthropic,Software engineer,"Staff+ Software Engineer, Safeguards Data","New York City, NY","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5379140008
+Anthropic,Software engineer,"Staff+ Software Engineer, Safeguards Evals","New York City, NY; San Francisco, CA; Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5477379008
+Anthropic,Software engineer,"Staff+ Software Engineer, Safeguards Human Review Tooling","New York City, NY; San Francisco, CA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5342935008
+Anthropic,Software engineer,"Staff+ Software Engineer, Safeguards Model Releases","New York City, NY; San Francisco, CA; Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5505736008
+Anthropic,Software engineer,"Staff+ Software Engineer, STEM","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5468901008
+Anthropic,Software engineer,"Staff+ Software Engineer, Storage + Transfer","San Francisco, CA | New York City, NY","$320,000 — $405,000",https://job-boards.greenhouse.io/anthropic/jobs/5428950008
+Anthropic,Software engineer,"Staff Software Engineer, Support Technology","San Francisco, CA | New York City, NY | Seattle, WA","$405,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5478876008
+Anthropic,Software engineer,"Staff+ Software Engineer, VectorDB","New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5458044008
+Anthropic,Software engineer,"Staff + Sr. Software Engineer, Cloud Inference","San Francisco, CA | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5436684008
+Anthropic,Software engineer,"Staff + Sr. Software Engineer, Cloud Inference Launch Engineering","San Francisco, CA | Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5436697008
+Anthropic,Software engineer,"Staff + Sr. Software Engineer, Scaling","New York City, NY; San Francisco, CA; Seattle, WA","$320,000 — $485,000",https://job-boards.greenhouse.io/anthropic/jobs/5436703008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Beneficial Deployments (Global & Public Health)","San Francisco, CA | New York City, NY","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5471361008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Beneficial Deployments (Non-Profits)","San Francisco, CA | New York City, NY","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5484035008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Commercial","San Francisco, CA | New York City, NY","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5192805008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Cyber Partnerships","San Francisco, CA | New York City, NY","$240,000 — $380,000",https://job-boards.greenhouse.io/anthropic/jobs/5515203008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Cyber Specialist","San Francisco, CA | New York City, NY","$300,000 — $400,000",https://job-boards.greenhouse.io/anthropic/jobs/5445806008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Democratic Partnerships","San Francisco, CA | New York City, NY","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5473198008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Enterprise Tech","San Francisco, CA | New York City, NY | Seattle, WA","$240,000 — $380,000",https://job-boards.greenhouse.io/anthropic/jobs/5383335008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Financial Institutions (FSI)","Boston, MA; New York City, NY; San Francisco, CA; Washington, DC","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5472099008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Healthcare & Life Sciences","Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5345085008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Industries","New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/4461444008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Partnerships","San Francisco, CA | New York City, NY | Seattle, WA","$275,000 — $380,000",https://job-boards.greenhouse.io/anthropic/jobs/5300430008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Public Sector","Washington, DC","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5382518008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Public Sector (Federal Civilian)","New York City, NY; San Francisco, CA; Washington, DC","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5455627008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Public Sector (GovTech)","Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5460211008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Public Sector (National Laboratories)","New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC","$240,000 — $305,000",https://job-boards.greenhouse.io/anthropic/jobs/5515594008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Public Sector (State & Local Government)","Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5455618008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Startups","San Francisco, CA | New York City, NY","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5406982008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Strategic Enterprise Tech","San Francisco, CA | New York City, NY | Seattle, WA","$240,000 — $380,000",https://job-boards.greenhouse.io/anthropic/jobs/5409008008
+Anthropic,Solutions or applied AI architect,"Applied AI Architect, Technology Partnerships","San Francisco, CA | New York City, NY","$240,000 — $315,000",https://job-boards.greenhouse.io/anthropic/jobs/5491480008
+OpenAI,Software engineer,"Software Engineer, Scaled Abuse",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/3c67f712-697d-48d8-b05c-01be896e61da
+OpenAI,Software engineer,"Software Engineer, Data Infrastructure",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156
+OpenAI,Software engineer,"Software Engineer, Developer Productivity",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349
+OpenAI,Software engineer,"Software Engineer, Observability",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/d4dcd344-40cf-44d6-a7dd-172118eb0842
+OpenAI,Software engineer,"Software Engineer, Collective Communication",San Francisco,$380K – $500K,https://jobs.ashbyhq.com/openai/340c0c22-8d8f-4232-b17e-f642b64c25c3
+OpenAI,Software engineer,"Software Engineer, Security Observability",San Francisco,$293K – $325K,https://jobs.ashbyhq.com/openai/1e4e9985-babf-4bd9-8fe8-a2016250780d
+OpenAI,Software engineer,"Software Engineer, Financial Engineering",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/4ef5bf23-cf0e-4b97-a639-11f963c99b88
+OpenAI,Software engineer,"Software Engineer, Integrity Foundations",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/991948b7-0305-4125-bb9a-625f5bc24189
+OpenAI,Software engineer,"Software Engineer, Youth Well-Being",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f
+OpenAI,Software engineer,"Software Engineer, Fleet Management",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/7809102e-e82a-4678-bf7c-221de8acc0d6
+OpenAI,Software engineer,"Software Engineer, Fleet Infrastructure",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/a58add97-1968-4d5c-b504-ab62bea12df3
+OpenAI,Software engineer,"Software Engineer, Full Stack (People Innovation Labs)",US - Remote,$153K – $385K,https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e
+OpenAI,Software engineer,"Software Engineer, Research Sandboxing",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a
+OpenAI,Software engineer,"Software Engineer, Frontier Systems - Power Management",San Francisco,$295K – $445K,https://jobs.ashbyhq.com/openai/633d5574-92e4-4327-9783-7ea831223dea
+OpenAI,Software engineer,"Software Engineer, Compute Foundations Systems",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/770d5c3f-4e72-4b49-aec4-d444e8ad7a64
+OpenAI,Software engineer,"Software Engineer, Compute - Storage",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/7649205e-20dc-4bb4-9358-69474a851132
+OpenAI,Software engineer,"Software Engineer, Resilience Engineering",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7
+OpenAI,Software engineer,"Backend Software Engineer, Gov","Washington, DC",$207K – $385K,https://jobs.ashbyhq.com/openai/a90cdb7c-1c33-4fca-9a96-26c236006f14
+OpenAI,Software engineer,"Software Engineer, Hardware Health",San Francisco,$250K – $445K,https://jobs.ashbyhq.com/openai/d7efc55b-2fde-4d3f-ae34-2e467f02a57c
+OpenAI,Software engineer,"Software Engineer, Privacy Engineering",San Francisco,$230K – $325K,https://jobs.ashbyhq.com/openai/07153f7c-7e8b-4283-a879-cb07a224e083
+OpenAI,Software engineer,"Software Engineer, Habitat (Online Data)",Seattle,$266K – $445K,https://jobs.ashbyhq.com/openai/460b4295-3803-4dda-983d-3b0fea0b0fc4
+OpenAI,Software engineer,"Control Systems Software Engineer, Robotics",San Francisco,$380K – $460K,https://jobs.ashbyhq.com/openai/60573bf4-13ad-4933-aba7-729f428e9f69
+OpenAI,Software engineer,Robotics Software Engineer,San Francisco,$255K – $325K,https://jobs.ashbyhq.com/openai/fabfc6c5-57b5-49ba-aae9-e7dd5d7030ca
+OpenAI,Software engineer,"Software Engineer, Research - Human Data",San Francisco,$295K – $385K,https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228
+OpenAI,Software engineer,"Software Engineer, GPU Infrastructure - HPC",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/f58cb1eb-9642-4a4d-a14d-d7a57d583a11
+OpenAI,Software engineer,"Software Engineer, Identity Infrastructure",San Francisco,$230K – $325K,https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db
+OpenAI,Software engineer,"Software Engineer, Integrity Foundations - London","London, UK",$266K – $445K,https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945
+OpenAI,Software engineer,"Software Engineer, Safety Data Flywheel",San Francisco,$293K – $385K,https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa
+OpenAI,Software engineer,"Software Engineer, Database Systems",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/2b5e8e15-7952-4170-a927-2ad68e318ed6
+OpenAI,Software engineer,"Software Engineer, Core Services",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/21bfde35-ffec-42d2-a2c6-8a03dad789d5
+OpenAI,Software engineer,"Software Engineer, Caching Infrastructure",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/a20b7fc6-6f01-4618-ba35-37b40083f93e
+OpenAI,Software engineer,"Software Engineer, Cloud Infrastructure",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/12342ebb-dcd4-45e2-b875-fc5447fdb7d8
+OpenAI,Software engineer,"Full-Stack Software Engineer, Intelligence & Investigations",San Francisco,$266K – $385K,https://jobs.ashbyhq.com/openai/52c72cb9-7c44-4cba-b440-e05262a38491
+OpenAI,Software engineer,"Full Stack Software Engineer, Growth",San Francisco,$266K – $385K,https://jobs.ashbyhq.com/openai/77bc0b3a-35c1-4ecf-99c7-1b3b19d959ca
+OpenAI,Software engineer,"Software Engineer, Research Developer Productivity",San Francisco,$230K – $325K,https://jobs.ashbyhq.com/openai/e6d5ca02-f30b-4ac5-a69d-c947efb430f9
+OpenAI,Software engineer,Software Engineer - Privacy & Compliance,San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/23b158fe-709e-4bf5-856c-d10953d32f60
+OpenAI,Software engineer,"Software Engineer, Infrastructure Security",US - Remote,$266K – $445K,https://jobs.ashbyhq.com/openai/98ad9beb-4f91-496c-bd16-ac0b2a8d5bb2
+OpenAI,Software engineer,"Software Engineer, Monetization Delivery",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/a4ea79c8-e79f-4126-8c1f-032289024961
+OpenAI,Software engineer,"Software Engineer, ChatGPT Infrastructure",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/e6981259-c1d0-46de-8376-56bde28cfb10
+OpenAI,Software engineer,"Embedded Systems Software Engineer, Linux Kernel & BSP | Consumer Devices",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/20f525b7-f958-4c95-a055-f914ab3adb95
+OpenAI,Software engineer,"Software Engineer, Monetization Product & Platform",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/c51e48ce-31ad-4176-a6d5-4a785b44ab73
+OpenAI,Software engineer,"Software Engineer, Codex Enterprise",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/89f58eb2-519f-4a36-8be0-2e594724e1bc
+OpenAI,Software engineer,"Principal Software Engineer, ChatGPT Education and Learning",San Francisco,$459K – $536K,https://jobs.ashbyhq.com/openai/40de0618-fb19-443d-85fd-ba690d3721a8
+OpenAI,Software engineer,"Software Engineer, Build Systems / CI",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/202eb061-23d7-4a58-80c8-bc3b41e56d39
+OpenAI,Software engineer,"Software Engineer, Platform Systems",San Francisco,$380K – $500K,https://jobs.ashbyhq.com/openai/5e4ed6d1-2417-4bf5-bae0-905931c488e3
+OpenAI,Software engineer,"Software Engineer, Delivery / CD",San Francisco,$230K – $490K,https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2
+OpenAI,Software engineer,"Software Engineer, Localization",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/deff9215-217d-4392-825e-7788cb8205f3
+OpenAI,Software engineer,"Software Engineer, Full-Stack - Core Experimentation",Seattle,$347K – $445K,https://jobs.ashbyhq.com/openai/73e56947-5d8b-414d-a0ac-9dc9b04e2406
+OpenAI,Software engineer,"Software Engineer, Infrastructure - Core Experimentation",Seattle,$347K – $385K,https://jobs.ashbyhq.com/openai/823a05bf-33fb-4d94-9dd8-571723d27b1a
+OpenAI,Software engineer,"Software Engineer, Codex Core Agents",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/7ade7a12-845c-4e3a-af23-c028420bd181
+OpenAI,Software engineer,"Principal Software Engineer, Infrastructure Security",US - Remote,$401K – $510K,https://jobs.ashbyhq.com/openai/ace42c6d-8663-4b30-9337-ec70cf071d73
+OpenAI,Software engineer,"Software Engineer, Infrastructure - Analytics Platform",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/e44bfa94-0b82-4d0c-b224-02155b76eea9
+OpenAI,Software engineer,"Software Engineer, Foundations Search",San Francisco,$266K – $455K,https://jobs.ashbyhq.com/openai/40ed6975-ef61-4807-b748-37c2fa2b76c7
+OpenAI,Software engineer,"Connectivity Software Engineer, Consumer Devices",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/9b2c68f2-5ce8-44f9-a30c-d8016ac66d86
+OpenAI,Software engineer,"Full Stack Software Engineer, Agent Enablement",San Francisco,$255K – $405K,https://jobs.ashbyhq.com/openai/2d7f1028-ce9b-49c7-acc8-782714ca1cf4
+OpenAI,Software engineer,"Software Engineer, Compute Infrastructure",San Francisco,$230K – $405K,https://jobs.ashbyhq.com/openai/ca300a6d-a2a7-4580-aad7-323fbdfee7b1
+OpenAI,Software engineer,"Software Engineer, Capacity Analysis & Tooling",San Francisco,$266K – $385K,https://jobs.ashbyhq.com/openai/11c51b12-3ba0-4a7a-a0d2-ed0661324dc3
+OpenAI,Software engineer,"Backend Software Engineer, Applied Foundations",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/b398e1c6-0c32-4464-bb34-6ccda901b688
+OpenAI,Software engineer,"Full-Stack Software Engineer, Applied Foundations",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/f873dd71-46c9-4be1-8580-bc67c56b4cad
+OpenAI,Software engineer,"Systems Software Engineer, BMC & Management Plane",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/21229750-8bd1-4134-a20e-2a8922b88806
+OpenAI,Software engineer,"Software Engineer, Core Network Engineering",San Francisco,$230K – $342K,https://jobs.ashbyhq.com/openai/1fec5ecd-5b7b-45bc-bc8c-ac7184565551
+OpenAI,Software engineer,"Software Engineer, Developer Productivity - Inference Runtime",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/9d48e2e6-41a9-4a90-8b3b-6cc960e95c2f
+OpenAI,Software engineer,"Software Engineer, API Safety",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/990397de-c00c-4577-b093-d8c82b4e9145
+OpenAI,Software engineer,"Software Engineer, Ad Formats",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/0b212a4a-6709-4da8-b59d-283a9bbf812e
+OpenAI,Software engineer,"Software Engineer, Monetization ML Infrastructure",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/348ac6bf-a5c3-43d1-a14a-5f1a3c8d90fa
+OpenAI,Software engineer,Host Systems Software Engineer,San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/87e5f8c3-3337-480a-9db2-e4cef5db909b
+OpenAI,Software engineer,"Software Engineer, Cloud Agents",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/f6278b60-dd42-4aa8-a3cd-c105f75ae8ae
+OpenAI,Software engineer,"Software Engineer, API Multicloud",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/4070d52e-0263-4cd5-9107-052b4ecc1209
+OpenAI,Software engineer,"Systems Software Engineer, Security, First Party Hardware",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/1c48f39f-60ea-4636-87ed-8b4b4f5243e5
+OpenAI,Software engineer,"Full Stack Software Engineer, ChatGPT ImageGen",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/6b47238e-025a-4350-b270-2f3564002fcc
+OpenAI,Software engineer,"Software Engineer, Private Computing",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/0f887fe6-39f4-44f6-8ee5-230c3002f0d7
+OpenAI,Software engineer,"Full Stack Software Engineer, Consumer Verticals",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/39e06ef9-5e62-425d-81e2-e8690188011f
+OpenAI,Software engineer,"Founding Full Stack Software Engineer, Legal",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/fcb0ed1a-9329-4e8f-8aab-92bb626d8141
+OpenAI,Software engineer,"Software Engineer, ChatGPT Shopping",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/ca54cd23-2bcc-4327-bcb6-46d81ed414a8
+OpenAI,Software engineer,"Software Engineer, Ads Integrity",San Francisco,$293K – $385K,https://jobs.ashbyhq.com/openai/596e543a-0ab9-471e-a1ff-40fd55c74fce
+OpenAI,Software engineer,"Software Engineer, AI accelerator Runtime",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/9248eab6-74e0-4940-98eb-ca09b17da532
+OpenAI,Software engineer,"Software Engineer, Privacy Engineering (Lawful Access)",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/e99105f1-0a15-4f25-9538-60312568f835
+OpenAI,Software engineer,Software Engineer - Data Aquisition (systems),San Francisco,$295K – $536K,https://jobs.ashbyhq.com/openai/70aaaafa-fe2f-4409-9a72-c0faf50d7d01
+OpenAI,Software engineer,"Software Engineer, Enterprise Verticals",San Francisco,$293K – $325K,https://jobs.ashbyhq.com/openai/3229b152-015f-49ad-9921-9c9de95570c8
+OpenAI,Software engineer,"Software Engineer, API Multimodal",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/96de8acb-556e-451b-bc84-7124bb4b0a20
+OpenAI,Software engineer,"Software Engineer, API Agents",San Francisco,$295K – $445K,https://jobs.ashbyhq.com/openai/a6ab3111-7092-4da2-a7a6-71e01351bfda
+OpenAI,Software engineer,"Software Engineer, API SDK",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411
+OpenAI,Software engineer,"Software Engineer, API Enterprise Controls",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/4c0a6cb6-d365-4e5b-bdff-c093d951026d
+OpenAI,Software engineer,"Staff Software Engineer, Identity",San Francisco,$347K – $405K,https://jobs.ashbyhq.com/openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1
+OpenAI,Software engineer,"Frontend Software Engineer, ChatGPT Space",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/1f99d5d3-4512-4247-aaba-3133a3dabf5a
+OpenAI,Software engineer,Full Stack Software Engineer - Codex for Finance,New York City,$347K – $385K,https://jobs.ashbyhq.com/openai/099dd6af-b017-4a60-85d5-4c79da3a9ead
+OpenAI,Software engineer,"Software Engineer, Plugin Developer Platform",San Francisco,$185K – $490K,https://jobs.ashbyhq.com/openai/71838fdf-4476-490c-81b6-4bf0746f6774
+OpenAI,Software engineer,"Full Stack Software Engineer, Growth Pricing",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67
+OpenAI,Software engineer,"Software Engineer, Model Runtime",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/ec317080-e2d2-4a73-93e6-e0a9ae6fdf96
+OpenAI,Software engineer,"Software Engineer, Presence",San Francisco,$347K – $469K,https://jobs.ashbyhq.com/openai/1327d083-c932-4aed-aadc-57586521ee60
+OpenAI,Software engineer,"Full Stack Software Engineer, DotCom",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/60f8bcbc-3ca5-42f4-a73b-e864a6340a16
+OpenAI,Software engineer,"Software Engineer, Native Learning Experiences",San Francisco,$266K – $385K,https://jobs.ashbyhq.com/openai/1098311d-3a07-40ad-8107-6245a492a0b3
+OpenAI,Software engineer,"Software Engineer, Safety Engineering",San Francisco,$207K – $385K,https://jobs.ashbyhq.com/openai/9371f837-70ef-4387-a4b7-70f252b04aa5
+OpenAI,Software engineer,"Software Engineer, Host Assurance",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/0b9e565a-ae5f-40fc-8350-b59f71f76df1
+OpenAI,Software engineer,"Full Stack Software Engineer, Product Explorations",San Francisco,$207K – $385K,https://jobs.ashbyhq.com/openai/4d1ede8c-3d4c-4503-8408-81e4b68c5c91
+OpenAI,Software engineer,"Software Engineer, HSM Infrastructure Security, Consumer Devices",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/a14780e7-0316-478c-8e6a-d7629c31c49d
+OpenAI,Software engineer,"Software Engineer, Manufacturing Infrastructure",San Francisco,$310K – $460K,https://jobs.ashbyhq.com/openai/3b08148d-085e-4835-9934-1b7f60e0fdce
+OpenAI,Software engineer,"Software Engineer, AI for Chip Design",San Francisco,$266K – $468K,https://jobs.ashbyhq.com/openai/56d541d3-02b5-44d8-b40b-4df72cdd0405
+OpenAI,Software engineer,"Software Engineer, Healthcare",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/4923fd3e-acf2-4551-91ad-5a92ca81455b
+OpenAI,Software engineer,"Software Engineer, API Frontiers",New York City,$266K – $445K,https://jobs.ashbyhq.com/openai/b6a86e39-8059-4ccf-8d33-1bf5bd92fa86
+OpenAI,Software engineer,"Software Engineer, Compute Foundations",San Francisco,$255K – $490K,https://jobs.ashbyhq.com/openai/40f2f959-20f8-40ca-8b8c-154b6774193a
+OpenAI,Software engineer,"Software Engineer, Plugin Ecosystem",San Francisco,$185K – $490K,https://jobs.ashbyhq.com/openai/e42305bf-2266-4dff-82ad-42be7ddac495
+OpenAI,Software engineer,"Full-Stack Staff Software Engineer, Consumer Monetization",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/d4cd5172-d4bc-4f9e-956e-c6bcaef1c355
+OpenAI,Software engineer,"Staff Software Engineer, Payments & Billing, Consumer Monetization",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/b3fcdad3-abcb-4612-8fd9-a69e17210f0f
+OpenAI,Software engineer,"Staff Android Software Engineer, Consumer Monetization",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/76c2a136-4e93-4e1a-bbdf-de4268498838
+OpenAI,Software engineer,"Software Engineer, CI/CD & ML Infrastructure",San Francisco,$318K – $485K,https://jobs.ashbyhq.com/openai/a5dd77a2-9ab1-4165-98aa-c7bb0260985b
+OpenAI,Software engineer,"Software Engineer, IP Infrastructure",San Francisco,$266K – $405K,https://jobs.ashbyhq.com/openai/33acf0e2-5c11-46d7-9dc9-417f5537139b
+OpenAI,Software engineer,"Software Engineer, Product Velocity",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/9909555b-3dc4-4ba2-859e-43eae7c97a34
+OpenAI,Software engineer,"Software Engineer, Implicit Signals",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/c7bcdaec-9714-44b0-8ba8-adc824594b54
+OpenAI,Software engineer,"Software Engineer, Enterprise Controls",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/88164d12-c8ed-4b62-ae26-dcb6f1cc8482
+OpenAI,Software engineer,"Software Engineer, Shop/Feed Ads",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/4d7145cf-ef4e-4a39-b1ef-b58e4e5c06d2
+OpenAI,Software engineer,"Full Stack Software Engineer, Sales Platform",San Francisco,$266K – $455K,https://jobs.ashbyhq.com/openai/1f7c6071-ad3a-4903-9b05-4684f5c1a7c8
+OpenAI,Software engineer,"Software Engineer, Life Sciences",San Francisco,$347K – $450K,https://jobs.ashbyhq.com/openai/4f0d64b8-bfa7-4c30-9972-a10d74b49075
+OpenAI,Software engineer,"Software Engineer, Cooperative AI",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/7613aca3-9dd8-41cd-b114-06ef4de967a9
+OpenAI,Software engineer,"Full-Stack Software Engineer, Child Safety Tools & Systems",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47
+OpenAI,Software engineer,"Software Engineer, HSM Infrastructure Security, Consumer Devices",Seattle,$347K – $445K,https://jobs.ashbyhq.com/openai/96475a30-5aa1-4c56-802d-fe8a54c9cbd9
+OpenAI,Software engineer,"Software Engineer, Full Stack — Dots",New York City,$347K – $385K,https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445
+OpenAI,Software engineer,"Frontend Software Engineer, Dots",New York City,$347K – $385K,https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981
+OpenAI,Software engineer,"Software Engineer, Full Stack — ChatGPT Voice",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22
+OpenAI,Software engineer,"Software Engineer, TPU Compilers",San Francisco,$380K – $500K,https://jobs.ashbyhq.com/openai/0a6f6736-8743-4528-b17c-4e1f4f8ea45c
+OpenAI,Software engineer,"Software Engineer, Backend — Dots",New York City,$347K – $385K,https://jobs.ashbyhq.com/openai/341a5ad4-9134-4bad-88e1-2ce0f70bf519
+OpenAI,Software engineer,"Principal Software Engineer, Productivity",New York City,$401K – $536K,https://jobs.ashbyhq.com/openai/dd9c7c04-7181-4c65-9c6a-0e04313e3707
+OpenAI,Software engineer,"Founding Software Engineer, Physical Engineering",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/2c646ef9-6f93-4124-9d51-964d2c5aa783
+OpenAI,Software engineer,"Software Engineer, Infranomics",San Francisco,$385K – $445K,https://jobs.ashbyhq.com/openai/b6e0d9c6-a5ad-4d27-ad67-fde760e277b6
+OpenAI,Software engineer,"Software Engineer, Traffic Infrastructure",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/1d386acc-5fe0-44ed-b288-a6b1b891c9a8
+OpenAI,Software engineer,"Software Engineer, Agent Identity",San Francisco,$350K – $405K,https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0
+OpenAI,Software engineer,"Staff Backend Software Engineer, Financial Engineering",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/02b170ae-de32-46f5-8ef1-844b268681fe
+OpenAI,Software engineer,"Founding Full Stack Software Engineer, Consulting",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/80c40695-5cd7-4206-96b6-873158a8e696
+OpenAI,Software engineer,"Software Engineer, Cyber Safeguards",San Francisco,$230K – $325K,https://jobs.ashbyhq.com/openai/f430a2e7-78a8-40bc-8501-b7ff191ecad6
+OpenAI,Software engineer,"Software Engineer, Agent Platform",San Francisco,$230K – $385K,https://jobs.ashbyhq.com/openai/783704d7-5afa-45aa-899b-1d6799f73004
+OpenAI,Software engineer,"Software Engineer, Distributed Systems Reliability",Seattle,$266K – $445K,https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23
+OpenAI,Software engineer,"Full Stack Software Engineer, ChatGPT Finances",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/26cfb873-f30a-4a13-b7b6-52833ea48ec9
+OpenAI,Software engineer,"Full Stack Software Engineer, Consumer Health",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/cc1ea124-47ad-4b81-9e4e-0c69e525b62a
+OpenAI,Software engineer,"Full Stack Software Engineer, Travel",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/2320fe69-df26-4d1d-ada6-d1a46c0e68a1
+OpenAI,Software engineer,"Full Stack Software Engineer, Dots for Companies",San Francisco,$347K – $385K,https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04
+OpenAI,Software engineer,"Software Engineer, Identity Platform",San Francisco,$266K – $445K,https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4
+OpenAI,Software engineer,"Software Engineer, Backend — ChatGPT Voice",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a
+OpenAI,Software engineer,"Software Engineer, Space Foundations — Real-Time Systems",Seattle,$347K – $445K,https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866
+OpenAI,Software engineer,"Software Engineer, Space Foundations — Search & Databases",Seattle,$347K – $445K,https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092
+OpenAI,Software engineer,"Software Engineer, Businesses on ChatGPT",San Francisco,$347K – $445K,https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479
+OpenAI,Software engineer,"Software Engineer, Inference Services - Multicloud",San Francisco,$266K – $400K,https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b
+OpenAI,Software engineer,"Principal Full Stack Software Engineer, ChatSRE",Mountain View,$385K – $445K,https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e
+OpenAI,Software engineer,"Principal Software Engineer, ChatSRE",Mountain View,$385K – $425K,https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a
+OpenAI,Software engineer,"Software Engineer, Model Serving Platform (Performance)",San Francisco,$401K – $510K,https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09
+OpenAI,Software engineer,"Software Engineer, Workplace Systems",Mountain View,$347K – $445K,https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f
+OpenAI,Solutions or applied AI architect,Applied AI Architect- West,San Francisco,$156.6K – $276K,https://jobs.ashbyhq.com/openai/98a36c10-3497-4955-9cc0-a6f211e4dc1b
+OpenAI,Solutions or applied AI architect,Applied AI Architect,New York City,$156.6K – $276K,https://jobs.ashbyhq.com/openai/e665817a-bf86-4208-8cf3-c1754c28b401
+OpenAI,Solutions or applied AI architect,"Applied AI Architect, Digital Natives",San Francisco,$221K – $278K,https://jobs.ashbyhq.com/openai/3a64da1c-bf29-4e52-baa3-a8f35f16ff74
+OpenAI,Solutions or applied AI architect,"Applied AI Architect, Healthcare & Life Sciences",San Francisco,$221K – $278K,https://jobs.ashbyhq.com/openai/1baad891-43b8-4e2a-9e6c-f68741e718a4
+OpenAI,Solutions or applied AI architect,"Applied AI Architect, Cyber",San Francisco,$295K – $345K,https://jobs.ashbyhq.com/openai/b46ffd99-f9f2-440c-ac13-448eb7911ad6
+OpenAI,Solutions or applied AI architect,"Applied AI Architect, Government","Washington, DC",$234K – $335K,https://jobs.ashbyhq.com/openai/6882c919-600e-43c8-92f9-803d4eb3bcd2
+OpenAI,Solutions or applied AI architect,Applied AI Architect,US - Remote,$156.6K – $276K,https://jobs.ashbyhq.com/openai/be87a51f-067f-499c-a4df-97c145946ae6
+OpenAI,Solutions or applied AI architect,"Applied AI Architect, Cyber Healthcare",San Francisco,$217K – $241.5K,https://jobs.ashbyhq.com/openai/28b4adae-e920-4de6-accf-78cb978558fa
+Databricks,Software engineer,Senior Software Engineer - Access Management,"Bellevue, Washington","$155,900 — $214,400",https://databricks.com/company/careers/open-positions/job?gh_jid=8931033002
+Databricks,Software engineer,"Senior Software Engineer, AI Native Web Platform","Mountain View, California","$159,900 — $219,900",https://databricks.com/company/careers/open-positions/job?gh_jid=8635216002
+Databricks,Software engineer,"Senior Software Engineer, Digital Employee Experience","San Francisco, California","$159,900 — $219,900",https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002
+Databricks,Software engineer,Senior Software Engineer - Distributed Data Systems,"San Francisco, California","$166,000 — $225,000",https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002
+Databricks,Software engineer,Senior Software Engineer - Distributed Data Systems,"Mountain View, California","$166,000 — $225,000",https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002
+Databricks,Software engineer,"Senior Staff Software Engineer, AI Runtime","Mountain View, California; San Francisco, California","$228,600 — $298,550",https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002
+Databricks,Software engineer,Senior Staff Software Engineer - App and Partner Ecosystem,"Seattle, Washington","$217,100 — $298,550",https://databricks.com/company/careers/open-positions/job?gh_jid=7807722002
+Databricks,Software engineer,Senior Staff Software Engineer - Enzyme,"Mountain View, California","$235,000 — $295,000",https://databricks.com/company/careers/open-positions/job?gh_jid=7934466002
+Databricks,Software engineer,Senior Staff Software Engineer - IAM,"Seattle, Washington","$220,400 — $297,400",https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002
+Databricks,Software engineer,Senior Staff Software Engineer - IAM,"Mountain View, California","$232,000 — $313,000",https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002
+Databricks,Software engineer,Senior Staff Software Engineer - Lakeflow Pipelines Datasets,"Mountain View, California; San Francisco, California","$228,600 — $314,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8493002002
+Databricks,Software engineer,Senior Staff Software Engineer - Security Infrastructure,"Mountain View, California","$228,400 — $303,550",https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002
+Databricks,Software engineer,Senior Staff Software Engineer - Security Infrastructure,"Bellevue, Washington","$217,200 — $288,400",https://databricks.com/company/careers/open-positions/job?gh_jid=7274902002
+Databricks,Software engineer,"Software Engineer, Infrastructure","Mountain View, California","$136,300 — $187,450",https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002
+Databricks,Software engineer,"Sr Software Engineer, Agentic Applications","Mountain View, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8220814002
+Databricks,Software engineer,Sr Software Engineer- Customer Experience Intelligence (CXI),"Mountain View, California; San Francisco, California","$164,200 — $225,700",https://databricks.com/company/careers/open-positions/job?gh_jid=8416951002
+Databricks,Software engineer,"Sr Software Engineer, Infrastructure","San Francisco, California","$159,900 — $219,900",https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002
+Databricks,Software engineer,Sr. Software Engineer - Ingestion Core team,"San Francisco, California","$166,000 — $225,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8815669002
+Databricks,Software engineer,Sr Software Engineer -Public Sector,"McLean, Virginia","$155,900 — $214,400",https://databricks.com/company/careers/open-positions/job?gh_jid=8512856002
+Databricks,Software engineer,Sr. Staff Security Software Engineer - Agentic Security Engineering,Remote - California,"$228,600 — $314,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002
+Databricks,Software engineer,"Sr. Staff Software Engineer, Agentic Applications","Mountain View, California","$198,200 — $272,600",https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002
+Databricks,Software engineer,"Sr. Staff Software Engineer, Agentic Applications","Mountain View, California","$233,900 — $321,650",https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002
+Databricks,Software engineer,Sr. Staff Software Engineer - Managed Tables,"Mountain View, California","$228,600 — $314,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8555864002
+Databricks,Software engineer,"Sr. Staff Software Engineer — Observability, Insights & Governance","Bellevue, Washington; Seattle, Washington","$217,100 — $298,550",https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002
+Databricks,Software engineer,"Sr. Staff Software Engineer — Observability, Insights & Governance","Mountain View, California; San Francisco, California","$228,600 — $314,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002
+Databricks,Software engineer,Staff Backend Software Engineer- (AI Platform),"San Francisco, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8367021002
+Databricks,Software engineer,"Staff Software Engineer, Ads Measurement & Orchestration","New York City, New York","$190,900 — $253,750",https://databricks.com/company/careers/open-positions/job?gh_jid=8760165002
+Databricks,Software engineer,Staff Software Engineer - AI Gateway,New York,"$190,000 — $261,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002
+Databricks,Software engineer,"Staff Software Engineer, AI Runtime","Mountain View, California; San Francisco, California","$190,000 — $265,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8582271002
+Databricks,Software engineer,Staff Software Engineer - Backend,"Seattle, Washington","$182,400 — $247,000",https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002
+Databricks,Software engineer,Staff Software Engineer - Backend,"Bellevue, Washington","$182,400 — $247,000",https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002
+Databricks,Software engineer,Staff Software Engineer - Backend,"Mountain View, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002
+Databricks,Software engineer,Staff Software Engineer - Backend,"San Francisco, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002
+Databricks,Software engineer,Staff Software Engineer - Customer Engagement & Docs Platform,"San Francisco, California","$190,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8032546002
+Databricks,Software engineer,Staff Software Engineer – Customer Experience Intelligence,"Mountain View, California; San Francisco, California","$190,000 — $261,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8416959002
+Databricks,Software engineer,Staff Software Engineer- CXI,"Mountain View, California; San Francisco, California","$164,200 — $225,700",https://databricks.com/company/careers/open-positions/job?gh_jid=8584144002
+Databricks,Software engineer,"Staff Software Engineer, Data Collection (Tags & SDKs)","New York City, New York","$190,900 — $253,750",https://databricks.com/company/careers/open-positions/job?gh_jid=8760176002
+Databricks,Software engineer,Staff Software Engineer - Distributed Data Systems,"San Francisco, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002
+Databricks,Software engineer,Staff Software Engineer - Distributed Data Systems,"Mountain View, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002
+Databricks,Software engineer,Staff Software Engineer- Foundation Model Inference,"San Francisco, California","$190,000 — $265,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8649279002
+Databricks,Software engineer,Staff Software Engineer - Frontend (NYC),"New York City, New York","$190,900 — $253,750",https://databricks.com/company/careers/open-positions/job?gh_jid=8384595002
+Databricks,Software engineer,"Staff Software Engineer, Fullstack - AI Product (NYC)","New York City, New York","$190,900 — $253,750",https://databricks.com/company/careers/open-positions/job?gh_jid=8509534002
+Databricks,Software engineer,Staff Software Engineer - GenAI inference,"San Francisco, California","$190,900 — $232,800",https://databricks.com/company/careers/open-positions/job?gh_jid=8202698002
+Databricks,Software engineer,Staff Software Engineer – Genie One Mobile & Desktop,"Mountain View, California; San Francisco, California","$190,000 — $261,250",https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002
+Databricks,Software engineer,Staff Software Engineer - IAM,"Bellevue, Washington","$181,300 — $261,000",https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002
+Databricks,Software engineer,Staff Software Engineer - IAM,"Mountain View, California","$190,900 — $274,700",https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002
+Databricks,Software engineer,"Staff Software Engineer, Lakeflow Pipelines DR","Mountain View, California; San Francisco, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=8798198002
+Databricks,Software engineer,Staff Software Engineer - Money Team,"Bellevue, Washington","$182,400 — $247,000",https://databricks.com/company/careers/open-positions/job?gh_jid=7111068002
+Databricks,Software engineer,Staff Software Engineer- Public Sector,Virginia,"$180,500 — $248,150",https://databricks.com/company/careers/open-positions/job?gh_jid=8517555002
+Databricks,Software engineer,"Staff Software Engineer, Sales Data & Agents","New York City, New York","$190,900 — $253,750",https://databricks.com/company/careers/open-positions/job?gh_jid=8760171002
+Databricks,Software engineer,"Staff Software Engineer, Search Quality","Mountain View, California","$165,300 — $219,675",https://databricks.com/company/careers/open-positions/job?gh_jid=8295792002
+Databricks,Software engineer,Staff Software Engineer - Security Infrastructure,"Bellevue, Washington","$221,200 — $241,100",https://databricks.com/company/careers/open-positions/job?gh_jid=7994759002
+Databricks,Software engineer,Staff Software Engineer - Security Infrastructure,"Mountain View, California","$190,900 — $253,750",https://databricks.com/company/careers/open-positions/job?gh_jid=7994770002
+Databricks,Software engineer,Staff Software Engineer - Threat and Abuse Defense,"Mountain View, California","$180,500 — $203,025",https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002
+Databricks,Software engineer,Staff Software Engineer - User Activation,"San Francisco, California","$192,000 — $260,000",https://databricks.com/company/careers/open-positions/job?gh_jid=7979523002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect,Canada,"$175,800 — $241,800",https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Digital Native Business,United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8736473002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Financial Services,"Georgia; Illinois; Massachusetts; New York; North Carolina; Washington, D.C.","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8735549002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Healthcare & Life Sciences,United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8735551002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - High-Tech & Manufacturing,United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8549046002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Oil & Gas,Remote - Texas,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Public Sector,United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8559315002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Public Sector (Defense Industrial Base),United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8899463002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Public Sector (DOJ),Alabama,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8899461002
+Databricks,Solutions or applied AI architect,"Delivery Solutions Architect - Public Sector (DOW, DHS, Intelligence Community)",Northeast - United States; Southwest - United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8899462002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Public Sector (Federal),United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8899464002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Public Sector (SLED),United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8899465002
+Databricks,Solutions or applied AI architect,Delivery Solutions Architect - Startups & Emerging Enterprise,Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - New York; Remote - Oregon; Remote - Texas; Remote - Washington,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002
+Databricks,Solutions or applied AI architect,Senior Solutions Architect,"Austin, Texas; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; United States","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002
+Databricks,Solutions or applied AI architect,Senior Solutions Architect - DNB Named B2B accounts,Central - United States; Northeast - United States; Southeast - United States,"$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8893776002
+Databricks,Solutions or applied AI architect,Solutions Architect,"Toronto, Canada","$164,500 — $224,000",https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002
+Databricks,Solutions or applied AI architect,Solutions Architect,"British Columbia, Canada","$175,800 — $241,800",https://databricks.com/company/careers/open-positions/job?gh_jid=8910860002
+Databricks,Solutions or applied AI architect,Solutions Architect - Agencies,"New York City, New York","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002
+Databricks,Solutions or applied AI architect,Solutions Architect - Agencies,Northeast - United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002
+Databricks,Solutions or applied AI architect,Solutions Architect - Banking and Capital Markets (FINS),"New Jersey; New York City, New York; Remote - New York","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Communications, Media, Entertainment and Games",Remote - New York,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Communications, Media, Entertainment and Games",New Jersey,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Communications, Media, Entertainment and Games",Remote - Pennsylvania,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Communications, Media, Entertainment and Games",Northeast - United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Communications, Media, Entertainment and Games","Philadelphia, Pennsylvania","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Communications, Media, Entertainment & Gaming",United States,"$139,700 — $247,300",https://databricks.com/company/careers/open-positions/job?gh_jid=6117756002
+Databricks,Solutions or applied AI architect,Solutions Architect - Consumer Packaged Goods (CPG),Connecticut; Delaware; Florida; Maryland; New Jersey; Northeast - United States; Remote - Georgia; Remote - New York; Remote - North Carolina; Remote - Pennsylvania; Remote - Virginia; Remote - Washington D.C.; South Carolina; Southeast - United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8780675002
+Databricks,Solutions or applied AI architect,Solutions Architect - Digital Native Business (DNB),"Remote - California; San Francisco, California","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002
+Databricks,Solutions or applied AI architect,Solutions Architect - Digital Native Business (Geo),Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8904745002
+Databricks,Solutions or applied AI architect,Solutions Architect - Digital Native Business (Healthtech),"Remote - California; San Francisco, California","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8782711002
+Databricks,Solutions or applied AI architect,Solutions Architect - Emerging Enterprise,United States,"$139,700 — $247,300",https://databricks.com/company/careers/open-positions/job?gh_jid=6328361002
+Databricks,Solutions or applied AI architect,Solutions Architect - Emerging Enterprise (Startups),United States,"$139,700 — $247,300",https://databricks.com/company/careers/open-positions/job?gh_jid=6328388002
+Databricks,Solutions or applied AI architect,Solutions Architect - Financial Services (Banking and Payments),"Atlanta, Georgia; Chicago, Illinois; Dallas, Texas; Denver, Colorado; New York City, New York","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002
+Databricks,Solutions or applied AI architect,Solutions Architect - Financial Services (Insurance),"Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C.","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002
+Databricks,Solutions or applied AI architect,Solutions Architect - Financial Services (Insurance),Illinois; Massachusetts; New Jersey; New York,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002
+Databricks,Solutions or applied AI architect,Solutions Architect - Games,Washington,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002
+Databricks,Solutions or applied AI architect,Solutions Architect - Games,Arizona,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002
+Databricks,Solutions or applied AI architect,Solutions Architect - Games,California,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002
+Databricks,Solutions or applied AI architect,Solutions Architect - Games,West Coast - United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002
+Databricks,Solutions or applied AI architect,Solutions Architect - Healthcare/Life Sciences Team (HLS),Remote - California,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002
+Databricks,Solutions or applied AI architect,Solutions Architect - Healthcare/Life Sciences Team (HLS),Remote - Illinois,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002
+Databricks,Solutions or applied AI architect,Solutions Architect - Manufacturing,"Chicago, Illinois","$139,700 — $247,300",https://databricks.com/company/careers/open-positions/job?gh_jid=6545547002
+Databricks,Solutions or applied AI architect,Solutions Architect - Public Sector (DoW - 4th Estate),"Maryland; Virginia; Washington, D.C.","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8415025002
+Databricks,Solutions or applied AI architect,Solutions Architect - Public Sector (Federal Civilian),"Maryland; Virginia; Washington, D.C.","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8893778002
+Databricks,Solutions or applied AI architect,Solutions Architect- Public Sector (Federal Healthcare),"Maryland; Virginia; Washington, D.C.","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8893782002
+Databricks,Solutions or applied AI architect,Solutions Architect - Public Sector (SLED),"Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C.","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002
+Databricks,Solutions or applied AI architect,"Solutions Architect - Retail, Travel & Hospitality","Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=6049142002
+Databricks,Solutions or applied AI architect,Solutions Architect - Strategic High Tech,"Remote - California; San Francisco, California","$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8563159002
+Databricks,Solutions or applied AI architect,Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences),United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8717331002
+Databricks,Solutions or applied AI architect,Specialist Solutions Architect - AWS Infrastructure & AI Platform,United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002
+Databricks,Solutions or applied AI architect,Specialist Solutions Architect - Azure Infrastructure & AI Platform,United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8952028002
+Databricks,Solutions or applied AI architect,Specialist Solutions Architect - Data Engineering (Digital Native Business),United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002
+Databricks,Solutions or applied AI architect,Sr. Partner Solutions Architect - Customer Lake & Lakewatch,United States,"$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8807797002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect,Northeast - United States,"$180,000 — $247,500",https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect,"San Francisco, California; Seattle, Washington","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect - AI Natives Business,"San Francisco, California","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8893720002
+Databricks,Solutions or applied AI architect,"Sr. Solutions Architect, CustomerLake",United States,"$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect - Digital Native Business (Strategic Accounts),"Remote - California; San Francisco, California","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8567963002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect - Financial Services (Hunter),"Georgia; Illinois; Massachusetts; New York; North Carolina; Texas; Virginia; Washington, D.C.","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8567961002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect - Public Sector (LEAPS),"Maryland; Virginia; Washington, D.C.","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8910858002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain),United States,"$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002
+Databricks,Solutions or applied AI architect,"Sr. Solutions Architect - Retail, Travel & Hospitality","Atlanta, Georgia; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; Portland, Oregon; Remote - California; Remote - North Carolina; Seattle, Washington","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8221491002
+Databricks,Solutions or applied AI architect,Sr. Solutions Architect - Teleco,"Seattle, Washington","$219,100 — $301,300",https://databricks.com/company/careers/open-positions/job?gh_jid=8747038002
+Databricks,Deployment strategist,Deployment Strategist - AMER Enterprise,United States,"$182,000 — $250,208",https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002
+Databricks,Deployment strategist,Deployment Strategist - AMER Industries,United States,"$182,000 — $250,208",https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002
