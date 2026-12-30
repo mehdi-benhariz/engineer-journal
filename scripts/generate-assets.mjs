@@ -14,10 +14,10 @@ const FORCE = process.argv.includes("--force");
 
 // Point fontconfig at the vendored fonts before sharp loads, so labels look the
 // same on every machine.
-const fontConfig = path.join(os.tmpdir(), "hariz-journal-fonts.conf");
+const fontConfig = path.join(os.tmpdir(), "engineer-journal-fonts.conf");
 fs.writeFileSync(
   fontConfig,
-  `<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig><dir>${path.join(ROOT, "lib/fonts")}</dir><cachedir>${os.tmpdir()}/hariz-fc-cache</cachedir></fontconfig>`,
+  `<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig><dir>${path.join(ROOT, "lib/fonts")}</dir><cachedir>${os.tmpdir()}/engineer-journal-fc-cache</cachedir></fontconfig>`,
 );
 process.env.FONTCONFIG_FILE = fontConfig;
 process.env.PANGOCAIRO_BACKEND = "fontconfig";
