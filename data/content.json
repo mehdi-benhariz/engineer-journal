@@ -218,12 +218,12 @@
     "type": "course",
     "issueNumber": "08",
     "title": "Demo to Production",
-    "subtitle": "Build an AI integration that survives real users",
-    "excerpt": "A free video course that takes one AI assistant from a laptop demo to a deployed, tested and monitored system. An introduction and 10 lessons, each under five minutes.",
+    "subtitle": "A forward deployed engineer course: build an AI integration that survives real users",
+    "excerpt": "A free forward deployed engineer course. Take one AI assistant from a laptop demo to a deployed, tested and monitored system, in an introduction and 10 lessons of under five minutes each.",
     "category": "AI & MCP",
     "tags": [
-      "AI Engineering",
       "Forward Deployed Engineering",
+      "AI Engineering",
       "MCP",
       "Python",
       "Docker"
@@ -234,8 +234,8 @@
     "featured": false,
     "level": "Production",
     "seo": {
-      "title": "Demo to Production: Free AI Engineering Course",
-      "description": "Free video course: take one AI assistant from laptop demo to a deployed, tested and monitored system, with sources, MCP tools, evals and rollback."
+      "title": "Free Forward Deployed Engineer Course: Demo to Production",
+      "description": "Free forward deployed engineer (FDE) course: take one AI assistant from laptop demo to production, from customer scoping to MCP tools, evals and handover."
     },
     "videoUrl": "https://www.youtube.com/watch?v=nXPtvTynA9g",
     "comingSoon": true,
@@ -244,6 +244,7 @@
     "firstLessonNumber": 0,
     "overview": [
       "Most AI demos break when they meet real data, real users and a security review. The model is rarely the problem. The work is in everything around it, and that is what this course covers.",
+      "That is the work of a forward deployed engineer (FDE): someone who builds inside a customer's own systems and stays until the thing works. The course follows the same path, from a vague customer request to a system you can hand over. It can't promise you a job, but it gives you a project worth showing.",
       "You build one project from start to finish: an internal support assistant for Harbor & Pine, a fictional furniture shop. It finds the right policy, checks an order and drafts a reply, and a person approves every reply before it is sent.",
       "Each lesson teaches one skill and fixes a weakness the previous one left visible. The example data is made up, and the narration is an AI-generated voice."
     ],

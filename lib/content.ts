@@ -2,11 +2,11 @@ import fs from "node:fs";
 import path from "node:path";
 import collectionsJson from "@/data/collections.json";
 import contentJson from "@/data/content.json";
-import { durationToMinutes } from "@/lib/duration";
 import {
   collectionHref,
   itemHref,
   itemLength,
+  itemMinutes,
   lessonNumber,
   lessonVideo,
   moduleHref,
@@ -206,14 +206,7 @@ export const getReleasedItems = () =>
   items.filter((item) => item.type === "article" || releasedLessons(item).length > 0);
 
 export function getStats() {
-  const minutes = items.reduce(
-    (sum, item) =>
-      sum +
-      (item.type === "article"
-        ? item.readTimeMinutes
-        : releasedLessons(item).reduce((total, m) => total + durationToMinutes(m.duration), 0)),
-    0,
-  );
+  const minutes = items.reduce((sum, item) => sum + itemMinutes(item), 0);
   return {
     articles: getArticles().length,
     courses: getCourses().length,

@@ -51,8 +51,11 @@ export const releasedLessons = (course: Course) => course.modules.filter((m) => 
 
 export const lessonNumber = (course: Pick<Course, "firstLessonNumber">, index: number) => course.firstLessonNumber + index;
 
+/** Counts only what can be read or watched today. */
 export const itemMinutes = (item: ContentItem) =>
-  item.type === "article" ? item.readTimeMinutes : durationToMinutes(item.duration);
+  item.type === "article"
+    ? item.readTimeMinutes
+    : releasedLessons(item).reduce((sum, module) => sum + durationToMinutes(module.duration), 0);
 
 export const itemLength = (item: ContentItem) =>
   item.type === "article"
