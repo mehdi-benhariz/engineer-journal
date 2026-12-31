@@ -648,5 +648,376 @@
       "title": "What Is an MCP Gateway? When You Need One",
       "description": "An MCP gateway controls who can use which MCP tools and logs each call. See how it differs from an API gateway and when it's worth adding."
     }
+  },
+  {
+    "id": "article-what-is-an-ai-engineer",
+    "slug": "what-is-an-ai-engineer",
+    "type": "article",
+    "issueNumber": "19",
+    "title": "What Is an AI Engineer? The Role, Explained",
+    "subtitle": "What the job involves, the skills employers name, and how the title came about",
+    "excerpt": "An AI engineer builds software on top of AI models that already exist. See the daily work, the skills 111 live job postings ask for, and how to tell similar titles apart.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Careers",
+      "LLMs",
+      "Evals"
+    ],
+    "coverImage": "/assets/articles/what-is-an-ai-engineer-cover.webp",
+    "coverAlt": "Flat line drawing of a gold circle joined to eight small squares around it",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/what-is-an-ai-engineer.md",
+    "keyTakeaways": [
+      "AI engineers build with ready-made models. Only about 13% of the postings mention training models.",
+      "Agents, evaluation, and Python are the three skills employers mention most.",
+      "The same title covers product work, customer work, and internal tools, so read the daily tasks."
+    ],
+    "seo": {
+      "title": "What Is an AI Engineer? Role, Skills, and Pay",
+      "description": "An AI engineer builds software on top of ready-made AI models. See the daily work and the skills that 111 live job postings ask for."
+    }
+  },
+  {
+    "id": "article-ai-engineer-vs-ml-engineer",
+    "slug": "ai-engineer-vs-ml-engineer",
+    "type": "article",
+    "issueNumber": "20",
+    "title": "AI Engineer vs ML Engineer: What's the Difference?",
+    "subtitle": "Five roles compared with data from live job postings",
+    "excerpt": "An AI engineer builds products with existing models, and an ML engineer trains models. Compare skills, daily work, and pay, plus software engineers, data scientists, and data engineers.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Machine learning",
+      "Careers"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-vs-ml-engineer-cover.webp",
+    "coverAlt": "Flat line drawing of a grid of squares joined by a gold line to three stacked blocks",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-vs-ml-engineer.md",
+    "keyTakeaways": [
+      "AI engineers change what surrounds a model. ML engineers change the model itself.",
+      "Deep learning libraries appear in 54% of ML engineer postings and 6% of AI engineer postings.",
+      "ML engineers advertise slightly higher pay in our sample, partly because more of the roles are senior."
+    ],
+    "seo": {
+      "title": "AI Engineer vs ML Engineer: Skills and Pay Compared",
+      "description": "Compare AI engineers with ML engineers, software engineers, data scientists, and data engineers, using skills and pay from live job postings."
+    }
+  },
+  {
+    "id": "article-ai-engineer-salary",
+    "slug": "ai-engineer-salary",
+    "type": "article",
+    "issueNumber": "21",
+    "title": "AI Engineer Salary: US and UK Pay",
+    "subtitle": "Advertised ranges by company, plus UK percentiles",
+    "excerpt": "The median advertised US base range for AI engineers is $211,000 to $280,000 in our sample, and the UK median is £82,000. See ranges for 13 roles and what changes your number.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Salary",
+      "Careers"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-salary-cover.webp",
+    "coverAlt": "Flat line drawing of five bars rising to the right, the tallest one gold",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-salary.md",
+    "keyTakeaways": [
+      "The median advertised US base range is $211,000 to $280,000, before equity and bonus.",
+      "In the UK, the median advertised salary is £82,000, and £95,000 in London.",
+      "Different salary sites measure different things, so check whether a figure is base pay or total pay."
+    ],
+    "seo": {
+      "title": "AI Engineer Salary: US and UK Pay by Company",
+      "description": "AI engineer pay from live job postings: a median US base range of $211,000 to $280,000, 13 roles compared, and UK salaries by percentile."
+    }
+  },
+  {
+    "id": "article-ai-engineer-jobs",
+    "slug": "ai-engineer-jobs",
+    "type": "article",
+    "issueNumber": "22",
+    "title": "AI Engineer Jobs: Who Is Hiring and What They Ask For",
+    "subtitle": "Remote roles, entry-level options, and what a job description says",
+    "excerpt": "We collected 111 live AI engineer postings from 42 companies. See who is hiring, how many roles are remote, where beginners can get in, and what UK apprenticeships exist.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Jobs",
+      "Careers"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-jobs-cover.webp",
+    "coverAlt": "Flat line drawing of a wall of 35 squares with two filled in gold",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-jobs.md",
+    "dataset": {
+      "name": "AI, machine learning, and data job postings, December 31, 2026",
+      "description": "556 job postings for AI engineers, machine learning engineers, data scientists, and data engineers, read from public company job boards on December 31, 2026. Each row has the title, location, published US base pay, whether the text mentions nine skills and requirements, and a link to the posting.",
+      "file": "/assets/articles/ai-engineer-job-postings-2026-12-31.csv"
+    },
+    "keyTakeaways": [
+      "Only 4 of 111 AI engineer postings have a junior or intern title.",
+      "18 of the 111 say remote, usually within one country.",
+      "Beginners have better odds with software engineering roles or wider internships."
+    ],
+    "seo": {
+      "title": "AI Engineer Jobs: Remote, Entry-Level, and Internships",
+      "description": "Who is hiring AI engineers, how many roles are remote, and where beginners can get in. Based on 111 live job postings from 42 companies."
+    }
+  },
+  {
+    "id": "article-how-to-become-an-ai-engineer",
+    "slug": "how-to-become-an-ai-engineer",
+    "type": "article",
+    "issueNumber": "23",
+    "title": "How to Become an AI Engineer: A Six-Step Roadmap",
+    "subtitle": "What to learn, what to build, and how to know you're ready for the next step",
+    "excerpt": "A six-step roadmap from Python to a shipped project, ordered by what employers ask for. Includes portfolio ideas, resume lines, and time estimates for three starting points.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Roadmap",
+      "Careers",
+      "Evals"
+    ],
+    "coverImage": "/assets/articles/how-to-become-an-ai-engineer-cover.webp",
+    "coverAlt": "Flat line drawing of six steps rising to a gold step at the top",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/how-to-become-an-ai-engineer.md",
+    "keyTakeaways": [
+      "Learn Python, model calls, retrieval, tools, and evals, then ship something small.",
+      "Working software engineers can start at step 2.",
+      "One finished project with test results beats five notebooks."
+    ],
+    "seo": {
+      "title": "How to Become an AI Engineer: Six-Step Roadmap",
+      "description": "A six-step AI engineer roadmap from Python to a shipped project, with portfolio ideas, resume tips, and a test for finishing each step."
+    }
+  },
+  {
+    "id": "article-ai-engineer-degree",
+    "slug": "ai-engineer-degree",
+    "type": "article",
+    "issueNumber": "24",
+    "title": "Do You Need a Degree to Be an AI Engineer?",
+    "subtitle": "How often employers ask for one, and what they accept instead",
+    "excerpt": "Most AI engineer postings don't mention a degree. See how five roles compare, which degree helps most, when a master's is worth it, and how to get in without one.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Education",
+      "Careers"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-degree-cover.webp",
+    "coverAlt": "Flat line drawing of two tall doors that lead to the same path, one of them gold",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-degree.md",
+    "keyTakeaways": [
+      "73% of the AI engineer postings we collected don't mention a degree.",
+      "Another 19% mention one but accept equivalent experience.",
+      "Computer science is the safest choice if you do study."
+    ],
+    "seo": {
+      "title": "AI Engineer Degree: Do You Need One?",
+      "description": "73% of the AI engineer postings we collected don't mention a degree. See which degree helps most and how to become an AI engineer without one."
+    }
+  },
+  {
+    "id": "article-ai-engineer-courses-certifications",
+    "slug": "ai-engineer-courses-certifications",
+    "type": "article",
+    "issueNumber": "25",
+    "title": "AI Engineer Courses and Certifications Worth Your Time",
+    "subtitle": "Which exams are current, which were retired, and when to skip both",
+    "excerpt": "Compare free AI engineer courses with paid certifications from Microsoft, Databricks, AWS, and Google Cloud. AI-102 was retired in June 2026, so check before you pay.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Certification",
+      "Courses",
+      "Careers"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-courses-certifications-cover.webp",
+    "coverAlt": "Flat line drawing of four stacked cards and a gold seal with a ribbon",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-courses-certifications.md",
+    "keyTakeaways": [
+      "Start with a free course, and pay for an exam only if your work uses that platform.",
+      "Microsoft retired AI-102 and AI-900 on June 30, 2026. AI-103 is the current associate exam.",
+      "A project with published test results usually says more than a certificate."
+    ],
+    "seo": {
+      "title": "AI Engineer Courses and Certifications Compared",
+      "description": "Free AI engineer courses and current exams from Microsoft, Databricks, AWS, and Google Cloud, with prices. AI-102 has been retired."
+    }
+  },
+  {
+    "id": "article-ai-engineer-books",
+    "slug": "ai-engineer-books",
+    "type": "article",
+    "issueNumber": "26",
+    "title": "The Best AI Engineering Books, and What to Read First",
+    "subtitle": "Seven books, what each one is for, and a reading order",
+    "excerpt": "Start with AI Engineering by Chip Huyen, then choose by goal: evals, agents, model internals, or system design. Includes legal free options and advice on books that go out of date.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Books",
+      "Careers",
+      "Evals"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-books-cover.webp",
+    "coverAlt": "Flat line drawing of eight books on a shelf, one of them gold",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-books.md",
+    "keyTakeaways": [
+      "Read AI Engineering by Chip Huyen first. It covers the whole job.",
+      "Make a book on evals your second one, because employers mention evaluation so often.",
+      "Buy books for ideas, and use official documentation for code."
+    ],
+    "seo": {
+      "title": "Best AI Engineering Books and a Reading Order",
+      "description": "Seven AI engineering books compared, from Chip Huyen's AI Engineering to evals and agents, with a reading order and legal free options."
+    }
+  },
+  {
+    "id": "article-python-for-ai-engineers",
+    "slug": "python-for-ai-engineers",
+    "type": "article",
+    "issueNumber": "27",
+    "title": "Python for AI Engineers: What You Need to Know",
+    "subtitle": "The parts that matter, with code you can run without an API key",
+    "excerpt": "AI engineers need async calls, timeouts, retries, validation, and evals more than machine learning code. Learn them with two tested Python files that run without an API key.",
+    "category": "Careers",
+    "tags": [
+      "Python",
+      "AI engineer",
+      "Evals",
+      "LLMs"
+    ],
+    "coverImage": "/assets/articles/python-for-ai-engineers-cover.webp",
+    "coverAlt": "Flat line drawing of indented lines like a block of code, with one line in gold",
+    "publishedAt": "2026-12-31",
+    "level": "Production",
+    "readTimeMinutes": 5,
+    "body": "data/articles/python-for-ai-engineers.md",
+    "keyTakeaways": [
+      "Treat a model call as a slow network request that sometimes returns something wrong.",
+      "Limit, time out, check, and retry every call.",
+      "A small eval finds answers that are wrong even when the program runs without errors."
+    ],
+    "seo": {
+      "title": "Python for AI Engineers: Skills and Tested Code",
+      "description": "The Python that AI engineers use most: async calls, timeouts, retries, validation, and evals, with tested code that needs no API key."
+    }
+  },
+  {
+    "id": "article-ai-engineer-interview-questions",
+    "slug": "ai-engineer-interview-questions",
+    "type": "article",
+    "issueNumber": "28",
+    "title": "AI Engineer Interview Questions and How to Answer Them",
+    "subtitle": "Practice questions on models, retrieval, evals, and system design",
+    "excerpt": "Practice AI engineer interview questions with sample answers on RAG, evals, system design, and Python. Built from what 111 live postings ask for, with one runnable example.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Interview",
+      "RAG",
+      "Evals"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-interview-questions-cover.webp",
+    "coverAlt": "Flat line drawing of two speech bubbles facing each other, one outlined in gold",
+    "publishedAt": "2026-12-31",
+    "level": "Production",
+    "readTimeMinutes": 5,
+    "body": "data/articles/ai-engineer-interview-questions.md",
+    "keyTakeaways": [
+      "Prepare one project in depth, including its test results and what still fails.",
+      "In a design question, talk about risk and evals before anything clever.",
+      "Ask who owns the test set. The answer tells you a lot about the team."
+    ],
+    "seo": {
+      "title": "AI Engineer Interview Questions With Sample Answers",
+      "description": "Practice AI engineer interview questions on RAG, evals, system design, and Python, with sample answers and one example you can run."
+    }
+  },
+  {
+    "id": "article-ai-engineer-conferences",
+    "slug": "ai-engineer-conferences",
+    "type": "article",
+    "issueNumber": "29",
+    "title": "AI Engineer Conferences in 2027: Dates and Tickets",
+    "subtitle": "World's Fair, Europe, Miami, Paris, and how to decide",
+    "excerpt": "The AI Engineer World's Fair runs June 29 to July 1, 2027, and AI Engineer Europe runs February 17 to 19. See confirmed dates, ticket status, and a warning about a fake ticket site.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Conferences",
+      "Careers"
+    ],
+    "coverImage": "/assets/articles/ai-engineer-conferences-cover.webp",
+    "coverAlt": "Flat line drawing of five arches one inside the other, the smallest one gold",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/ai-engineer-conferences.md",
+    "keyTakeaways": [
+      "The World's Fair is planned for June 29 to July 1, 2027, in San Francisco.",
+      "AI Engineer Europe is in London from February 17 to 19, 2027.",
+      "Buy tickets only on ai.engineer. The organizers warn about a fake site."
+    ],
+    "seo": {
+      "title": "AI Engineer Conferences 2027: World's Fair and Europe",
+      "description": "Confirmed 2027 dates for the AI Engineer World's Fair, Europe, Miami, and more, with ticket status and a warning about a fake ticket site."
+    }
+  },
+  {
+    "id": "article-will-ai-replace-software-engineers",
+    "slug": "will-ai-replace-software-engineers",
+    "type": "article",
+    "issueNumber": "30",
+    "title": "Will AI Replace Software Engineers? What the Data Says",
+    "subtitle": "Forecasts, payroll records, and studies, separated from guesses",
+    "excerpt": "Current evidence doesn't show AI replacing software engineers, but young workers are being hired less in exposed jobs. See the forecasts, the studies, and what to do about it.",
+    "category": "Careers",
+    "tags": [
+      "AI engineer",
+      "Careers",
+      "Jobs"
+    ],
+    "coverImage": "/assets/articles/will-ai-replace-software-engineers-cover.webp",
+    "coverAlt": "Flat line drawing of a grid where half the squares are empty and one gold square leads the way out",
+    "publishedAt": "2026-12-31",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/will-ai-replace-software-engineers.md",
+    "keyTakeaways": [
+      "The US government projects 10% growth for software developers from 2025 to 2035.",
+      "Employment of workers aged 22 to 25 in jobs exposed to AI is 19% below where it would be otherwise.",
+      "Evaluation, design, and responsibility are the parts of the job most likely to last."
+    ],
+    "seo": {
+      "title": "Will AI Replace Software Engineers? The Evidence",
+      "description": "What job forecasts, payroll data, and studies say about AI replacing software engineers, and what junior and senior developers can do."
+    }
   }
 ]

@@ -376,6 +376,208 @@ const figures = {
     b += mono(LEFT, 688, "9 links, rules in each app") + mono(870, 688, "6 links, rules and logs in one place");
     return figure("What an MCP gateway changes", "Three apps and three servers", b);
   },
+
+  "ai-engineer-work-loop"() {
+    const steps = [
+      [["Pick", "a task"], ["Useful, and", "safe to get", "wrong"]],
+      [["Give it", "context"], ["Instructions", "and the right", "documents"]],
+      [["Connect", "tools"], ["Search, look", "up, update,", "within limits"]],
+      [["Measure", "answers"], ["Run test cases", "on every", "change"]],
+      [["Ship and", "watch"], ["Track cost,", "speed, and", "failures"]],
+    ];
+    let b = "";
+    steps.forEach(([name, note], i) => {
+      const x = LEFT + i * 302;
+      b += box(x, 170, 264, 350, i === 3 ? C.gold : C.rule) + text(x + 22, 226, i + 1, 34, { mono: true, fill: C.goldText });
+      b += lines(x + 22, 288, name, 34) + lines(x + 22, 400, note, 25, { mono: true, fill: C.ink2 });
+      if (i < 4) b += line(`M${x + 264} 345H${x + 290}`, C.gold, 3) + arrow(x + 300, 345);
+    });
+    b += line(`M${LEFT + 4 * 302 + 132} 520V640H${LEFT + 3 * 302 + 132}V538`, C.gold, 3);
+    b += `<path d="M0 0L-9 16H9Z" transform="translate(${LEFT + 3 * 302 + 132} 522)" fill="${C.gold}"/>`;
+    b += text(LEFT, 626, "Real failures become new test cases", 32) + mono(LEFT, 668, "Then the loop runs again");
+    return figure("What an AI engineer does", "Five steps, repeated for every change", b);
+  },
+
+  "ai-engineer-vs-ml-skills"() {
+    const rows = [["Agents", 87, 36], ["Evaluation or evals", 70, 49], ["Python", 69, 77], ["TypeScript or JavaScript", 49, 2], ["Retrieval or RAG", 45, 32], ["Fine-tuning", 14, 16], ["PyTorch, TensorFlow, or JAX", 6, 54]];
+    const x = (v) => 560 + v * 9.2;
+    let b = [0, 25, 50, 75, 100].map((v) => line(`M${x(v)} 190V690`, C.grid) + mono(x(v), 724, `${v}%`, { anchor: "middle" })).join("");
+    b += `<rect x="${LEFT}" y="146" width="24" height="24" rx="4" fill="${C.gold}"/>` + mono(LEFT + 36, 167, "AI engineer");
+    b += `<rect x="330" y="146" width="24" height="24" rx="4" fill="${C.mute}"/>` + mono(366, 167, "ML engineer");
+    rows.forEach(([name, a, m], i) => {
+      const y = 206 + i * 70;
+      b += text(LEFT, y + 33, name, 29);
+      b += bar(x(0), y, x(a) - x(0), 22) + text(x(a) + 14, y + 19, `${a}%`, 23, { mono: true });
+      b += bar(x(0), y + 27, x(m) - x(0), 22, C.mute) + text(x(m) + 14, y + 46, `${m}%`, 23, { mono: true, fill: C.ink2 });
+    });
+    return figure("What AI and ML engineer postings mention", "111 AI engineer and 179 ML engineer postings. Read on December 31, 2026", b);
+  },
+
+  "ai-engineer-salary-ranges"() {
+    const rows = [
+      ["OpenAI, principal", 385, 425],
+      ["Perplexity", 220, 405],
+      ["OpenAI, Codex core agent", 230, 385],
+      ["Suno, senior or staff", 228, 363],
+      ["Ramp", 204, 352],
+      ["Anthropic, commercial", 280, 320],
+      ["Figma", 153, 296],
+      ["Glean, data and evals", 200, 280],
+      ["OpenAI, startups", 211, 278],
+      ["Databricks, forward deployed", 182, 250],
+      ["GitLab, senior", 139, 218],
+      ["Palantir, forward deployed", 135, 200],
+      ["NICE", 90, 145],
+    ];
+    const x = (k) => 520 + (k - 50) * 2.05;
+    let b = moneyAxis(x, [100, 200, 300, 400], 146, 690);
+    rows.forEach(([name, lo, hi], i) => {
+      const y = 168 + i * 41;
+      b += text(LEFT, y + 9, name, 26) + span(x(lo), x(hi), y - 10, 20) + mono(x(hi) + 14, y + 9, range(lo, hi), { fill: C.ink });
+    });
+    return figure("AI engineer base pay by role", "Advertised US ranges, sorted by the top figure. Read on December 31, 2026", b);
+  },
+
+  "ai-engineer-salary-uk"() {
+    const rows = [["10th percentile", 55], ["25th percentile", 65], ["Median", 82], ["75th percentile", 100], ["90th percentile", 120]];
+    const x = (v) => 520 + v * 7;
+    let b = [0, 25, 50, 75, 100, 125].map((v) => line(`M${x(v)} 156V676`, C.grid) + mono(x(v), 712, `£${v}K`, { anchor: "middle" })).join("");
+    rows.forEach(([name, v], i) => {
+      const y = 208 + i * 98;
+      b += text(LEFT, y + 11, name, 32) + bar(x(0), y - 20, x(v) - x(0), 40, i === 2 ? C.gold : C.mute) + text(x(v) + 16, y + 11, `£${v}K`, 30, { mono: true });
+    });
+    return figure("Advertised AI engineer salaries in the UK", "494 postings with a salary, six months to December 31, 2026. Source: IT Jobs Watch", b);
+  },
+
+  "ai-engineer-skills"() {
+    const rows = [["Agents", 87], ["Evaluation or evals", 70], ["Python", 69], ["Communication", 61], ["TypeScript or JavaScript", 49], ["Retrieval or RAG", 45], ["Prompts", 32], ["Cloud platforms", 26], ["Model Context Protocol", 20]];
+    const x = (v) => 520 + v * 9.4;
+    let b = [0, 25, 50, 75, 100].map((v) => line(`M${x(v)} 150V682`, C.grid) + mono(x(v), 716, `${v}%`, { anchor: "middle" })).join("");
+    rows.forEach(([name, v], i) => {
+      const y = 180 + i * 59;
+      b += text(LEFT, y + 10, name, 29) + bar(x(0), y - 14, x(v) - x(0), 28) + text(x(v) + 16, y + 10, `${v}%`, 27, { mono: true });
+    });
+    return figure("Skills that AI engineer postings mention", "Share of 111 postings. Read on December 31, 2026", b);
+  },
+
+  "ai-engineer-roadmap"() {
+    const steps = [
+      ["Python and Git", "A small web API", "with tests"],
+      ["Model calls", "Structured output,", "timeouts, retries"],
+      ["Retrieval", "Answers from your", "own documents"],
+      ["Tools and agents", "A three-step task,", "with limits"],
+      ["Evals", "50 real cases,", "scored every time"],
+      ["Shipping", "Real users, logs,", "a cost limit"],
+    ];
+    let b = "";
+    steps.forEach(([name, ...note], i) => {
+      const x = LEFT + (i % 3) * 504;
+      const y = 164 + Math.floor(i / 3) * 280;
+      b += box(x, y, 464, 220, i === 4 ? C.gold : C.rule) + text(x + 26, y + 58, i + 1, 34, { mono: true, fill: C.goldText });
+      b += text(x + 26, y + 116, name, 38) + lines(x + 26, y + 160, note, 26, { mono: true, fill: C.ink2 });
+      if (i % 3 < 2) b += line(`M${x + 464} ${y + 110}H${x + 492}`, C.gold, 3) + arrow(x + 502, y + 110);
+    });
+    b += line(`M${LEFT + 1240} 384V414H${LEFT + 232}V430`, C.gold, 3) + arrow(LEFT + 232, 442, "down");
+    return figure("AI engineer roadmap", "Six steps. Each one ends with something that runs", b);
+  },
+
+  "ai-engineer-degree-by-role"() {
+    const rows = [["AI engineer", 27, 8], ["Data engineer", 33, 20], ["Software engineer", 34, 13], ["ML engineer", 51, 35], ["Data scientist", 61, 48]];
+    const x = (v) => 470 + v * 13.6;
+    let b = [0, 20, 40, 60].map((v) => line(`M${x(v)} 196V676`, C.grid) + mono(x(v), 712, `${v}%`, { anchor: "middle" })).join("");
+    b += `<rect x="${LEFT}" y="146" width="24" height="24" rx="4" fill="${C.gold}"/>` + mono(LEFT + 36, 167, "No alternative offered");
+    b += `<rect x="500" y="146" width="24" height="24" rx="4" fill="${C.mute}"/>` + mono(536, 167, "Accepts equivalent experience");
+    rows.forEach(([name, all, strict], i) => {
+      const y = 246 + i * 92;
+      b += text(LEFT, y + 11, name, 32) + bar(x(0), y - 22, x(all) - x(0), 44, C.mute);
+      b += `<rect x="${x(0)}" y="${y - 22}" width="${x(strict) - x(0)}" height="44" fill="${C.gold}"/><rect x="${x(strict)}" y="${y - 22}" width="3" height="44" fill="${C.bg}"/>`;
+      b += text(x(all) + 16, y + 11, `${all}%`, 30, { mono: true });
+    });
+    return figure("Job postings that mention a degree", "Share of postings by role. Read on December 31, 2026", b);
+  },
+
+  "ai-engineer-certification-decision"() {
+    const rows = [
+      ["You're new to programming", "Python course", "AI comes after that"],
+      ["Your employer or client uses that platform", "Certification", "The exam matches the work"],
+      ["You need deadlines and structure", "Course", "Start with a free one"],
+      ["You want to prove you can do the job", "Project with evals", "It shows finished work"],
+    ];
+    let b = mono(LEFT, 178, "If this is true") + mono(870, 178, "Start with");
+    rows.forEach(([when, pick, why], i) => {
+      const y = 204 + i * 128;
+      b += box(LEFT, y, 720, 100) + text(LEFT + 26, y + 61, when, 30) + line(`M784 ${y + 50}H854`, C.gold, 3) + arrow(866, y + 50);
+      b += box(870, y, 666, 100, i === 3 ? C.gold : C.rule) + text(896, y + 45, pick, 32) + mono(896, y + 80, why);
+    });
+    return figure("Course, certification, or project?", "Pick the first line that describes you", b);
+  },
+
+  "ai-engineer-books-order"() {
+    const node = (x, y, w, title, by, stroke) => box(x, y, w, 120, stroke) + lines(x + 24, y + 48, title, 28) + mono(x + 24, y + 98, by, {});
+    let b = node(LEFT, 330, 400, ["AI Engineering"], "Huyen", C.gold) + node(560, 330, 400, ["Evals for AI Engineers"], "Shankar, Husain", C.gold);
+    b += line("M464 390H546", C.gold, 3) + arrow(558, 390) + mono(LEFT, 304, "Read first") + mono(560, 304, "Read second");
+    b += mono(1080, 158, "Then choose by goal");
+    [["Building Applications", "with AI Agents", "to build agents"], ["Build a Large Language", "Model (From Scratch)", "to see how models work"], ["Designing Machine", "Learning Systems", "to run systems for years"]].forEach(([a, c, why], i) => {
+      const y = 180 + i * 180;
+      b += box(1080, y, 456, 150) + lines(1104, y + 46, [a, c], 28) + mono(1104, y + 126, why);
+      b += line(`M960 390H1020V${y + 75}H1066`, C.gold, 3) + arrow(1078, y + 75);
+    });
+    return figure("Which AI engineering book to read next", "Two books for everyone, then one for your goal", b);
+  },
+
+  "python-for-ai-engineers-request"() {
+    const steps = [["Limit", ["How many calls", "run at once"], "Semaphore"], ["Timeout", ["When to stop", "waiting"], "wait_for"], ["Model call", ["Slow, and", "sometimes wrong"], "fake_model"], ["Check", ["Is the answer", "valid?"], "parse_ticket"], ["Result", ["Safe for the", "rest of the app"], "Ticket"]];
+    let b = "";
+    steps.forEach(([name, note, code], i) => {
+      const x = LEFT + i * 302;
+      b += box(x, 190, 264, 270, i === 2 ? C.gold : C.rule) + text(x + 22, 250, name, 34) + lines(x + 22, 306, note, 25, { mono: true, fill: C.ink2 });
+      b += text(x + 22, 426, code, 26, { mono: true, fill: C.goldText });
+      if (i < 4) b += line(`M${x + 264} 325H${x + 290}`, C.gold, 3) + arrow(x + 300, 325);
+    });
+    b += line(`M${LEFT + 906 + 132} 460V600H${LEFT + 132}V478`, C.gold, 3);
+    b += `<path d="M0 0L-9 16H9Z" transform="translate(${LEFT + 132} 462)" fill="${C.gold}"/>`;
+    b += text(LEFT + 160, 580, "Retry", 32) + mono(LEFT + 160, 642, "On a timeout or a bad answer: wait, then try again. Give up after five attempts");
+    return figure("What surrounds one model call", "Four ordinary parts protect the app from the unpredictable one", b);
+  },
+
+  "ai-engineer-interview-design"() {
+    const steps = [["Task and risk", "What does a wrong answer cost?"], ["Data", "Where is it, and who may read it?"], ["Simplest version", "One search and one model call"], ["Evals", "100 real questions with answers"], ["Limits", "Permissions, refusals, a person"], ["Running it", "Logs, cost, the first week"]];
+    let b = "";
+    steps.forEach(([name, note], i) => {
+      const y = 158 + i * 94;
+      b += box(LEFT, y, 1472, 76, i === 3 ? C.gold : C.rule) + text(LEFT + 28, y + 50, i + 1, 32, { mono: true, fill: C.goldText });
+      b += text(LEFT + 90, y + 50, name, 32) + mono(560, y + 48, note);
+    });
+    return figure("How to answer an AI system design question", "Say each step out loud, in this order", b);
+  },
+
+  "ai-engineer-events-2027"() {
+    const events = [["London", "Feb 17 to 19", 48], ["Miami", "Apr 26 to 27", 116], ["Singapore", "May 20 to 22", 140], ["Melbourne", "Jun 9 to 10", 160], ["San Francisco", "Jun 29 to Jul 1", 180], ["Bengaluru", "Aug 13 to 15", 225]];
+    const x = (day) => LEFT + ((day - 31) / 212) * 1420;
+    let b = line(`M${LEFT} 430H${RIGHT}`, C.mute, 3);
+    [["Feb", 32], ["Mar", 60], ["Apr", 91], ["May", 121], ["Jun", 152], ["Jul", 182], ["Aug", 213]].forEach(([m, d]) => { b += line(`M${x(d)} 420V440`, C.mute, 2) + text(x(d) + 6, 462, m, 21, { mono: true, fill: C.ink2 }); });
+    events.forEach(([city, dates, day], i) => {
+      const up = i % 2 === 0;
+      const deep = i === 2 || i === 3;
+      const y = up ? (deep ? 230 : 300) : deep ? 600 : 530;
+      const px = x(day);
+      const big = i === 4;
+      b += line(`M${px} 430V${up ? y + 52 : y - 38}`, C.gold, 3) + `<circle cx="${px}" cy="430" r="${big ? 15 : 10}" fill="${C.gold}"/>`;
+      b += text(px, y, city, big ? 38 : 33, { anchor: i ? "middle" : "start" }) + mono(px, y + 38, dates, { anchor: i ? "middle" : "start" });
+    });
+    return figure("AI Engineer events in 2027", "Events with exact dates on the official site, as of December 31, 2026", b);
+  },
+
+  "ai-job-growth-projections"() {
+    const rows = [["Data scientists", 35], ["Research scientists", 22], ["Software developers and testers", 10]];
+    const x = (v) => 640 + v * 21;
+    let b = [0, 10, 20, 30, 40].map((v) => line(`M${x(v)} 170V660`, C.grid) + mono(x(v), 700, `${v}%`, { anchor: "middle" })).join("");
+    rows.forEach(([name, v], i) => {
+      const y = 250 + i * 160;
+      b += text(LEFT, y + 12, name, 34) + bar(x(0), y - 32, x(v) - x(0), 64) + text(x(v) + 18, y + 13, `${v}%`, 36, { mono: true });
+    });
+    return figure("Projected US job growth, 2025 to 2035", "Source: US Bureau of Labor Statistics", b);
+  },
 };
 
 for (const [suffix, palette] of Object.entries(THEMES)) {

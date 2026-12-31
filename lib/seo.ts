@@ -93,6 +93,15 @@ export const personLd = () => ({
   sameAs: [site.author.website, site.author.github, site.author.x],
 });
 
+/** The about page: tells search engines that this page is about the author. */
+export const profileLd = () => ({
+  "@type": "ProfilePage",
+  url: absoluteUrl("/about"),
+  name: `About ${site.author.name}`,
+  inLanguage: "en",
+  mainEntity: { ...personLd(), description: site.author.bio[0], mainEntityOfPage: absoluteUrl("/about") },
+});
+
 export const websiteLd = () => ({
   "@type": "WebSite",
   "@id": `${siteUrl}/#website`,
@@ -119,6 +128,27 @@ export const articleLd = (article: Article) => ({
   timeRequired: `PT${article.readTimeMinutes}M`,
   inLanguage: "en",
 });
+
+/** Empty for an article without its own data file. */
+export const datasetLd = ({ dataset, ...article }: Article) =>
+  dataset
+    ? [
+        {
+          "@type": "Dataset",
+          name: dataset.name,
+          description: dataset.description,
+          url: absoluteUrl(itemHref(article)),
+          creator: { "@id": personId },
+          datePublished: isoDateTime(article.publishedAt),
+          isAccessibleForFree: true,
+          distribution: {
+            "@type": "DataDownload",
+            encodingFormat: "text/csv",
+            contentUrl: absoluteUrl(dataset.file),
+          },
+        },
+      ]
+    : [];
 
 export const courseLd = (course: Course) => ({
   "@type": "Course",

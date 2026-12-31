@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/article/article-body";
+import { AuthorAndCitation } from "@/components/article/cite";
 import { Toc } from "@/components/article/toc";
 import { CollectionQueue } from "@/components/collections";
 import { EntryList } from "@/components/entries";
@@ -11,7 +12,7 @@ import { Breadcrumbs, JsonLd } from "@/components/ui";
 import { getArticle, getArticleBody, getArticles, getCollectionsOf, getNeighbours, getRelated, toIndexEntry } from "@/lib/content";
 import { formatDate, itemHref, slugify } from "@/lib/format";
 import type { Article } from "@/lib/schema";
-import { articleLd, breadcrumbLd, itemMetadata, personLd } from "@/lib/seo";
+import { articleLd, breadcrumbLd, datasetLd, itemMetadata, personLd } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -39,7 +40,7 @@ export default async function ArticlePage({ params }: Props) {
 
   return (
     <article>
-      <JsonLd graph={[articleLd(article), personLd(), breadcrumbLd(trail)]} />
+      <JsonLd graph={[articleLd(article), ...datasetLd(article), personLd(), breadcrumbLd(trail)]} />
 
       {/* Banner: the cover fades into the background, so the title stays readable over any artwork. */}
       <header className="relative mb-8 overflow-hidden border-b border-rule-strong bg-cover lg:mb-12">
@@ -71,9 +72,9 @@ export default async function ArticlePage({ params }: Props) {
                   className="size-12 rounded-sm border border-rule-strong object-cover"
                 />
                 <div>
-                  <a href={site.author.website} rel="author" className="font-display text-base font-semibold tracking-tight transition-colors hover:text-gold-bright">
+                  <Link href="/about" rel="author" className="font-display text-base font-semibold tracking-tight transition-colors hover:text-gold-bright">
                     {site.author.name}
-                  </a>
+                  </Link>
                   <p className="meta mt-0.5 flex flex-wrap gap-x-4 text-meta">
                     <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>
                     {article.updatedAt && (
@@ -117,6 +118,7 @@ export default async function ArticlePage({ params }: Props) {
             </details>
             <Takeaways items={article.keyTakeaways} />
             <ArticleBody blocks={blocks} />
+            <AuthorAndCitation article={article} />
           </div>
         </div>
       </div>

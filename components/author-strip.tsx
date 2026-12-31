@@ -3,7 +3,8 @@ import Image from "next/image";
 import { ButtonLink } from "@/components/ui";
 import { site } from "@/lib/site";
 
-export function AuthorStrip() {
+/** On the homepage the name is an h2. The about page has nothing above it, so there it is the h1. */
+export function AuthorStrip({ headingLevel: H = "h2" }: { headingLevel?: "h1" | "h2" }) {
   const { author, audit } = site;
   const links = [
     { label: new URL(author.website).host, href: author.website },
@@ -25,9 +26,9 @@ export function AuthorStrip() {
       </div>
 
       <div className="lg:col-span-5">
-        <h2 id="about-title" className="headline text-4xl">
+        <H id="about-title" className="headline text-4xl">
           {author.name}
-        </h2>
+        </H>
         <p className="meta mt-3 text-gold">{author.title}</p>
         <div className="mt-5 space-y-4 text-lg leading-[1.6] text-ink-2">
           {author.bio.map((paragraph) => (

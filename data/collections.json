@@ -34,5 +34,26 @@
       "mcp-security",
       "mcp-gateway"
     ]
+  },
+  {
+    "slug": "ai-engineer",
+    "title": "The AI Engineer Guide",
+    "description": "What AI engineers do, what they earn, and how to become one. Twelve articles built on 111 live job postings from 42 companies, with tested Python code and open data.",
+    "coverImage": "/assets/art/ai-engineer-collection.webp",
+    "coverAlt": "Engraved drawing of a campus on a ridge, with a columned hall, a dome, a round library, and a glass hall, joined by a gold ribbon that climbs to an observatory",
+    "items": [
+      "what-is-an-ai-engineer",
+      "ai-engineer-vs-ml-engineer",
+      "how-to-become-an-ai-engineer",
+      "ai-engineer-degree",
+      "ai-engineer-courses-certifications",
+      "ai-engineer-books",
+      "python-for-ai-engineers",
+      "ai-engineer-jobs",
+      "ai-engineer-salary",
+      "ai-engineer-interview-questions",
+      "ai-engineer-conferences",
+      "will-ai-replace-software-engineers"
+    ]
   }
 ]

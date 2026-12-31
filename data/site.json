@@ -18,7 +18,7 @@
     { "label": "Courses", "href": "/courses" },
     { "label": "Collections", "href": "/collections" },
     { "label": "Topics", "href": "/topics" },
-    { "label": "About", "href": "/#about" }
+    { "label": "About", "href": "/about" }
   ],
   "author": {
     "name": "Mehdi Ben Hariz",

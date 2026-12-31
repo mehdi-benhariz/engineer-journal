@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...(getCourses().length ? ["/courses"] : []),
       ...(items.length ? ["/topics"] : []),
       ...(getCollections().length ? ["/collections"] : []),
+      "/about",
     ].map((path) => ({
       url: absoluteUrl(path),
       lastModified: newest,

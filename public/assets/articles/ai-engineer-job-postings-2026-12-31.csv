@@ -1,0 +1,557 @@
+role_group,company,title,location,us_role,base_pay_low_usd,base_pay_high_usd,remote_in_listing,python,typescript_or_javascript,agents,evals_or_evaluation,rag_or_retrieval,mcp,pytorch_tensorflow_jax,degree_mentioned,smallest_years_figure,url
+AI engineer,airwallex,Lead AI Engineer,SG - Singapore,no,,,no,no,no,yes,yes,yes,no,no,no,8,https://jobs.ashbyhq.com/airwallex/02234e0a-e1fc-4b23-b3e6-513200e4ff80
+AI engineer,airwallex,Senior AI Engineer,SG - Singapore,no,,,no,yes,no,yes,yes,no,no,no,yes,3,https://jobs.ashbyhq.com/airwallex/f5c945c9-dc25-4b35-a6bd-ae2fef539727
+AI engineer,airwallex,Senior AI Engineer (Risk & Payments),SG - Singapore,no,,,no,yes,no,yes,yes,yes,no,yes,no,2,https://jobs.ashbyhq.com/airwallex/c7070452-6ec6-443c-8015-db339403634a
+AI engineer,airwallex,Staff AI Engineer,SG - Singapore,no,,,no,yes,yes,yes,yes,no,no,no,yes,10,https://jobs.ashbyhq.com/airwallex/260fdad2-74f5-4b94-b7af-caa7eec0393e
+AI engineer,anthropic,"Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)","San Francisco, CA | New York City, NY",yes,280000,320000,no,no,no,yes,yes,no,no,no,yes,,https://job-boards.greenhouse.io/anthropic/jobs/5437172008
+AI engineer,anthropic,"Applied AI Engineer, Commercial","San Francisco, CA",yes,280000,320000,no,yes,yes,yes,yes,no,yes,no,yes,4,https://job-boards.greenhouse.io/anthropic/jobs/5483945008
+AI engineer,anthropic,"Applied AI Engineer, Enterprise","Paris, France",no,,,no,no,no,yes,yes,no,no,no,yes,6,https://job-boards.greenhouse.io/anthropic/jobs/5390754008
+AI engineer,anthropic,"Applied AI Engineer, Enterprise","San Francisco, CA | New York City, NY",yes,200000,320000,no,yes,yes,yes,yes,no,yes,no,yes,4,https://job-boards.greenhouse.io/anthropic/jobs/5057647008
+AI engineer,anthropic,"Applied AI Engineer, Public Sector","Washington, DC",yes,280000,320000,no,yes,yes,yes,yes,no,yes,no,yes,4,https://job-boards.greenhouse.io/anthropic/jobs/5445410008
+AI engineer,attentive,Lead Finance AI Engineer,"New York, NY (Hybrid)",yes,148000,222000,no,yes,yes,yes,yes,no,no,no,no,6,https://job-boards.greenhouse.io/attentive/jobs/4556622009
+AI engineer,baseten,AI Engineer,San Francisco,yes,220000,260000,no,yes,no,yes,yes,no,yes,no,no,5,https://jobs.ashbyhq.com/baseten/b13ec426-d09d-4122-8112-cf25adbd7d60
+AI engineer,baseten,AI Engineer,San Francisco,yes,175000,190000,no,no,no,yes,no,no,no,no,no,3,https://jobs.ashbyhq.com/baseten/64181d8a-960d-4aa4-8d98-3cb22b1e0616
+AI engineer,baseten,Applied AI Engineer,London,no,,,no,yes,no,yes,yes,no,no,no,yes,2,https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546
+AI engineer,brex,"AI Engineer, Ecosystem","Seattle, Washington, United States",yes,171000,240000,no,no,no,yes,yes,no,yes,no,no,,https://www.brex.com/careers/8606885002?gh_jid=8606885002
+AI engineer,brex,"AI Engineer, Workbench","San Francisco, California, United States",yes,216000,240000,no,no,no,yes,yes,no,no,no,no,5,https://www.brex.com/careers/8606845002?gh_jid=8606845002
+AI engineer,celonis,Full stack AI Engineer,"Bangalore, India",no,,,no,yes,yes,yes,no,no,no,no,no,3,https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003
+AI engineer,chime,AI/ML Engineer,"Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",yes,125000,292000,no,yes,no,no,yes,no,no,yes,no,,https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002
+AI engineer,cloudflare,Senior Oracle Security and AI Engineer,Hybrid,no,,,no,no,no,yes,no,no,yes,no,no,8,https://boards.greenhouse.io/cloudflare/jobs/8221248?gh_jid=8221248
+AI engineer,cognition,Applied AI Engineer - ANZ,Sydney,no,,,yes,yes,yes,yes,no,no,yes,no,yes,3,https://jobs.ashbyhq.com/cognition/8e4c141b-ca44-459d-a842-474f6e090da1
+AI engineer,cognition,Applied AI Engineer - APAC,Singapore,no,,,no,yes,yes,yes,no,no,yes,no,yes,3,https://jobs.ashbyhq.com/cognition/12250aa8-c371-440c-8189-04872fd43eeb
+AI engineer,cohere,AI Engineer - Cybersecurity,Prague,no,,,no,yes,no,yes,yes,no,no,no,no,2,https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0
+AI engineer,databricks,AI Engineer - FDE (Forward Deployed Engineer),"Seoul, South Korea",no,,,no,no,no,yes,yes,yes,no,yes,yes,7,https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002
+AI engineer,databricks,AI Engineer – Forward Deployed Engineering (AI FDE),United States,yes,182000,250208,no,no,no,yes,yes,yes,no,yes,yes,,https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002
+AI engineer,databricks,"AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)","Maryland; Virginia; Washington, D.C.",yes,182000,250208,no,no,no,yes,yes,yes,no,yes,yes,,https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002
+AI engineer,databricks,Applied AI Engineer,"Belgrade, Serbia",no,,,no,no,no,yes,no,no,no,no,no,2,https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002
+AI engineer,databricks,Senior AI Engineer - FDE (Forward Deployed Engineer),"Tokyo, Japan",no,,,no,no,no,yes,yes,yes,no,yes,yes,,https://databricks.com/company/careers/open-positions/job?gh_jid=8569392002
+AI engineer,dataiku,Associate GenAI Engineer,"France, Paris; United Kingdom, London",no,,,no,yes,yes,yes,no,no,no,yes,yes,,https://job-boards.greenhouse.io/dataiku/jobs/6271322004
+AI engineer,dataiku,GenAI Engineer,"France, Paris; United Kingdom, London",no,,,no,yes,yes,yes,no,yes,no,no,yes,,https://job-boards.greenhouse.io/dataiku/jobs/6271326004
+AI engineer,faire,GTM AI Engineer,"San Francisco, CA",yes,116000,159500,no,yes,yes,yes,yes,no,yes,no,no,1,https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002
+AI engineer,figma,AI Engineer,"San Francisco, CA • New York, NY • United States",yes,153000,296000,no,yes,no,yes,no,no,no,no,no,5,https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004
+AI engineer,figma,"AI Engineer, Internal Tools","San Francisco, CA • New York, NY • United States",yes,153000,296000,no,no,no,yes,yes,yes,yes,no,no,5,https://boards.greenhouse.io/figma/jobs/6233043004?gh_jid=6233043004
+AI engineer,flexport,"Staff Applied AI Engineer, Autonomous Supply Chains","Amsterdam, Netherlands",no,,,no,no,yes,yes,yes,yes,no,no,no,10,https://job-boards.greenhouse.io/flexport/jobs/7311883
+AI engineer,gitlab,"Senior Applied AI Engineer, Enterprise AI","Remote, United States",yes,139200,218400,yes,yes,yes,yes,yes,yes,no,no,no,,https://job-boards.greenhouse.io/gitlab/jobs/8556658002
+AI engineer,gleanwork,AI Engineer - Data and Evals,San Francisco Bay Area,yes,200000,280000,no,yes,yes,yes,yes,yes,no,no,no,5,https://job-boards.greenhouse.io/gleanwork/jobs/4746908005
+AI engineer,gleanwork,AI Engineer - Quality and Post-Training,San Francisco Bay Area,yes,200000,280000,no,yes,yes,yes,yes,yes,no,no,no,5,https://job-boards.greenhouse.io/gleanwork/jobs/4746915005
+AI engineer,granola,AI Engineer (Core Harness),London,no,,,no,no,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/granola/ed52eb55-cb81-4ed8-b97b-92b477876f9e
+AI engineer,gusto,Enterprise Application AI Engineer,"San Francisco, CA - Hybrid",yes,185000,205000,no,yes,yes,yes,no,no,yes,no,no,8,https://job-boards.greenhouse.io/gusto/jobs/7369003
+AI engineer,hex,AI Engineer Intern,San Francisco,yes,,,no,no,no,yes,yes,no,no,no,yes,,https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6
+AI engineer,instacart,"Senior AI Applications Engineer, Finance",United States - Remote,yes,180000,190000,yes,yes,yes,yes,yes,yes,yes,no,no,5,https://instacart.careers/job/?gh_jid=8474576
+AI engineer,instacart,"Senior AI Applications Engineer, Finance","Canada - Remote (ON, AB, BC, or NS Only)",no,,,yes,yes,yes,yes,yes,yes,yes,no,no,5,https://instacart.careers/job/?gh_jid=8474578
+AI engineer,jobgether,AI Engineer,South Carolina,yes,,,yes,yes,no,yes,yes,yes,yes,no,yes,6,https://jobs.lever.co/jobgether/38237c38-9ac2-4407-b3e3-efdb669ee0f3
+AI engineer,jobgether,AI FullStack Engineer- .NET,US,yes,,,yes,no,yes,yes,yes,yes,no,no,no,8,https://jobs.lever.co/jobgether/ae9fe257-7781-44a5-baf0-b7ee6b3688ea
+AI engineer,jobgether,Forward Deployed AI Engineer (m/w/d),Germany,no,,,yes,yes,no,yes,no,no,yes,no,no,2,https://jobs.lever.co/jobgether/7493e2f4-c9c0-4d18-93d6-32e0d61679dd
+AI engineer,jobgether,Senior AI Engineer,United Arab Emirates,no,,,yes,yes,no,yes,yes,yes,no,no,no,2,https://jobs.lever.co/jobgether/cf4739b3-9cb6-485c-9134-10206e9e8b20
+AI engineer,lyft,"Senior AI Software Engineer, Risk - Insurance Claims Management","Seattle, WA",yes,136160,170200,no,yes,no,yes,yes,yes,no,no,yes,6,https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002
+AI engineer,lyft,"Senior AI Software Engineer, Risk - Insurance Claims Management","San Francisco, CA",yes,148000,185000,no,yes,no,yes,yes,yes,no,no,yes,6,https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002
+AI engineer,mongodb,Staff Forward Deployed AI Engineer,Bengaluru,no,,,no,yes,no,no,yes,no,no,no,no,10,https://www.mongodb.com/careers/job/?gh_jid=8304154
+AI engineer,nice,AI Software Engineer,"USA - Sandy, UT",yes,90000,145000,no,no,no,yes,no,no,no,no,no,,https://boards.eu.greenhouse.io/nice/jobs/5077588101?gh_jid=5077588101
+AI engineer,openai,"AI Systems Engineer, Codex Agents",San Francisco; New York City; Seattle,yes,230000,385000,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588
+AI engineer,openai,Applied AI Engineer,"Delhi, India; Mumbai, India; Bangalore - Remote",no,,,yes,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a
+AI engineer,openai,Applied AI Engineer,"Sydney, Australia",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
+AI engineer,openai,Applied AI Engineer,"Seoul, South Korea",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/04435c05-7a05-4802-894d-c173327fbac8
+AI engineer,openai,Applied AI Engineer,Singapore,no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba
+AI engineer,openai,Applied AI Engineer - Tokyo,"Tokyo, Japan",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/4762783e-61e1-4d36-af1d-8dee3c5f70e2
+AI engineer,openai,"Applied AI Engineer, API Platform, Digital Natives",New York City,yes,251000,278000,no,yes,yes,yes,yes,no,no,no,no,8,https://jobs.ashbyhq.com/openai/3254f6a7-6353-4a77-beec-f37b832c99ae
+AI engineer,openai,"Applied AI Engineer, API Platform, Digital Natives",San Francisco; Seattle,yes,251000,278000,no,yes,yes,yes,yes,no,no,no,no,8,https://jobs.ashbyhq.com/openai/5c3a17db-62f1-4145-93b0-2f207d4d4af8
+AI engineer,openai,"Applied AI Engineer, Codex Core Agent",San Francisco; New York City; Seattle,yes,230000,385000,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/577e6673-0a4a-491b-9a0d-facbdd3bdf3c
+AI engineer,openai,"Applied AI Engineer, Cyber",Singapore,no,,,no,yes,yes,yes,yes,yes,no,no,no,5,https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7
+AI engineer,openai,"Applied AI Engineer, Cyber | Tokyo","Tokyo, Japan",no,,,no,yes,yes,yes,yes,yes,no,no,no,5,https://jobs.ashbyhq.com/openai/1328e781-c66c-4f71-8eb0-6c684273833b
+AI engineer,openai,"Applied AI Engineer, Cyber, Government","Washington, DC",yes,211000,335000,no,yes,yes,yes,yes,no,no,no,no,7,https://jobs.ashbyhq.com/openai/be7b1bf5-37ab-40f7-9ec1-e9732244f12a
+AI engineer,openai,"Applied AI Engineer, Digital Natives",São Paulo,no,,,no,yes,yes,yes,yes,no,no,no,no,8,https://jobs.ashbyhq.com/openai/0ed5f6c7-3977-4da9-9961-202fe76de456
+AI engineer,openai,"Applied AI Engineer, Digital Natives","London, UK",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294
+AI engineer,openai,"Applied AI Engineer, Digital Natives","Munich, Germany",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/d039c0ef-ab36-4d40-bc5e-5c70295b2eb7
+AI engineer,openai,"Applied AI Engineer, Digital Natives","Paris, France",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/112e34f2-45da-4a08-adf4-cc29398938df
+AI engineer,openai,"Applied AI Engineer, Enterprise",San Francisco; New York City; Mountain View; US - Remote,yes,251000,278000,yes,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9
+AI engineer,openai,"Applied AI Engineer, Government","Washington, DC",yes,211000,302000,no,yes,yes,no,no,no,no,no,no,7,https://jobs.ashbyhq.com/openai/485cda77-5d8f-4aaa-bca5-916b011477e6
+AI engineer,openai,"Applied AI Engineer, Large Enterprise","Munich, Germany",no,,,no,yes,yes,yes,yes,yes,no,no,no,5,https://jobs.ashbyhq.com/openai/0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea
+AI engineer,openai,"Applied AI Engineer, Mid-Market Enterprise",San Francisco; New York City; US - Remote,yes,211000,278000,yes,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4
+AI engineer,openai,"Applied AI Engineer, Mid-Market Enterprise",San Francisco; New York City; US - Remote,yes,211000,278000,yes,yes,yes,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5
+AI engineer,openai,"Applied AI Engineer, Plugins",San Francisco,yes,197000,280000,no,no,no,no,yes,no,yes,no,no,4,https://jobs.ashbyhq.com/openai/ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1
+AI engineer,openai,"Applied AI Engineer, Plugins","London, UK",no,,,no,no,no,no,yes,no,yes,no,no,4,https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb
+AI engineer,openai,"Applied AI Engineer, Sign in with ChatGPT",San Francisco,yes,197000,280000,no,no,no,yes,yes,no,yes,no,no,4,https://jobs.ashbyhq.com/openai/c1a28411-266b-487b-8ef3-03efb254fc36
+AI engineer,openai,"Applied AI Engineer, Startups",San Francisco; New York City,yes,211000,278000,no,yes,yes,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/openai/71e7252f-abb1-4b74-8e69-318413042357
+AI engineer,openai,"Applied AI Engineer, Startups","Tokyo, Japan",no,,,no,yes,yes,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/openai/eacbd123-83fb-42c6-a5d5-e914b8e135b8
+AI engineer,openai,"Applied AI Engineer, Startups",Singapore,no,,,no,yes,yes,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220
+AI engineer,openai,"Applied AI Engineer, Startups (Korean-speaking)","Seoul, South Korea",no,,,no,yes,yes,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e
+AI engineer,openai,"Applied AI Engineer, Startups (Mandarin-speaking)",Singapore,no,,,no,yes,yes,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca
+AI engineer,openai,"Principal Applied AI Engineer, ChatSRE",Mountain View,yes,385000,425000,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1
+AI engineer,pagerduty,Senior AI/ML Engineer,Lisbon,no,,,no,no,no,yes,yes,yes,no,no,no,5,https://job-boards.greenhouse.io/pagerduty/jobs/6144823004
+AI engineer,palantir,Forward Deployed AI Engineer,"New York, NY",yes,135000,200000,no,yes,yes,no,yes,no,no,no,no,,https://jobs.lever.co/palantir/636fc05c-d348-4a06-be51-597cb9e07488
+AI engineer,palantir,Forward Deployed AI Engineer,"London, United Kingdom",no,,,no,yes,yes,no,yes,no,no,no,no,,https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798
+AI engineer,perplexity,"Member of Technical Staff (AI Software Engineer, Agent Engine)",San Francisco,yes,250000,405000,no,yes,yes,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4
+AI engineer,perplexity,"Member of Technical Staff (Applied AI Engineer, Agent Capabilities)",San Francisco; New York City,yes,220000,405000,no,yes,yes,yes,yes,no,no,no,no,6,https://jobs.ashbyhq.com/Perplexity/5c561bd0-c180-4ee1-b079-647f3c20bdc0
+AI engineer,pigment,Senior GenAI Engineer,France,no,,,yes,yes,no,yes,yes,no,no,no,yes,,https://jobs.lever.co/pigment/39662985-9160-45be-8363-352c69edeeef
+AI engineer,pigment,Senior GenAI Engineer (UK),UK,no,,,yes,yes,no,yes,yes,no,no,no,yes,,https://jobs.lever.co/pigment/6176cdc8-2a30-4e72-a4db-7a7932a6f570
+AI engineer,pigment,Senior GenAI Engineer - AI Backbone Community,France,no,,,yes,yes,no,yes,yes,yes,yes,no,yes,,https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064
+AI engineer,pigment,Senior GenAI Engineer - AI Backbone Community (UK),UK,no,,,yes,yes,no,yes,yes,yes,yes,no,yes,,https://jobs.lever.co/pigment/1f020645-be14-4227-be2c-8e37ac60da8a
+AI engineer,ramp,Applied AI Engineer,"New York, NY (HQ); San Francisco, CA",yes,204400,352000,no,no,no,yes,no,yes,no,no,no,,https://jobs.ashbyhq.com/ramp/d204e136-2749-42de-82b4-88a0dd352090
+AI engineer,ramp,"Applied AI Engineer, Fullstack","New York, NY (HQ); San Francisco, CA",yes,204400,352000,no,no,yes,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/ramp/6a7e382f-240a-4952-b9e5-7fe2b3856bc9
+AI engineer,roblox,"Senior AI Application Engineer, Creator Tools","San Mateo, CA, United States",yes,248160,301160,no,yes,no,yes,yes,yes,no,no,no,5,https://careers.roblox.com/jobs/8359456?gh_jid=8359456
+AI engineer,samsara,People Analytics AI Engineer,Remote - DC; Remote - NYC; Remote - Seattle; Remote - SF Bay Area,yes,146370,221400,yes,yes,no,no,yes,yes,no,no,yes,8,https://www.samsara.com/company/careers/roles/7858719?gh_jid=7858719
+AI engineer,scaleai,Applied AI Engineer,"Kuwait City, Kuwait",no,,,no,yes,yes,yes,yes,yes,no,no,no,,https://job-boards.greenhouse.io/scaleai/jobs/4751059005
+AI engineer,scaleai,Senior Applied AI Engineer,"London, UK",no,,,no,no,no,yes,yes,yes,no,no,no,,https://job-boards.greenhouse.io/scaleai/jobs/4751081005
+AI engineer,scaleai,Senior Applied AI Engineer,"Kuwait City, Kuwait",no,,,no,no,no,yes,yes,yes,no,no,no,,https://job-boards.greenhouse.io/scaleai/jobs/4751149005
+AI engineer,scaleai,Staff Applied AI Engineer,"London, UK",no,,,no,no,no,yes,yes,no,no,no,no,,https://job-boards.greenhouse.io/scaleai/jobs/4720050005
+AI engineer,sigmacomputing,Senior AI/ML Engineer,"New York City, NY",yes,240000,270000,no,yes,no,yes,no,no,no,no,yes,10,https://job-boards.greenhouse.io/sigmacomputing/jobs/7767728003
+AI engineer,sigmacomputing,Senior AI/ML Engineer,"San Francisco, CA",yes,240000,270000,no,yes,no,yes,no,no,no,no,yes,10,https://job-boards.greenhouse.io/sigmacomputing/jobs/7767727003
+AI engineer,sigmacomputing,Staff AI/ML Engineer,"New York City, NY",yes,270000,305000,no,yes,no,yes,no,no,no,no,yes,10,https://job-boards.greenhouse.io/sigmacomputing/jobs/7767733003
+AI engineer,sigmacomputing,Staff AI/ML Engineer,"San Francisco, CA",yes,270000,305000,no,yes,no,yes,no,no,no,no,yes,10,https://job-boards.greenhouse.io/sigmacomputing/jobs/7767730003
+AI engineer,smartsheet,Principal AI Engineer - Hybrid in Bangalore,"Bangalore, INDIA",no,,,no,no,no,yes,yes,yes,yes,no,no,,https://job-boards.greenhouse.io/smartsheet/jobs/8203811
+AI engineer,snowflake,Staff Frontend AI Engineer - Cortex Code,US-CA-Menlo Park,yes,236000,339200,no,no,yes,yes,no,no,no,no,no,10,https://jobs.ashbyhq.com/snowflake/577b516f-af2c-40fb-80c2-9371015b6908
+AI engineer,snowflake,Staff/Principal AI Software Engineer - Snowflake CoWork,US-CA-Menlo Park,yes,264000,379500,no,no,no,yes,yes,yes,no,no,yes,7,https://jobs.ashbyhq.com/snowflake/92b3b8b0-b60d-43c5-a15b-7fcd7aeeeb3e
+AI engineer,stripe,AI Engineer,Chicago,yes,,,no,yes,no,yes,no,no,no,no,no,4,https://stripe.com/jobs/search?gh_jid=8144196
+AI engineer,suno,Senior / Staff Full-Stack AI Engineer,San Francisco,yes,228000,363000,no,yes,yes,yes,yes,no,no,no,no,4,https://jobs.ashbyhq.com/suno/70bb2a0c-b32d-41ad-9848-158edd5e9bac
+AI engineer,theodo,AI Engineer - CDI Paris - Theodo Data & AI,Paris,no,,,no,no,no,yes,no,yes,no,no,no,,https://jobs.lever.co/theodo/afcb1d81-a231-4955-9ce2-d733a3bbc8fb
+AI engineer,theodo,AI Engineer - Stage de fin d'études Paris - Theodo Data & AI,Paris,no,,,no,no,no,yes,no,yes,no,no,no,,https://jobs.lever.co/theodo/ea95e0c9-5760-4c3c-847c-79752fec198f
+AI engineer,theodo,Data & AI Engineer - stage de fin d'études - Paris - Theodo Data & IA,Paris,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.lever.co/theodo/69e63713-1e74-4280-863f-259f2e27625f
+AI engineer,theodo,Lead AI Engineer - CDI Paris - Theodo Data & IA,Paris,no,,,no,no,no,yes,no,yes,no,no,no,,https://jobs.lever.co/theodo/17429647-2d3a-4265-9b45-92d0474fdd21
+AI engineer,theodo,Principal AI Engineer - CDI Paris - Theodo Data & IA,Paris,no,,,no,no,no,yes,no,yes,no,no,no,,https://jobs.lever.co/theodo/a5642c11-f5e8-4612-9e00-d42785dd2825
+AI engineer,vanta,Sr. AI Engineer,Remote U.S.,yes,,,yes,yes,yes,yes,yes,no,no,no,no,5,https://jobs.ashbyhq.com/vanta/91c73485-5d0c-4272-9643-401ebcfff9d1
+AI engineer,yugabyte,Applied AI Engineer,"Sunnyvale, CA",yes,200000,230000,no,yes,yes,yes,no,yes,yes,no,no,,https://job-boards.greenhouse.io/yugabyte/jobs/4738153006
+ML engineer,affirm,Machine Learning Engineer II (ROA + LTV ML),Remote Canada,no,,,yes,yes,no,no,no,no,no,no,yes,2,https://job-boards.greenhouse.io/affirm/jobs/8033261003
+ML engineer,affirm,Senior Machine Learning Engineer (Fraud),Remote Canada,no,,,yes,yes,no,no,no,no,no,yes,yes,2,https://job-boards.greenhouse.io/affirm/jobs/7806920003
+ML engineer,affirm,Staff Machine Learning Engineer (Credit International ML),Remote UK,no,,,yes,yes,no,no,no,no,no,yes,yes,8,https://job-boards.greenhouse.io/affirm/jobs/8231491003
+ML engineer,affirm,Staff Machine Learning Engineer (Credit International ML),Remote Spain,no,,,yes,yes,no,no,no,no,no,yes,yes,8,https://job-boards.greenhouse.io/affirm/jobs/8231488003
+ML engineer,affirm,Staff Machine Learning Engineer (Credit International ML),Remote Poland,no,,,yes,yes,no,no,no,no,no,yes,yes,8,https://job-boards.greenhouse.io/affirm/jobs/8045395003
+ML engineer,airbnb,Principal Machine Learning Engineer- LLM Fine-tuning and Optimization,United States,yes,292000,365000,no,yes,no,yes,yes,yes,no,yes,yes,10,https://careers.airbnb.com/positions/7955579?gh_jid=7955579
+ML engineer,airbnb,"Senior Machine Learning Engineer, Query Intelligence",United States,yes,200000,235000,no,yes,no,yes,no,yes,no,yes,yes,5,https://careers.airbnb.com/positions/8065789?gh_jid=8065789
+ML engineer,airbnb,"Senior Machine Learning Engineer, Relevance",United States,yes,200000,235000,no,yes,no,no,no,no,no,yes,yes,5,https://careers.airbnb.com/positions/8351417?gh_jid=8351417
+ML engineer,airbnb,"Senior Machine Learning Engineer, Trust","San Francisco, CA",yes,200000,227000,no,yes,no,no,yes,no,no,yes,yes,5,https://careers.airbnb.com/positions/8232153?gh_jid=8232153
+ML engineer,airbnb,"Senior Staff Machine Learning Engineer, Data & Eval",United States,yes,244000,305000,no,no,no,yes,yes,yes,no,no,yes,10,https://careers.airbnb.com/positions/6757302?gh_jid=6757302
+ML engineer,airbnb,"Senior Staff Machine Learning Engineer, Post Training",Remote - USA,yes,248000,310000,yes,yes,no,yes,yes,yes,no,yes,yes,10,https://careers.airbnb.com/positions/7858738?gh_jid=7858738
+ML engineer,airbnb,"Senior Staff Machine Learning Engineer, Trust",Remote - USA,yes,244000,305000,yes,yes,no,yes,yes,no,no,yes,yes,12,https://careers.airbnb.com/positions/7592146?gh_jid=7592146
+ML engineer,airbnb,"Staff Machine Learning Engineer, Traffic Intelligence",United States,yes,212000,265000,no,no,no,yes,yes,no,no,no,yes,9,https://careers.airbnb.com/positions/8129371?gh_jid=8129371
+ML engineer,block,"Senior Machine Learning Engineer, Platform","Bay Area, CA, United States of America",yes,228700,343100,no,yes,yes,no,yes,no,no,no,no,8,http://block.xyz/careers/jobs/5481625008?gh_jid=5481625008
+ML engineer,braze,"Staff Machine Learning Engineer, ML Platform",San Francisco,yes,184000,314000,no,yes,no,yes,no,no,no,no,no,8,https://job-boards.greenhouse.io/braze/jobs/8209438
+ML engineer,braze,"Staff Machine Learning Engineer, ML Platform",Austin,yes,184000,314000,no,yes,no,yes,no,no,no,no,no,8,https://job-boards.greenhouse.io/braze/jobs/8209425
+ML engineer,braze,"Staff Machine Learning Engineer, ML Platform",New York City,yes,184000,314000,no,yes,no,yes,no,no,no,no,no,8,https://job-boards.greenhouse.io/braze/jobs/8195997
+ML engineer,braze,"Staff Machine Learning Engineer, ML Platform",Chicago,yes,184000,314000,no,yes,no,yes,no,no,no,no,no,8,https://job-boards.greenhouse.io/braze/jobs/8209434
+ML engineer,cloudflare,Senior Machine Learning Engineer,Hybrid,no,,,no,yes,yes,yes,yes,yes,yes,yes,yes,3,https://boards.greenhouse.io/cloudflare/jobs/8042034?gh_jid=8042034
+ML engineer,coinbase,Machine Learning Engineer Intern,"Hybrid - San Francisco, CA",yes,,,no,yes,no,yes,no,no,no,yes,yes,,https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441
+ML engineer,coinbase,"Machine Learning Engineer, CX Intelligence",Remote - Brazil,no,,,yes,yes,no,yes,yes,yes,yes,no,no,3,https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260
+ML engineer,coinbase,Senior Machine Learning Engineer,Remote - USA,yes,213750,225000,yes,yes,no,yes,yes,yes,no,yes,no,5,https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602
+ML engineer,coinbase,"Senior Machine Learning Engineer, CX",Remote - USA,yes,191250,225000,yes,yes,no,yes,yes,yes,no,no,no,5,https://www.coinbase.com/careers/positions/8292793?gh_jid=8292793
+ML engineer,coinbase,Staff Machine Learning Engineer,Remote - USA,yes,218025,256500,yes,yes,no,yes,yes,yes,no,no,no,8,https://www.coinbase.com/careers/positions/8267151?gh_jid=8267151
+ML engineer,coinbase,Staff Machine Learning Engineer(Platform - Identity),Remote - USA,yes,218025,256500,yes,yes,no,yes,yes,no,no,yes,no,,https://www.coinbase.com/careers/positions/7891045?gh_jid=7891045
+ML engineer,databricks,"Staff Machine Learning Engineer, CustomerLake (ML/LLM)","New York City, New York",yes,190000,253400,no,yes,no,yes,yes,yes,no,yes,no,1,https://databricks.com/company/careers/open-positions/job?gh_jid=8923831002
+ML engineer,deliveroo,Senior Machine Learning Engineer - Recommendations,"London, England",no,,,no,yes,no,no,yes,yes,no,no,yes,,https://job-boards.greenhouse.io/deliveroo/jobs/8261231
+ML engineer,deliveroo,Senior Machine Learning Engineer - Search,"London, United Kingdom",no,,,no,yes,no,no,no,yes,no,no,no,,https://job-boards.greenhouse.io/deliveroo/jobs/8441622
+ML engineer,deliveroo,Staff Machine Learning Engineer - Search,"London, United Kingdom - Deliveroo",no,,,no,yes,no,no,yes,yes,no,no,no,,https://job-boards.greenhouse.io/deliveroo/jobs/8446881
+ML engineer,epicgames,ML Engineer,"London,England,United Kingdom",no,,,no,yes,no,no,no,yes,no,yes,yes,3,https://epicgames.com/careers/jobs/6298687004?gh_jid=6298687004
+ML engineer,epicgames,"ML Engineer, Memory","Cary,North Carolina,United States",yes,,,no,yes,no,yes,no,yes,no,yes,yes,3,https://epicgames.com/careers/jobs/6134271004?gh_jid=6134271004
+ML engineer,epicgames,"ML Engineer, Memory","London,England,United Kingdom",no,,,no,yes,no,yes,no,yes,no,yes,yes,3,https://epicgames.com/careers/jobs/6141143004?gh_jid=6141143004
+ML engineer,epicgames,"ML Engineer, Memory","Porto Alegre,Rio Grande do Sul,Brazil",no,,,no,yes,no,yes,no,yes,no,yes,yes,3,https://epicgames.com/careers/jobs/6142418004?gh_jid=6142418004
+ML engineer,epicgames,"Senior Machine Learning Engineer, Discovery Recommendations","BLANK,BLANK,Multiple Locations",no,,,no,yes,no,no,yes,yes,no,yes,no,5,https://epicgames.com/careers/jobs/6231410004?gh_jid=6231410004
+ML engineer,epicgames,"Senior Machine Learning Engineer, Discovery Recommendations","Cary,North Carolina,United States",yes,,,no,yes,no,no,yes,yes,no,yes,no,5,https://epicgames.com/careers/jobs/6180210004?gh_jid=6180210004
+ML engineer,faculty,Lead Machine Learning Engineer,London,no,,,no,no,no,yes,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/dab2e626-4bdc-4aa1-931d-52c742c92852
+ML engineer,faculty,Lead Machine Learning Engineer,Remote (UK),no,,,yes,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/553927aa-2c38-4257-99af-4c0255327006
+ML engineer,faculty,Lead Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/a43658bf-95da-4b10-8b51-9f921c5ffa67
+ML engineer,faculty,Lead Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/70340093-7182-4d2c-b0d4-f383190856bf
+ML engineer,faculty,Lead Machine Learning Engineer,London,no,,,no,yes,yes,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/73372b67-3d4d-43ec-98b7-282aaec7fd09
+ML engineer,faculty,Lead Machine Learning Engineer,London,no,,,no,yes,no,yes,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/a785e1ff-6d97-49b0-82ea-1a85026a70a7
+ML engineer,faculty,Machine Learning Engineer,Remote (UK),no,,,yes,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/168cb0e1-daea-42d5-ac09-e12a61cf72ca
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/ddaee792-5e2b-4f87-aa60-761798762de5
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/e10af3f1-9f1f-4d81-937d-1d940aa44b71
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,no,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,yes,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/c160f683-9bca-4784-a298-ccaabc8b6e0f
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/e7ec5a17-5a8a-4056-8e40-d7ee1d84258b
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/ac225749-86c6-44cc-aa32-e847fc25c7f9
+ML engineer,faculty,Machine Learning Engineer,Sydney; Melbourne,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/d1f0541e-a99b-4077-8522-397e88d1b98c
+ML engineer,faculty,Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/1d3f1ec9-a1ec-4b64-b29a-54d151aab500
+ML engineer,faculty,Machine Learning Engineer,São Paulo,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/b36cf6a4-39cb-4e05-ad83-6b4e35a19616
+ML engineer,faculty,Principal Machine Learning Engineer,London,no,,,no,no,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/a8ad6158-52b2-46b6-889b-7112d0f3b952
+ML engineer,faculty,Principal Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/bdbba013-af29-4028-addc-6f3d87ad657a
+ML engineer,faculty,Senior Machine Learning Engineer,Remote (UK),no,,,yes,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/27e13461-0792-4c98-94e5-a989cf4b8701
+ML engineer,faculty,Senior Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/6637dc01-5a7c-40cd-94a0-91d9c4006b4a
+ML engineer,faculty,Senior Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/c61dad1a-ac89-4802-9bcc-4e31726a04e0
+ML engineer,faculty,Senior Machine Learning Engineer,London,no,,,no,yes,no,no,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/07967907-b88f-4a1c-8a7b-adebb0f7d58b
+ML engineer,faculty,Senior Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/e1b07251-4acb-4392-92dc-52b2bdaf410c
+ML engineer,faculty,Senior Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/1a8ccd5c-71b3-41d1-8121-eb086e428b83
+ML engineer,faculty,Senior Machine Learning Engineer,London,no,,,no,yes,no,yes,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/592a852d-e554-4390-bbe2-38ed062bc8e2
+ML engineer,faculty,Senior Machine Learning Engineer,Sydney,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/88959885-f0b6-4764-b257-b6d4f4bdb379
+ML engineer,faculty,Senior Machine Learning Engineer,São Paulo,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/ae16f9f9-3dd4-45b6-a69a-7c9c52498244
+ML engineer,gleanwork,"Machine Learning Engineer, Assistant Quality","San Francisco, CA",yes,180000,300000,no,yes,no,yes,yes,yes,no,no,no,2,https://job-boards.greenhouse.io/gleanwork/jobs/4711484005
+ML engineer,gleanwork,"Machine Learning Engineer, Enterprise Brain","Mountain View, CA",yes,215000,300000,no,no,no,yes,yes,yes,no,yes,yes,6,https://job-boards.greenhouse.io/gleanwork/jobs/4744818005
+ML engineer,gleanwork,"Machine Learning Engineer, Search Quality","Mountain View, CA; San Francisco, CA",yes,180000,300000,no,yes,no,yes,yes,no,no,no,yes,2,https://job-boards.greenhouse.io/gleanwork/jobs/4006735005
+ML engineer,gusto,Staff Machine Learning Engineer - Risk,"San Francisco, CA - Hybrid",yes,245000,310000,no,yes,no,no,no,no,no,no,yes,5,https://job-boards.greenhouse.io/gusto/jobs/7168696
+ML engineer,hive,Machine Learning Engineer,Seattle,yes,120000,180000,no,yes,no,no,no,no,no,yes,yes,1,https://jobs.lever.co/hive/8977b31f-787d-4b17-ab00-5825764774fe
+ML engineer,hive,Machine Learning Engineer,San Francisco,yes,120000,180000,no,yes,no,no,no,no,no,yes,yes,1,https://jobs.lever.co/hive/b60b0f85-8aed-4751-9f2c-5b92060c64a2
+ML engineer,hive,Senior Machine Learning Engineer,Seattle,yes,160000,250000,no,yes,no,no,no,no,no,yes,yes,5,https://jobs.lever.co/hive/0dc6e108-b9b4-4443-bd9c-840f06851d79
+ML engineer,hive,Senior Machine Learning Engineer,San Francisco,yes,160000,250000,no,yes,no,no,no,no,no,yes,yes,5,https://jobs.lever.co/hive/5bb0da4e-7911-41bd-86e9-902ac00d1467
+ML engineer,hive,Staff Machine Learning Engineer,San Francisco,yes,200000,300000,no,yes,no,no,no,no,no,yes,yes,8,https://jobs.lever.co/hive/c1a134cf-cecc-41e2-9d04-272a2bedc231
+ML engineer,hive,Staff Machine Learning Engineer,Seattle,yes,200000,300000,no,yes,no,no,no,no,no,yes,yes,8,https://jobs.lever.co/hive/fbf6c690-2430-4954-996b-9512fbaa8a77
+ML engineer,instacart,"Machine Learning Engineer, PhD Intern",United States - Remote,yes,,,yes,yes,no,yes,yes,yes,no,yes,yes,,https://instacart.careers/job/?gh_jid=8487902
+ML engineer,instacart,"Senior Machine Learning Engineer, Fulfillment",United States - Remote,yes,207000,218500,yes,yes,no,no,yes,no,no,no,yes,,https://instacart.careers/job/?gh_jid=8240305
+ML engineer,instacart,"Senior Machine Learning Engineer, Fulfillment","Canada - Remote (ON, AB, BC, or NS Only)",no,,,yes,yes,no,no,yes,no,no,no,yes,,https://instacart.careers/job/?gh_jid=8240307
+ML engineer,instacart,"Senior Machine Learning Engineer, Operations Research",United States - Remote,yes,207000,218500,yes,yes,no,no,no,no,no,yes,yes,3,https://instacart.careers/job/?gh_jid=7793089
+ML engineer,labelbox,"Staff ML Engineer, Agent Training & Environments",San Francisco Bay Area,yes,250000,280000,no,no,no,yes,yes,no,no,no,no,,https://job-boards.greenhouse.io/labelbox/jobs/5199053007
+ML engineer,lyft,PhD Machine Learning Software Engineer Intern (Summer 2027),"San Francisco, CA",yes,,,no,yes,no,no,yes,no,no,yes,yes,,https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002
+ML engineer,lyft,"Senior Machine Learning Engineer, Recommendations","Toronto, Canada",no,,,no,yes,no,no,yes,no,no,yes,yes,3,https://app.careerpuck.com/job-board/lyft/job/8603653002?gh_jid=8603653002
+ML engineer,matchgroup,Machine Learning Engineer (Match Group AI),"Seoul, South Korea",no,,,no,yes,no,yes,yes,no,no,yes,no,,https://jobs.lever.co/matchgroup/2196948b-9338-4943-acba-cb529335ed16
+ML engineer,matchgroup,Machine Learning Engineer Intern,"Palo Alto, California",yes,,,no,yes,no,no,no,no,no,yes,yes,,https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72
+ML engineer,matchgroup,Senior Machine Learning Engineer (Match Group AI),"Seoul, South Korea",no,,,no,yes,no,yes,yes,no,no,yes,yes,5,https://jobs.lever.co/matchgroup/4eca7f77-c7f3-4225-bf81-6c409c25f66f
+ML engineer,matchgroup,Senior Machine Learning Software Engineer (Match Group AI),"Seoul, South Korea",no,,,no,yes,no,yes,no,no,no,no,no,5,https://jobs.lever.co/matchgroup/0f9b7d32-da82-468b-b4ae-5443b64a1132
+ML engineer,openai,"Machine Learning Engineer, API Multicloud",San Francisco,yes,223000,423000,no,yes,no,yes,yes,no,no,yes,yes,3,https://jobs.ashbyhq.com/openai/5acf4854-1d42-40ca-bff8-4f6f04cdce68
+ML engineer,openai,"Machine Learning Engineer, Core Experimentation",Seattle,yes,437000,485000,no,yes,no,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/openai/9d4d2727-27f3-4a63-857c-a96466130645
+ML engineer,openai,"Machine Learning Engineer, Growth",San Francisco,yes,381000,423000,no,yes,no,no,yes,no,no,no,no,5,https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917
+ML engineer,openai,"Machine Learning Engineer, Implicit Signals",San Francisco,yes,381000,510000,no,no,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/a01fc9ed-de08-4326-9206-4ee3f08000dc
+ML engineer,openai,"Machine Learning Engineer, Monetization AI/ML",San Francisco,yes,381000,555000,no,no,no,no,no,no,no,yes,yes,,https://jobs.ashbyhq.com/openai/80f9f564-d789-47bc-91c3-3babf5a1a33d
+ML engineer,perplexity,Internship - Search Machine Learning Engineer,Belgrade,no,,,no,yes,no,no,yes,yes,no,yes,yes,,https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2
+ML engineer,perplexity,Internship - Search Machine Learning Engineer,London,no,,,no,yes,no,no,yes,yes,no,yes,no,,https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d
+ML engineer,perplexity,"Member of Technical Staff (Machine Learning Engineer, Ranking Quality - Search)",Belgrade; London; Dublin,no,,,no,no,no,no,yes,yes,no,no,no,,https://jobs.ashbyhq.com/Perplexity/19d8bcfd-e493-4b3a-b8fd-11a2a6502da2
+ML engineer,perplexity,"Member of Technical Staff (Machine Learning Engineer, Search Agent RL)",Belgrade; London; Dublin,no,,,no,no,no,yes,yes,yes,no,no,no,,https://jobs.ashbyhq.com/Perplexity/9cec9b33-06f2-4ba1-8c9e-20a598361ca2
+ML engineer,perplexity,"Member of Technical Staff (Machine Learning Engineer, Search)",Belgrade; London; Dublin,no,,,no,no,no,no,yes,yes,no,no,no,5,https://jobs.ashbyhq.com/Perplexity/0190699f-010b-44f2-8399-278899fef018
+ML engineer,photoroom,Product ML Engineer,Paris,no,,,no,no,no,no,yes,no,no,yes,no,2,https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59
+ML engineer,pika,"ML Engineer, Inference & Optimization",Palo Alto HQ,yes,,,no,no,no,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/pika/fb9e43d7-36b8-46c7-93cd-2b7504e30363
+ML engineer,pinterest,"Machine Learning Engineer II, Responsible AI","San Francisco, CA, US; Remote, US",yes,138905,285982,yes,no,no,no,yes,no,no,no,yes,2,https://www.pinterestcareers.com/jobs/?gh_jid=7697137
+ML engineer,pinterest,"Machine Learning Engineer, EPD Ads","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",yes,163418,285982,no,no,no,no,no,yes,no,no,yes,2,https://www.pinterestcareers.com/jobs/?gh_jid=6121543
+ML engineer,pinterest,"Principal Machine Learning Engineer, Ads Quality","San Francisco, CA, US; Palo Alto, CA, US",yes,285452,499541,no,no,no,yes,yes,yes,no,no,yes,,https://www.pinterestcareers.com/jobs/?gh_jid=8386360
+ML engineer,pinterest,"Sr. Machine Learning Engineer, EPD Ads","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",yes,189721,332012,no,no,no,no,no,yes,no,no,yes,2,https://www.pinterestcareers.com/jobs/?gh_jid=6121551
+ML engineer,pinterest,"Sr. Machine Learning Engineer, Growth Science","Toronto, ON, CA",yes,,,no,no,no,no,no,no,no,no,yes,4,https://www.pinterestcareers.com/jobs/?gh_jid=5691478
+ML engineer,pinterest,"Sr. Staff Machine Learning Engineer, Growth Science","San Francisco, CA, US; Remote, US",yes,268084,469147,yes,no,no,no,no,no,no,no,yes,7,https://www.pinterestcareers.com/jobs/?gh_jid=8464429
+ML engineer,pinterest,Staff Machine Learning Engineer,"San Francisco, CA, US; Remote, US",yes,189308,389753,yes,no,no,no,yes,yes,no,no,yes,8,https://www.pinterestcareers.com/jobs/?gh_jid=8240355
+ML engineer,pinterest,Staff Machine Learning Engineer,"San Francisco, CA, US; Remote, US",yes,227871,469147,yes,no,no,no,no,no,no,no,yes,6,https://www.pinterestcareers.com/jobs/?gh_jid=8015543
+ML engineer,pinterest,"Staff Machine Learning Engineer, Ads Bidding & Pacing","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",yes,222716,389753,no,no,no,no,no,no,no,no,yes,6,https://www.pinterestcareers.com/jobs/?gh_jid=8238679
+ML engineer,pinterest,"Staff Machine Learning Engineer, Ads Lightweight Ranking","San Francisco, CA, US; Remote, US",yes,189308,389753,yes,no,no,no,yes,yes,no,no,yes,7,https://www.pinterestcareers.com/jobs/?gh_jid=8354411
+ML engineer,pinterest,"Staff Machine Learning Engineer, Homefeed","San Francisco, CA, US; Remote, US",yes,189308,389753,yes,no,no,yes,yes,yes,no,no,yes,8,https://www.pinterestcareers.com/jobs/?gh_jid=8279563
+ML engineer,pinterest,"Staff Machine Learning Engineer, Homefeed & Search Quality","San Francisco, CA, US; Remote, US",yes,189308,389753,yes,yes,no,no,no,yes,no,yes,yes,7,https://www.pinterestcareers.com/jobs/?gh_jid=8346516
+ML engineer,plaid,Machine Learning Engineer - Income Insights,New York City Office,yes,,,no,yes,no,no,no,no,no,no,yes,2,https://jobs.ashbyhq.com/plaid/8d8378cf-edf2-4c86-afcc-49df91ece2e4
+ML engineer,plaid,Senior Machine Learning Engineer - Embedded Insights,New York City Office; Seattle Office; San Francisco HQ,yes,,,no,yes,no,no,no,no,no,no,yes,6,https://jobs.ashbyhq.com/plaid/a1db9566-d51d-495e-9e87-4d57ac307d3c
+ML engineer,plaid,Senior Machine Learning Engineer - Fraud,New York City Office; Seattle Office; San Francisco HQ,yes,,,no,yes,no,no,yes,no,no,yes,no,7,https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777
+ML engineer,plaid,Staff Machine Learning Engineer (Research Scientist) - Fraud,New York City Office; Seattle Office; San Francisco HQ,yes,,,no,yes,no,no,yes,no,no,yes,yes,5,https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32
+ML engineer,plaid,Staff Machine Learning Engineer - Fraud,San Francisco HQ; Seattle Office; New York City Office,yes,,,no,yes,no,no,yes,no,no,no,no,10,https://jobs.ashbyhq.com/plaid/85cd5d07-9920-45fa-931a-daf8c3558e5b
+ML engineer,reddit,Machine Learning Engineer,Remote - United States,yes,185800,260100,yes,yes,no,yes,yes,yes,no,yes,yes,3,https://job-boards.greenhouse.io/reddit/jobs/7131932
+ML engineer,reddit,Machine Learning Engineer,"Remote - Ontario, Canada",no,,,yes,yes,no,yes,yes,yes,no,yes,yes,3,https://job-boards.greenhouse.io/reddit/jobs/7131934
+ML engineer,reddit,Senior Machine Learning Engineer,Remote - United States,yes,216700,303400,yes,yes,no,yes,yes,yes,no,yes,yes,3,https://job-boards.greenhouse.io/reddit/jobs/6960831
+ML engineer,reddit,Senior Machine Learning Engineer,"Remote - Ontario, Canada",no,,,yes,yes,no,yes,yes,yes,no,yes,yes,3,https://job-boards.greenhouse.io/reddit/jobs/6960833
+ML engineer,reddit,"Senior Machine Learning Engineer, Ads Forecasting & Scenarios",Remote - United States,yes,216700,303400,yes,no,no,no,yes,no,no,no,no,,https://job-boards.greenhouse.io/reddit/jobs/8029120
+ML engineer,reddit,"Senior Machine Learning Engineer, Ads ML Efficiency",Remote - United States,yes,216700,303400,yes,yes,no,no,no,yes,no,yes,no,4,https://job-boards.greenhouse.io/reddit/jobs/8304463
+ML engineer,reddit,"Senior Staff Machine Learning Engineer, Ads Ranking",Remote - United States,yes,266000,372400,yes,yes,no,yes,yes,yes,no,yes,no,9,https://job-boards.greenhouse.io/reddit/jobs/8368600
+ML engineer,reddit,"Senior Staff Machine Learning Engineer, Feed Relevance",Remote - United States,yes,266000,372400,yes,no,no,no,no,no,no,no,no,10,https://job-boards.greenhouse.io/reddit/jobs/8122606
+ML engineer,reddit,"Senior Staff Machine Learning Engineer, GenAI Platform",Remote - United States,yes,292500,409500,yes,yes,no,yes,yes,yes,no,no,no,10,https://job-boards.greenhouse.io/reddit/jobs/7772274
+ML engineer,reddit,"Senior Staff Machine Learning Engineer, ML Understanding",Remote - United States,yes,266000,372400,yes,no,no,no,yes,yes,no,no,no,10,https://job-boards.greenhouse.io/reddit/jobs/8243010
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads",Remote - United States,yes,230000,322000,yes,no,no,no,yes,yes,no,yes,no,7,https://job-boards.greenhouse.io/reddit/jobs/8477534
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads Creative Effectiveness",Remote - United States,yes,230000,322000,yes,no,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/reddit/jobs/8250389
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads Forecasting & Scenarios",Remote - United States,yes,230000,322000,yes,no,no,no,yes,no,no,no,no,,https://job-boards.greenhouse.io/reddit/jobs/8334138
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads Foundational Representations",Remote - The Netherlands,no,,,yes,yes,no,no,yes,no,no,yes,no,7,https://job-boards.greenhouse.io/reddit/jobs/8018517
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads Foundational Representations",Remote - United Kingdom,no,,,yes,yes,no,no,yes,no,no,yes,no,7,https://job-boards.greenhouse.io/reddit/jobs/8018513
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads Foundational Representations","New York City, NY",yes,230000,322000,no,yes,no,no,yes,no,no,yes,no,7,https://job-boards.greenhouse.io/reddit/jobs/8382925
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads ML Efficiency",Remote - United States,yes,230000,322000,yes,yes,no,no,no,no,no,yes,yes,4,https://job-boards.greenhouse.io/reddit/jobs/8247280
+ML engineer,reddit,"Staff Machine Learning Engineer, Ads Measurement",Remote - United States,yes,230000,322000,yes,no,no,yes,yes,no,no,yes,no,7,https://job-boards.greenhouse.io/reddit/jobs/8476557
+ML engineer,reddit,"Staff Machine Learning Engineer, Consumer",Remote - United States,yes,230000,322000,yes,yes,no,yes,yes,yes,no,yes,yes,7,https://job-boards.greenhouse.io/reddit/jobs/7747244
+ML engineer,robinhood,Senior Machine Learning Engineer,"Menlo Park, CA",yes,137093,157656,no,no,no,yes,yes,yes,no,no,yes,3,https://boards.greenhouse.io/robinhood/jobs/8469457?t=gh_src=&gh_jid=8469457
+ML engineer,robinhood,"Staff Machine Learning Engineer, AI Platform & Agentic Apps","Menlo Park, CA",yes,255000,300000,no,yes,no,yes,yes,no,no,no,yes,10,https://boards.greenhouse.io/robinhood/jobs/8107212?t=gh_src=&gh_jid=8107212
+ML engineer,roblox,Principal Machine Learning Engineer - Matchmaking,"San Mateo, CA, United States",yes,295250,345040,no,no,no,no,yes,yes,no,no,yes,8,https://careers.roblox.com/jobs/8257625?gh_jid=8257625
+ML engineer,roblox,"Principal Machine Learning Engineer, Reliability","San Mateo, CA, United States",yes,301160,351940,no,no,no,no,yes,no,no,no,no,8,https://careers.roblox.com/jobs/8448432?gh_jid=8448432
+ML engineer,roblox,Senior Machine Learning Engineer - Economy ML,"San Mateo, CA, United States",yes,265510,319230,no,yes,no,no,yes,yes,no,yes,no,3,https://careers.roblox.com/jobs/7729109?gh_jid=7729109
+ML engineer,roblox,"Senior Machine Learning Engineer, 3D Data","San Mateo, CA, United States",yes,301160,351940,no,yes,no,no,yes,no,no,no,yes,5,https://careers.roblox.com/jobs/8084095?gh_jid=8084095
+ML engineer,roblox,"Senior Machine Learning Engineer, Ads","San Mateo, CA, United States",yes,301160,351940,no,no,no,no,no,no,no,no,yes,5,https://careers.roblox.com/jobs/7351220?gh_jid=7351220
+ML engineer,roblox,"Senior Machine Learning Engineer, Behavioral Detection","San Mateo, CA, United States",yes,301160,351940,no,yes,no,no,no,no,no,yes,yes,4,https://careers.roblox.com/jobs/8311549?gh_jid=8311549
+ML engineer,roblox,"[2027] Machine Learning Engineer, Early Career","San Mateo, CA, United States",yes,,,no,yes,no,no,no,no,no,no,yes,,https://careers.roblox.com/jobs/8486186?gh_jid=8486186
+ML engineer,roblox,[2027] Senior Machine Learning Engineer - PhD Early Career,"San Mateo, CA, United States",yes,200690,248160,no,yes,no,no,no,no,no,no,yes,,https://careers.roblox.com/jobs/8242623?gh_jid=8242623
+ML engineer,scaleai,"Machine Learning Engineer, Public Sector","Denver, CO; Honolulu, HI; Washington, DC",yes,235200,294000,no,yes,no,yes,yes,yes,no,yes,no,2,https://job-boards.greenhouse.io/scaleai/jobs/4631848005
+ML engineer,scaleai,"Senior Machine Learning Engineer, Public Sector","Denver, CO; Honolulu, HI; Washington, DC",yes,235200,294000,no,yes,no,yes,yes,yes,no,yes,yes,5,https://job-boards.greenhouse.io/scaleai/jobs/4732798005
+ML engineer,scaleai,"Staff Machine Learning Engineer, Public Sector","Denver, CO; Washington, DC",yes,274400,343000,no,yes,no,yes,yes,yes,no,yes,no,8,https://job-boards.greenhouse.io/scaleai/jobs/4654382005
+ML engineer,speechmatics,Senior Machine Learning Engineer,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/speechmatics/9216ddfd-cb98-4b91-b4b5-c0ab26abaf5c
+ML engineer,speechmatics,Senior Machine Learning Engineer,Cambridge,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/speechmatics/9a082b32-bd6a-4b2f-97f2-59141a950bff
+ML engineer,stripe,"Master's Machine Learning Engineer, Intern","San Francisco, New York City, Seattle",yes,,,no,yes,no,no,no,no,no,no,yes,,https://stripe.com/jobs/search?gh_jid=8333074
+ML engineer,stripe,"Master's Machine Learning Engineer, Intern",Toronto,no,,,no,yes,no,no,no,no,no,no,yes,,https://stripe.com/jobs/search?gh_jid=8333122
+ML engineer,stripe,"PhD Machine Learning Engineer, Intern",Toronto,no,,,no,yes,no,no,no,no,no,no,yes,,https://stripe.com/jobs/search?gh_jid=8328664
+ML engineer,stripe,"PhD Machine Learning Engineer, Intern","San Francisco, New York City, Seattle",yes,,,no,yes,no,no,no,no,no,no,yes,,https://stripe.com/jobs/search?gh_jid=8328662
+ML engineer,stripe,"Staff Machine Learning Engineer, Financial Connections",New York,yes,,,no,no,no,no,no,no,no,yes,yes,10,https://stripe.com/jobs/search?gh_jid=8148653
+ML engineer,stripe,"Staff Machine Learning Engineer, Radar",N/A,no,,,no,no,no,yes,yes,no,no,no,no,10,https://stripe.com/jobs/search?gh_jid=8243615
+ML engineer,suno,Senior/Staff Machine Learning Engineer - Content Discovery,San Francisco,yes,,,no,yes,no,no,no,yes,no,yes,yes,3,https://jobs.ashbyhq.com/suno/e94b6a03-6315-45c2-a439-51630af15f05
+ML engineer,toast,Staff Machine Learning Engineer - Vision AI,"Remote, US",yes,193000,309000,yes,yes,no,yes,yes,no,no,no,yes,8,https://careers.toasttab.com/jobs?gh_jid=8368738
+ML engineer,togetherai,Machine Learning Engineer - Inference,San Francisco,yes,200000,300000,no,yes,no,no,no,no,no,yes,no,3,https://job-boards.greenhouse.io/togetherai/jobs/4385540007
+ML engineer,twilio,Machine Learning Engineer (L3),Remote - India,no,,,yes,yes,no,yes,no,yes,no,no,no,5,https://job-boards.greenhouse.io/twilio/jobs/8258587
+ML engineer,twilio,Machine Learning Engineer 4,Remote - US,yes,211920,264900,yes,yes,no,yes,yes,no,no,yes,no,5,https://job-boards.greenhouse.io/twilio/jobs/8405831
+ML engineer,twilio,Machine Learning Engineer L2,Remote - US,yes,131440,164300,yes,yes,no,yes,yes,yes,no,no,yes,5,https://job-boards.greenhouse.io/twilio/jobs/8476922
+ML engineer,twilio,Machine Learning Engineer L3,Remote - US,yes,159120,198000,yes,yes,no,yes,yes,yes,no,no,yes,5,https://job-boards.greenhouse.io/twilio/jobs/8476926
+ML engineer,twilio,"Principal, Machine Learning Engineer (L5)",Remote - India,no,,,yes,yes,no,yes,no,yes,no,no,no,10,https://job-boards.greenhouse.io/twilio/jobs/8258597
+ML engineer,twilio,Staff Machine Learning Engineer,"Remote - Ontario, Canada (DNU)",no,,,yes,yes,no,yes,yes,no,no,no,no,8,https://job-boards.greenhouse.io/twilio/jobs/8258589
+ML engineer,twilio,Staff Machine Learning Engineer,"Remote - Ontario, Canada (DNU)",no,,,yes,yes,no,yes,yes,no,no,no,no,8,https://job-boards.greenhouse.io/twilio/jobs/8258581
+ML engineer,twilio,Staff Machine Learning Engineer (L4),Remote - India,no,,,yes,yes,no,yes,no,yes,no,no,no,8,https://job-boards.greenhouse.io/twilio/jobs/8258593
+ML engineer,zoox,Machine Learning Engineer - 3D Sensor Simulation,"Foster City, CA",yes,189000,283000,no,yes,no,no,no,no,no,yes,no,3,https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f
+ML engineer,zoox,Machine Learning Engineer - Behavior Integration,"Foster City, CA",yes,199000,283000,no,yes,no,yes,no,no,no,no,yes,3,https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07
+ML engineer,zoox,Machine Learning Engineer - Planning,"Foster City, CA",yes,199000,283000,no,no,no,no,no,no,no,no,yes,3,https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08
+ML engineer,zoox,Machine Learning Engineer - Vision Foundation Models,"Foster City, CA",yes,254000,305000,no,yes,no,no,yes,no,no,yes,yes,6,https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929
+ML engineer,zoox,"Machine Learning Engineer, 3D Simulation","Foster City, CA",yes,155000,239000,no,yes,no,no,no,no,no,no,no,3,https://jobs.lever.co/zoox/2d73563c-8039-4d1b-844c-3953259ba6b1
+ML engineer,zoox,Senior / Staff Machine Learning Engineer - 3D Sensor Simulation,"Foster City, CA",yes,242000,348000,no,yes,no,no,no,no,no,yes,no,2,https://jobs.lever.co/zoox/d6748d5e-b0ee-424b-b303-c5688713662a
+ML engineer,zoox,Senior / Staff Machine Learning Engineer - Behavior Models for Road Users,"Foster City, CA",yes,254000,366000,no,yes,no,yes,no,no,no,yes,yes,4,https://jobs.lever.co/zoox/170c22c2-24f8-4163-a007-45dec5bdb902
+ML engineer,zoox,Senior / Staff Machine Learning Engineer - Planning,"Foster City, CA",yes,254000,366000,no,no,no,no,no,no,no,no,yes,3,https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138
+ML engineer,zoox,Senior / Staff Software Engineer - Learned Trajectory Machine Learning Engineer,"Foster City, CA",yes,242000,349000,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/24acfe86-aa1b-4aa6-903b-99b4596e42cf
+ML engineer,zoox,Senior Machine Learning Engineer - Perception,"Foster City, CA",yes,225000,305000,no,no,no,no,yes,no,no,yes,yes,,https://jobs.lever.co/zoox/2f65fc0e-16f1-48a9-b34d-5ca5dcf76800
+ML engineer,zoox,Senior Staff / Principal Machine Learning Engineer - Autonomy Behaviors,"Foster City, CA",yes,340000,492000,no,yes,no,no,no,no,no,no,yes,10,https://jobs.lever.co/zoox/b30b28b0-fea9-4420-a61e-10309c3f7c52
+ML engineer,zoox,Senior Staff Machine Learning Engineer - Perception,"Boston, MA",yes,277000,389000,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/1ff0f89b-77ec-4e86-927e-7098c377581f
+ML engineer,zoox,"Senior/Staff Machine Learning Engineer, 3D Simulation","Foster City, CA",yes,225000,320000,no,yes,no,no,no,no,no,no,no,7,https://jobs.lever.co/zoox/1dc3a72e-1461-4c66-b424-252f057809ed
+ML engineer,zoox,"Senior/Staff Machine Learning Engineer, Generative AI","Tel Aviv, IL",yes,,,no,no,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/b237c9f7-cab4-441b-9fe5-13325016aba5
+ML engineer,zoox,Software Engineer - Learned Trajectory Machine Learning Engineer,"Foster City, CA",yes,189000,270000,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/9176aa65-14e3-4f9d-98f9-e755e9777d67
+ML engineer,zoox,Staff / Senior Staff Machine Learning Engineer - Collision Avoidance System,"Foster City, CA",yes,291000,409000,no,yes,no,no,yes,no,no,no,yes,10,https://jobs.lever.co/zoox/01ff8f1c-eda8-4c45-9cca-b4461d8757d5
+Data scientist,airbnb,"Senior Data Scientist, Guest & Host","San Francisco, CA",yes,179000,210000,no,yes,no,no,no,no,no,no,yes,5,https://careers.airbnb.com/positions/7662244?gh_jid=7662244
+Data scientist,airbnb,"Senior Data Scientist, People Analytics & Research","San Francisco, California",yes,180000,210000,no,yes,no,yes,no,no,no,no,yes,5,https://careers.airbnb.com/positions/8301515?gh_jid=8301515
+Data scientist,airbnb,Senior Staff Data Scientist - Community Engagement (Inference),"San Francisco, CA",yes,232000,290000,no,yes,no,no,no,no,no,no,yes,8,https://careers.airbnb.com/positions/8407159?gh_jid=8407159
+Data scientist,airbnb,Staff Data Scientist - Martech Platform (ML/Algos),"San Francisco, CA",yes,200000,242000,no,yes,no,yes,yes,no,no,no,yes,6,https://careers.airbnb.com/positions/8350696?gh_jid=8350696
+Data scientist,airbnb,"Staff Data Scientist, Marketplace Intelligence and Forecasting","San Francisco, CA",yes,200000,242000,no,yes,no,no,yes,no,no,no,yes,9,https://careers.airbnb.com/positions/8470346?gh_jid=8470346
+Data scientist,airwallex,"Senior Data Scientist, Algorithm (Account Take Over)",SG - Singapore,no,,,no,yes,no,yes,no,no,no,no,yes,,https://jobs.ashbyhq.com/airwallex/328bc2c9-fffc-43c6-91a9-8acf751b2770
+Data scientist,airwallex,"Senior Data Scientist, Algorithm (Lending)",SG - Singapore,no,,,no,yes,no,yes,no,no,no,no,yes,,https://jobs.ashbyhq.com/airwallex/9a620994-db83-4dca-b9bd-0e5c792cf2f3
+Data scientist,airwallex,"Senior Data Scientist, Algorithm (Onboarding)",SG - Singapore,no,,,no,no,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/airwallex/0290e51c-829a-42be-bf23-280aae665637
+Data scientist,airwallex,"Senior Data Scientist, Analytics (Lending)",SG - Singapore,no,,,no,yes,no,no,no,no,no,no,yes,3,https://jobs.ashbyhq.com/airwallex/341d23f4-f254-4a2b-a75c-eb267eedfffc
+Data scientist,airwallex,"Senior Data Scientist, Analytics (Regulatory Reporting)",SG - Singapore,no,,,no,yes,no,no,no,no,no,no,yes,5,https://jobs.ashbyhq.com/airwallex/c54f9e87-56f0-4bb1-9dce-fbf3b0b7060c
+Data scientist,airwallex,"Senior Data Scientist, Analytics (Risk & Compliance)",SG - Singapore,no,,,no,yes,no,no,no,no,no,no,yes,5,https://jobs.ashbyhq.com/airwallex/70f6500b-5b70-485e-88b0-9ab77d739a7e
+Data scientist,airwallex,"Senior Data Scientist, Analytics (Risk & Payments)",SG - Singapore,no,,,no,yes,no,no,no,no,no,no,yes,7,https://jobs.ashbyhq.com/airwallex/4401779c-419c-46d4-9c9d-4aea013652a5
+Data scientist,airwallex,"Senior Data Scientist, Analytics (Risk & Payments)",UK - London,no,,,no,yes,no,no,no,no,no,no,yes,7,https://jobs.ashbyhq.com/airwallex/645f8a8d-0cdd-4e35-b24f-4df41d9cce82
+Data scientist,airwallex,Staff Data Scientist,UK - London,no,,,no,yes,no,no,yes,yes,no,no,yes,8,https://jobs.ashbyhq.com/airwallex/0778c237-c5f3-4572-b732-fa1fdcae3022
+Data scientist,airwallex,"Staff Data Scientist, Algorithm (Payments Fraud & Optimization)",SG - Singapore,no,,,no,yes,no,yes,no,no,no,no,yes,5,https://jobs.ashbyhq.com/airwallex/089d131a-0b3c-4f5d-9eb4-db8643eb42fc
+Data scientist,airwallex,"Staff Data Scientist, Algorithm (Payments Fraud & Optimization)",UK - London,no,,,no,yes,no,yes,no,no,no,no,yes,5,https://jobs.ashbyhq.com/airwallex/1634389a-a560-4879-84ef-74ac48b4ba5f
+Data scientist,airwallex,"Staff Data Scientist, Algorithm (Risk Product – AML & Financial Crime)",SG - Singapore,no,,,no,yes,no,yes,yes,yes,no,no,no,7,https://jobs.ashbyhq.com/airwallex/3644405e-f350-4a3a-bb53-54bfb9400efe
+Data scientist,airwallex,"Staff Data Scientist, Algorithm, Financial Markets",SG - Singapore,no,,,no,yes,no,no,yes,yes,no,no,yes,7,https://jobs.ashbyhq.com/airwallex/b0269bf6-01b3-4793-bd3a-3565d60ed2cc
+Data scientist,airwallex,"Staff Data Scientist, Algorithm, Growth",US - Seattle,yes,250000,299000,no,yes,no,yes,yes,yes,no,no,yes,7,https://jobs.ashbyhq.com/airwallex/65cf9566-34b8-42e2-8f10-da4e0f3d8215
+Data scientist,airwallex,"Staff Data Scientist, Algorithm, Growth",US - San Francisco,yes,250000,299000,no,yes,no,yes,yes,yes,no,no,yes,7,https://jobs.ashbyhq.com/airwallex/1c1e3ac3-56c9-41bf-837d-2700120f4e1a
+Data scientist,airwallex,"Staff Data Scientist, Analytics - Marketing",US - San Francisco,yes,182000,290000,no,yes,no,no,yes,yes,no,no,yes,7,https://jobs.ashbyhq.com/airwallex/dd24ad2d-c4bd-4d0a-9642-d7016fcce1aa
+Data scientist,airwallex,"Staff Data Scientist, GTM",US - San Francisco,yes,182000,290000,no,yes,no,no,no,no,no,no,yes,8,https://jobs.ashbyhq.com/airwallex/10555803-1fe1-42bd-ba82-87bc867f8427
+Data scientist,asana,Senior Data Scientist,"Vancouver, BC",no,,,no,yes,no,yes,no,no,no,no,no,4,https://www.asana.com/jobs/apply/8316267?gh_jid=8316267
+Data scientist,baseten,Data Scientist,San Francisco,yes,185000,260000,no,no,no,yes,no,no,no,no,no,5,https://jobs.ashbyhq.com/baseten/f160637f-b6bf-4f69-a8bd-862a3a3a8b0d
+Data scientist,beamery,Data Scientist,"London, UK",no,,,no,yes,no,yes,yes,no,no,no,yes,,https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e
+Data scientist,beamery,Senior Data Scientist,"London, UK",no,,,no,yes,no,yes,yes,no,no,no,yes,2,https://jobs.ashbyhq.com/beamery/09782106-a132-437d-b771-d8e3443b9d17
+Data scientist,block,"Senior Data Scientist, First Line Risk","Bay Area, CA, United States of America",yes,198000,297000,no,yes,no,no,yes,no,no,no,yes,7,http://block.xyz/careers/jobs/5025529008?gh_jid=5025529008
+Data scientist,block,"Staff Credit Policy Analyst, Data Scientist (Square Financial Services)","Bay Area, CA, United States of America",yes,198000,297000,no,yes,no,no,yes,no,no,no,yes,3,http://block.xyz/careers/jobs/5477220008?gh_jid=5477220008
+Data scientist,brex,"Data Scientist II, Applied ML","San Francisco, California, United States",yes,152000,190000,no,yes,no,no,no,no,no,no,yes,3,https://www.brex.com/careers/8783482002?gh_jid=8783482002
+Data scientist,brex,"Data Scientist II, Applied ML","São Paulo, São Paulo, Brazil",no,,,no,yes,no,no,no,no,no,no,yes,3,https://www.brex.com/careers/8735070002?gh_jid=8735070002
+Data scientist,c3iot,Data Scientist (Federal),"Tysons, Virginia, United States",yes,136000,183000,no,no,no,yes,no,yes,no,no,yes,,https://c3.ai/job-description/8175783002?gh_jid=8175783002
+Data scientist,c3iot,Data Scientist - Defence,"London, Greater London, England, United Kingdom",no,,,no,yes,yes,yes,no,no,no,no,yes,,https://c3.ai/job-description/8610437002?gh_jid=8610437002
+Data scientist,c3iot,Data Scientist / Senior Data Scientist (London),"London, Greater London, England, United Kingdom",no,,,no,yes,yes,yes,no,no,no,no,yes,,https://c3.ai/job-description/8604789002?gh_jid=8604789002
+Data scientist,c3iot,Data Scientist/Senior Data Scientist,"Redwood City, California, United States",yes,136000,183000,no,yes,yes,yes,no,yes,no,no,yes,,https://c3.ai/job-description/8751111002?gh_jid=8751111002
+Data scientist,celonis,Senior Data Scientist,"Bangalore, India",no,,,no,yes,no,yes,yes,yes,no,yes,yes,5,https://job-boards.greenhouse.io/celonis/jobs/8198058003?gh_jid=8198058003
+Data scientist,chime,"Senior Data Scientist, Lending","San Francisco, CA, USA",yes,133000,185000,no,yes,no,no,no,no,no,no,no,4,https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002
+Data scientist,chime,"Senior Data Scientist, Membership","San Francisco, CA, USA",yes,133000,185000,no,no,no,no,no,no,no,no,no,5,https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002
+Data scientist,chime,"Staff Data Scientist, Marketing Analytics","San Francisco, CA, USA",yes,152000,210000,no,yes,no,no,no,no,no,no,yes,8,https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002
+Data scientist,chime,"Staff Data Scientist, Product Marketing","San Francisco, CA, USA",yes,152000,210000,no,yes,no,no,yes,no,no,no,yes,,https://boards.greenhouse.io/chime/jobs/8941673002?gh_jid=8941673002
+Data scientist,cloudflare,Data Scientist,In-Office,no,,,no,yes,yes,yes,no,no,yes,no,yes,5,https://boards.greenhouse.io/cloudflare/jobs/8275927?gh_jid=8275927
+Data scientist,cloudflare,"Data Scientist, Web Security",Hybrid,no,,,no,yes,no,no,yes,no,no,no,no,5,https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455
+Data scientist,cloudflare,"Principal Data Scientist, Detection",Hybrid,no,,,no,yes,no,no,yes,no,no,no,no,8,https://boards.greenhouse.io/cloudflare/jobs/8175615?gh_jid=8175615
+Data scientist,coinbase,"Senior Data Scientist, Platform",Remote - USA,yes,180370,212200,yes,yes,no,yes,no,no,no,no,yes,5,https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184
+Data scientist,coinbase,"Senior Data Scientist, Product",Remote - UK,no,,,yes,yes,no,yes,no,no,no,no,yes,5,https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668
+Data scientist,crusoe,"Senior Data Scientist, Research Engineer","San Francisco, CA - US; Sunnyvale, CA - US",yes,166000,200000,no,yes,no,no,no,no,no,no,yes,,https://jobs.ashbyhq.com/Crusoe/a977aa96-1c7e-48e8-883b-19a1f59e9b2d
+Data scientist,dataiku,Senior Data Scientist,Singapore,no,,,no,yes,yes,yes,no,no,no,no,no,5,https://job-boards.greenhouse.io/dataiku/jobs/6181950004
+Data scientist,dataiku,Senior Data Scientist,"South Korea, Seoul",no,,,no,yes,yes,yes,no,no,no,no,no,5,https://job-boards.greenhouse.io/dataiku/jobs/6279583004
+Data scientist,decagon,"Data Scientist, Analytics",San Francisco,yes,180000,225000,no,yes,no,yes,no,no,no,no,no,2,https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec
+Data scientist,deliveroo,Senior Data Scientist (Economist),"London, United Kingdom - Deliveroo",no,,,no,yes,no,no,no,no,no,no,yes,,https://job-boards.greenhouse.io/deliveroo/jobs/8242432
+Data scientist,deliveroo,Senior Data Scientist - Business Operations,"London, England",no,,,no,yes,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/deliveroo/jobs/8202582
+Data scientist,deliveroo,Senior Data Scientist - Experimentation,"London, United Kingdom",no,,,no,no,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/deliveroo/jobs/8220065
+Data scientist,deliveroo,Senior Product Data Scientist,"London, United Kingdom",no,,,no,yes,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/deliveroo/jobs/8220072
+Data scientist,duolingo,"Data Scientist, Intern (PhD)","New York, NY; Pittsburgh, PA",yes,,,no,yes,no,no,no,no,no,no,yes,,https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002
+Data scientist,duolingo,"Senior Data Scientist, Forecasting","New York, NY; Pittsburgh, PA",yes,182800,247300,no,yes,no,no,no,no,no,no,yes,,https://careers.duolingo.com/jobs/8960882002?gh_jid=8960882002
+Data scientist,epicgames,"Senior Data Scientist, Transparency & Regulatory","Cary,North Carolina,United States",yes,,,no,yes,no,yes,no,no,no,no,no,5,https://epicgames.com/careers/jobs/6230436004?gh_jid=6230436004
+Data scientist,epicgames,"Senior Data Scientist, Transparency & Regulatory","BLANK,BLANK,Multiple Locations",no,,,no,yes,no,yes,no,no,no,no,no,5,https://epicgames.com/careers/jobs/6231468004?gh_jid=6231468004
+Data scientist,faculty,Data Scientist,London,no,,,no,yes,no,yes,yes,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831
+Data scientist,faculty,Data Scientist,Sydney; Melbourne,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/8e468539-a6d1-4de9-a293-018c4c3ebd9b
+Data scientist,faculty,Data Scientist,São Paulo,no,,,no,yes,no,yes,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/8b11d983-ddef-4f3e-8c5c-fcec037c5450
+Data scientist,faculty,Data Scientist,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a
+Data scientist,faculty,Lead Data Scientist,Remote (UK),no,,,yes,no,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/92c892cd-1f6c-443d-9cd8-e4902f9b7fb6
+Data scientist,faculty,Lead Data Scientist,London,no,,,no,no,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/156e729b-aba8-4301-bb6a-2f4de3f8be61
+Data scientist,faculty,Lead Data Scientist,London,no,,,no,yes,no,yes,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/cca578f2-21bf-4098-8c35-261b43255152
+Data scientist,faculty,Lead Data Scientist,London,no,,,no,no,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/1f2cb0a2-4aa5-4ce3-b9fd-b90990076b6d
+Data scientist,faculty,Lead Data Scientist,London,no,,,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/faculty/b84b4736-cd44-465a-9e80-6737e1f93076
+Data scientist,faculty,Lead Data Scientist,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c
+Data scientist,faculty,Lead Data Scientist,London,no,,,no,no,no,no,yes,no,no,no,no,,https://jobs.ashbyhq.com/faculty/ed3f03f1-cbc1-40e3-b9b3-dadb2cbeee0f
+Data scientist,faculty,Principal Data Scientist,London,no,,,no,yes,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/efa8d13e-5166-4ae2-bf10-b1392afd3528
+Data scientist,faculty,Principal Data Scientist,Remote (UK),no,,,yes,yes,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/d15d6073-1925-46eb-9464-8b22cd8de6a6
+Data scientist,faculty,Senior Data Scientist,London,no,,,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc
+Data scientist,faculty,Senior Data Scientist,London,no,,,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/faculty/54729948-5b4a-404c-bea4-cec5759768b5
+Data scientist,faculty,Senior Data Scientist,London,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/e6e788ad-706d-433e-8a33-356f90fcff31
+Data scientist,faculty,Senior Data Scientist,Sydney; Melbourne,no,,,no,yes,no,no,no,no,no,yes,no,,https://jobs.ashbyhq.com/faculty/343fd48b-9b87-46f4-aaeb-01ef613bbaac
+Data scientist,faculty,Senior Data Scientist,São Paulo,no,,,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/faculty/6dc0bfad-224d-4c66-9929-141fec14b3bf
+Data scientist,figma,"Data Scientist, Marketing","San Francisco, CA • New York, NY • United States",yes,140000,348000,no,yes,no,no,no,no,no,no,no,5,https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004
+Data scientist,flexport,Senior Applied Data Scientist,"Shanghai, China",no,,,no,yes,no,no,no,no,no,no,yes,5,https://job-boards.greenhouse.io/flexport/jobs/8269055
+Data scientist,gitlab,"Data Scientist, Enterprise Analytics","Remote, United Kingdom",no,,,yes,yes,no,yes,yes,no,no,no,no,3,https://job-boards.greenhouse.io/gitlab/jobs/8963786002
+Data scientist,gleanwork,"Senior Data Scientist, Growth","Mountain View, CA; San Francisco, CA",yes,200000,260000,no,yes,no,yes,no,no,no,no,yes,7,https://job-boards.greenhouse.io/gleanwork/jobs/4723427005
+Data scientist,gusto,Revenue Data Scientist,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",yes,180000,220000,no,yes,no,no,no,no,no,no,yes,7,https://job-boards.greenhouse.io/gusto/jobs/8039553
+Data scientist,gusto,"Staff Data Scientist, Risk","San Francisco, CA - Hybrid",yes,,,no,yes,no,no,no,no,no,no,no,7,https://job-boards.greenhouse.io/gusto/jobs/7656216
+Data scientist,hellofresh,"Senior Data Scientist, Consumer (all genders)","Warszawa, Masovian Voivodeship, Poland",no,,,no,yes,no,yes,no,no,no,no,no,,https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891
+Data scientist,jobgether,Data Scientist,Portugal,no,,,yes,yes,no,no,no,no,no,no,yes,2,https://jobs.lever.co/jobgether/13cc37bf-8441-4155-bf00-04e6eec04be7
+Data scientist,jobgether,Data Scientist,Mexico,no,,,yes,yes,no,no,yes,no,no,yes,yes,3,https://jobs.lever.co/jobgether/7cdec527-e1b7-41d9-a4d9-184c97ff0f93
+Data scientist,jobgether,Data Scientist,UK,no,,,yes,yes,no,no,yes,no,no,yes,yes,2,https://jobs.lever.co/jobgether/a4521654-7582-4ca2-b582-754e1f5e72bb
+Data scientist,jobgether,Senior Data Scientist,Brazil,no,,,yes,no,no,yes,no,no,no,no,yes,,https://jobs.lever.co/jobgether/8667cc8f-4374-424b-823c-426c5bf3ccf7
+Data scientist,jobgether,Senior Data Scientist,Poland,no,,,yes,yes,no,no,no,no,no,no,no,8,https://jobs.lever.co/jobgether/9c28d83e-9182-44eb-b103-3d110d261053
+Data scientist,jobgether,Senior Data Scientist,Romania,no,,,yes,yes,no,no,no,no,no,no,no,8,https://jobs.lever.co/jobgether/c457756d-dd92-41aa-946d-dc7e7b11d818
+Data scientist,lovable,Data Scientist,Stockholm; London,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/lovable/22169279-acc3-4133-96ab-6f525b16fc8e
+Data scientist,lovable,"Data Scientist, Agent",Stockholm,no,,,no,yes,no,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/lovable/a1e49a18-7533-450f-b760-cef337f2f9e3
+Data scientist,lovable,"Data Scientist, Pricing",Stockholm; London,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/lovable/03e04a4e-75d6-425f-843d-684ae505fa61
+Data scientist,lovable,"Data Scientist, Product",Stockholm,no,,,no,yes,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/lovable/c5bc3891-8482-4276-816e-fe38302b1a3c
+Data scientist,lyft,Data Scientist,"Seattle, WA",yes,130000,172000,no,yes,no,no,no,no,no,no,yes,,https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002
+Data scientist,lyft,"Data Scientist - Algorithms, Mapping","Toronto, Canada",no,,,no,no,no,no,no,no,no,yes,yes,3,https://app.careerpuck.com/job-board/lyft/job/8733597002?gh_jid=8733597002
+Data scientist,lyft,"Data Scientist, Algorithms - Dynamic Pricing","San Francisco, CA",yes,128000,160000,no,yes,no,no,no,no,no,no,yes,1,https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002
+Data scientist,lyft,"Data Scientist, Algorithms - Integrity & Identity","San Francisco, CA",yes,128000,160000,no,yes,no,no,no,no,no,no,yes,1,https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002
+Data scientist,lyft,"Data Scientist, Algorithms - Pricing - Rider Engagement","San Francisco, CA",yes,128000,160000,no,yes,no,no,no,no,no,no,yes,1,https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002
+Data scientist,lyft,"Data Scientist, Causal Inference - Lyft Go","San Francisco, CA",yes,128000,160000,no,yes,no,no,no,no,no,no,yes,2,https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002
+Data scientist,lyft,"Data Scientist, Causal Inference - Lyft Go","New York, NY",yes,128000,160000,no,yes,no,no,no,no,no,no,yes,2,https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002
+Data scientist,lyft,"Data Scientist, Causal Inference - Offerings","Toronto, Canada",no,,,no,yes,no,no,no,no,no,no,yes,1,https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002
+Data scientist,lyft,"Senior Data Scientist, Autonomous Vehicles","Toronto, Canada",no,,,no,yes,no,no,no,no,no,no,yes,,https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002
+Data scientist,lyft,"Staff Data Scientist, Rider Experience","San Francisco, CA",yes,176000,220000,no,yes,no,no,no,no,no,no,yes,7,https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002
+Data scientist,lyft,"Staff Data Scientist, Rider Experience","New York, NY",yes,176000,220000,no,yes,no,no,no,no,no,no,yes,7,https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002
+Data scientist,matchgroup,"Data Scientist II, Marketing Analytics","Los Angeles, California",yes,130000,150000,no,yes,no,no,no,no,no,no,no,3,https://jobs.lever.co/matchgroup/532a9890-d9c5-4898-bf21-35dbfce85bba
+Data scientist,matchgroup,Data Scientist Intern,"San Francisco, California",yes,,,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff
+Data scientist,mercury,Senior Data Scientist - Credit and Lending ML,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",yes,166600,250900,yes,yes,no,no,no,no,no,no,yes,3,https://job-boards.greenhouse.io/mercury/jobs/6248613004
+Data scientist,mercury,Senior Data Scientist - Growth,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",yes,200700,250900,yes,yes,no,no,no,no,no,no,no,6,https://job-boards.greenhouse.io/mercury/jobs/6221254004
+Data scientist,mercury,Senior Data Scientist - Risk ML and AI,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",yes,200700,250900,yes,yes,no,no,yes,no,no,yes,no,1,https://job-boards.greenhouse.io/mercury/jobs/6289483004
+Data scientist,mercury,Staff Data Scientist - Credit and Lending ML,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",yes,239000,298800,yes,yes,no,no,no,no,no,no,yes,7,https://job-boards.greenhouse.io/mercury/jobs/6248646004
+Data scientist,monzo,Lead Data Scientist,UK,no,,,no,no,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/monzo/jobs/6369658
+Data scientist,monzo,Senior Data Scientist,UK,no,,,no,yes,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/monzo/jobs/6180814
+Data scientist,monzo,Staff Data Scientist,Barcelona; London; UK,no,,,no,yes,no,no,no,no,no,no,no,,https://job-boards.greenhouse.io/monzo/jobs/8232732
+Data scientist,netomi,Data Scientist - II,Gurugram,no,,,yes,yes,no,yes,yes,no,yes,yes,yes,3,https://jobs.lever.co/netomi/f24c0390-c103-4609-b8e4-abab0aca928c
+Data scientist,nice,Data Scientist,Israel - Raanana,no,,,no,no,no,yes,yes,yes,no,yes,yes,5,https://boards.eu.greenhouse.io/nice/jobs/5056086101?gh_jid=5056086101
+Data scientist,nice,Senior Data Scientist,Israel - Raanana,no,,,no,no,no,yes,yes,yes,no,yes,yes,5,https://boards.eu.greenhouse.io/nice/jobs/5058120101?gh_jid=5058120101
+Data scientist,notion,"Data Scientist, Growth Marketing","San Francisco, California; New York, New York",yes,170000,230000,no,yes,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4
+Data scientist,openai,"Applied Data Scientist, Personalization & Machine Learning",San Francisco,yes,347000,445000,no,yes,no,no,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/5dce6671-9aa8-4c49-b263-b175a2a927f8
+Data scientist,openai,"Data Scientist, Ads Demand",San Francisco,yes,293000,515000,no,yes,no,no,no,no,no,no,no,7,https://jobs.ashbyhq.com/openai/1eb32675-b1a0-4c0a-9b57-19ceab07e9e0
+Data scientist,openai,"Data Scientist, Analytics Enablement",San Francisco,yes,347000,385000,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/openai/5ceff3dd-3503-4ea0-9ade-eeb36b29f14e
+Data scientist,openai,"Data Scientist, Capacity Analysis & Tooling",San Francisco,yes,266000,385000,no,yes,no,no,no,no,no,no,yes,5,https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca
+Data scientist,openai,"Data Scientist, Core Experimentation",Seattle,yes,347000,385000,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/openai/e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92
+Data scientist,openai,"Data Scientist, Experimentation Partnerships",San Francisco,yes,401000,445000,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b
+Data scientist,openai,"Data Scientist, Identity",San Francisco,yes,293000,515000,no,yes,no,no,no,no,no,no,no,8,https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996
+Data scientist,openai,"Data Scientist, Integrity",San Francisco,yes,265000,380000,no,yes,no,no,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789
+Data scientist,openai,"Data Scientist, Preparedness",San Francisco,yes,265000,380000,no,yes,no,no,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/bd1ac97f-20f9-4727-9f92-7064035a416f
+Data scientist,openai,"Data Scientist, SMB Ads Growth",San Francisco,yes,293000,515000,no,yes,no,no,no,no,no,no,no,5,https://jobs.ashbyhq.com/openai/f5dfd3aa-3bf6-49e2-b780-0da281a21533
+Data scientist,openai,"Data Scientist, Safety",San Francisco,yes,265000,380000,no,yes,no,no,yes,no,no,no,no,,https://jobs.ashbyhq.com/openai/90c711dc-5f50-46e3-a5ab-82359a56d683
+Data scientist,openai,Machine Learning Data Scientist - Consumer Forecasting,San Francisco,yes,347000,445000,no,yes,no,yes,no,no,no,yes,yes,7,https://jobs.ashbyhq.com/openai/0ca02747-5c97-432b-95c5-4b9099bce992
+Data scientist,openai,"Product Data Scientist - Youth, Families and Learning",San Francisco,yes,401000,510000,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/openai/1f148786-2e00-472a-96b9-0b29015980e1
+Data scientist,oscar,"Senior Data Scientist I, Marketing","New York, New York, United States",yes,163944,215176,no,yes,no,no,no,no,no,no,yes,3,https://oscarhealth.com/careers/jobs?gh_jid=8474778
+Data scientist,oscar,"Senior Data Scientist II, Fraud","New York, New York, United States",yes,180504,236911,no,yes,no,no,yes,no,no,no,no,4,https://oscarhealth.com/careers/jobs?gh_jid=8256400
+Data scientist,oscar,"Senior Data Scientist, Lucie","New York, New York, United States",yes,163944,215176,no,yes,no,no,no,no,no,no,yes,3,https://oscarhealth.com/careers/jobs?gh_jid=8129172
+Data scientist,oscar,"Senior Data Scientist, Oswell","New York, New York, United States",yes,163944,215176,no,yes,no,no,no,no,no,no,yes,3,https://oscarhealth.com/careers/jobs?gh_jid=8346730
+Data scientist,oscar,"Senior Data Scientist, Pharmacy","New York, New York, United States",yes,163944,215176,no,yes,no,no,yes,no,no,no,yes,2,https://oscarhealth.com/careers/jobs?gh_jid=7914965
+Data scientist,oscar,"Senior Data Scientist, Risk Adjustment","New York, New York, United States",yes,163944,215176,no,yes,no,no,no,no,no,no,yes,3,https://oscarhealth.com/careers/jobs?gh_jid=8083703
+Data scientist,perplexity,Member of Data Staff (Data Scientist),San Francisco,yes,175000,330000,no,yes,no,no,no,no,no,no,no,6,https://jobs.ashbyhq.com/Perplexity/d680e788-14d3-43f6-8ce8-5df486ca32d0
+Data scientist,pigment,Data Scientist Internship,Paris,no,,,no,yes,no,yes,yes,no,no,no,no,,https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf
+Data scientist,pinterest,"Sr. Data Scientist, Performance Marketing","San Francisco, CA, US; Remote, US",yes,139764,287749,yes,yes,no,no,no,no,no,no,yes,5,https://www.pinterestcareers.com/jobs/?gh_jid=8280111
+Data scientist,pinterest,"Staff Data Scientist, Trust and Safety","San Francisco, CA, US; Remote, US",yes,164695,339078,yes,yes,no,no,yes,no,no,no,yes,10,https://www.pinterestcareers.com/jobs/?gh_jid=7987856
+Data scientist,plaid,Senior Data Scientist - Embedded Insights,San Francisco HQ; Seattle Office; New York City Office,yes,190800,262800,no,yes,no,no,no,no,no,no,yes,6,https://jobs.ashbyhq.com/plaid/c85370cf-7391-4307-9757-42f2ee25b98a
+Data scientist,plaid,Senior Data Scientist - ML Forecasting,New York City Office; Seattle Office; San Francisco HQ,yes,190800,262800,no,yes,no,no,no,no,no,no,no,7,https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b
+Data scientist,plaid,Staff Data Scientist - Fraud,New York City Office; Seattle Office; San Francisco HQ,yes,207600,306600,no,yes,no,no,yes,no,no,no,no,10,https://jobs.ashbyhq.com/plaid/361c4725-ab72-4895-a3aa-9b642f4927a9
+Data scientist,reddit,"Principal Data Scientist, User Ecosystem",Remote - United States,yes,313000,365100,yes,no,no,no,no,yes,no,yes,no,,https://job-boards.greenhouse.io/reddit/jobs/8289345
+Data scientist,reddit,Senior Data Scientist - Consumer,Remote - United States,yes,190800,267100,yes,yes,no,no,no,no,no,no,yes,4,https://job-boards.greenhouse.io/reddit/jobs/8126946
+Data scientist,reddit,"Senior Data Scientist, Safety",Remote - United States,yes,190800,267100,yes,yes,no,no,yes,no,no,no,yes,2,https://job-boards.greenhouse.io/reddit/jobs/8110339
+Data scientist,reddit,"Senior Staff Data Scientist, Consumer Relevance",Remote - United States,yes,232500,325500,yes,yes,no,no,yes,yes,no,no,yes,8,https://job-boards.greenhouse.io/reddit/jobs/7974605
+Data scientist,reddit,"Staff Data Scientist, Ads","Remote - Ontario, Canada",no,,,yes,yes,no,no,yes,no,no,no,yes,6,https://job-boards.greenhouse.io/reddit/jobs/7721851
+Data scientist,reddit,"Staff Data Scientist, Ads",Remote - United States,yes,217000,303900,yes,yes,no,no,yes,no,no,no,yes,6,https://job-boards.greenhouse.io/reddit/jobs/7721787
+Data scientist,render,Staff Data Scientist,SF or Remote (US/Canada),yes,195000,268000,yes,no,no,no,yes,no,no,no,no,7,https://jobs.ashbyhq.com/render/8685ba32-883a-42e5-b98b-f3c51a77bceb
+Data scientist,robinhood,"Data Scientist Product, Corporate Strategy","Menlo Park, CA",yes,79269,91159,no,yes,no,no,no,no,no,no,yes,,https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149
+Data scientist,robinhood,"Senior Data Scientist, Brokerage","Menlo Park, CA; New York, NY",yes,187000,220000,no,yes,no,yes,no,no,no,no,no,5,https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577
+Data scientist,robinhood,"Senior Data Scientist, Experimentation","Menlo Park, CA",yes,187000,220000,no,yes,no,no,no,no,no,no,yes,3,https://boards.greenhouse.io/robinhood/jobs/8356065?t=gh_src=&gh_jid=8356065
+Data scientist,robinhood,"Senior Data Scientist, Finance & Strategy","Menlo Park, CA",yes,179000,210000,no,yes,no,yes,yes,no,no,no,no,5,https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&gh_jid=8506673
+Data scientist,robinhood,"Senior Data Scientist, Product","Menlo Park, CA",yes,179000,210000,no,yes,no,no,no,no,no,no,no,5,https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893
+Data scientist,roblox,Principal Data Scientist - Safety,"San Mateo, CA, United States",yes,329280,381150,no,yes,no,no,no,no,no,no,yes,7,https://careers.roblox.com/jobs/8247229?gh_jid=8247229
+Data scientist,roblox,"Principal Data Scientist, Creator","San Mateo, CA, United States",yes,329280,381150,no,yes,no,yes,yes,no,no,no,yes,,https://careers.roblox.com/jobs/8301234?gh_jid=8301234
+Data scientist,roblox,"Principal Data Scientist, Economy Recommendations","San Mateo, CA, United States",yes,329280,381150,no,yes,no,no,no,yes,no,no,yes,8,https://careers.roblox.com/jobs/8351343?gh_jid=8351343
+Data scientist,roblox,Senior Data Scientist - Discovery,"San Mateo, CA, United States",yes,285070,345740,no,yes,no,no,no,no,no,no,yes,4,https://careers.roblox.com/jobs/8037082?gh_jid=8037082
+Data scientist,roblox,"Senior Data Scientist, Ads Systems","San Mateo, CA, United States",yes,225810,268940,no,no,no,yes,yes,no,no,no,yes,4,https://careers.roblox.com/jobs/8412794?gh_jid=8412794
+Data scientist,roblox,"Senior Data Scientist, Consumer Apps","San Mateo, CA, United States",yes,268940,329280,no,yes,no,no,no,no,no,no,yes,8,https://careers.roblox.com/jobs/8127054?gh_jid=8127054
+Data scientist,roblox,"Senior Data Scientist, Marketplace Economics","San Mateo, CA, United States",yes,268940,329280,no,yes,no,no,no,no,no,no,yes,6,https://careers.roblox.com/jobs/8303926?gh_jid=8303926
+Data scientist,roblox,"Senior Data Scientist, Monetary Policy","San Mateo, CA, United States",yes,268940,329280,no,no,no,yes,no,no,no,no,yes,5,https://careers.roblox.com/jobs/8240745?gh_jid=8240745
+Data scientist,roblox,[2027] Data Scientist - PhD Early Career - Economy,"San Mateo, CA, United States",yes,189580,225810,no,yes,no,no,yes,no,no,no,yes,,https://careers.roblox.com/jobs/8379556?gh_jid=8379556
+Data scientist,roblox,[2027] Data Scientist - PhD Early Career - Safety,"San Mateo, CA, United States",yes,189580,225810,no,no,no,no,no,no,no,no,yes,,https://careers.roblox.com/jobs/8384186?gh_jid=8384186
+Data scientist,roblox,[2027] Data Scientist - PhD Intern,"San Mateo, CA, United States",yes,,,no,yes,no,no,yes,no,no,no,yes,,https://careers.roblox.com/jobs/8242619?gh_jid=8242619
+Data scientist,smartsheet,Sr Principal Data Scientist,"Bangalore, INDIA",no,,,no,yes,no,yes,yes,yes,no,yes,yes,12,https://job-boards.greenhouse.io/smartsheet/jobs/8007345
+Data scientist,smartsheet,Sr. Data Scientist II (Remote Eligible),"-REMOTE, USA-",yes,155000,185000,yes,yes,no,yes,no,yes,no,no,yes,8,https://job-boards.greenhouse.io/smartsheet/jobs/8280345
+Data scientist,snowflake,Senior Data Scientist - Product,US-CA-Menlo Park; US-WA-Bellevue,yes,168000,220500,no,yes,no,yes,no,no,no,no,yes,8,https://jobs.ashbyhq.com/snowflake/b9b85c1d-0760-4e28-9dfe-41724c8335a1
+Data scientist,sofi,Data Scientist,"Cottonwood Heights, Utah, Jacksonville - FL",no,,,no,yes,no,yes,yes,no,no,no,yes,4,https://sofi.com/careers/job/8197871003?gh_jid=8197871003
+Data scientist,sofi,Marketing Data Scientist,United States,yes,,,no,yes,no,no,no,no,no,no,yes,2,https://sofi.com/careers/job/8002649003?gh_jid=8002649003
+Data scientist,sofi,Staff Data Scientist - Pricing,United States,yes,,,no,yes,no,no,no,no,no,no,yes,7,https://sofi.com/careers/job/8214631003?gh_jid=8214631003
+Data scientist,stripe,Data Scientist,Toronto,no,,,no,yes,no,no,no,no,no,no,yes,,https://stripe.com/jobs/search?gh_jid=5895430
+Data scientist,stripe,"Staff Data Scientist, Fraud",N/A,no,,,no,yes,no,yes,yes,no,no,no,yes,10,https://stripe.com/jobs/search?gh_jid=8323907
+Data scientist,stripe,"Staff Data Scientist, MaaS Risk",N/A,no,,,no,yes,no,yes,yes,no,no,no,yes,10,https://stripe.com/jobs/search?gh_jid=8443759
+Data scientist,suno,"Staff Data Scientist, Mobile Consumer Create",Los Angeles,yes,220000,320000,no,yes,no,no,no,no,no,no,no,6,https://jobs.ashbyhq.com/suno/f99ae445-cfc9-440b-8b81-046bf071d2d7
+Data scientist,twilio,"Staff, Applied Data Scientist",Remote - US,yes,159120,198900,yes,yes,no,yes,yes,no,no,no,yes,7,https://job-boards.greenhouse.io/twilio/jobs/8405793
+Data scientist,veeva,Data Scientist - Analytics Business Consulting,United Kingdom - London,no,,,yes,yes,no,yes,no,no,no,no,yes,2,https://jobs.lever.co/veeva/0382fb4f-23fe-4ae6-90bc-7f6f3257e585
+Data scientist,veeva,Data Scientist - Analytics Business Consulting,Spain - Barcelona,no,,,yes,yes,no,yes,no,no,no,no,yes,2,https://jobs.lever.co/veeva/ab585a9c-1126-48e2-b4c8-51e808ba5504
+Data scientist,veeva,Senior Data Scientist,New York - New York City,yes,95000,175000,yes,no,no,no,no,no,no,no,yes,5,https://jobs.lever.co/veeva/b26fc3c4-e72d-4974-8c4a-3b3e8d59c4cf
+Data scientist,veeva,Senior Data Scientist,Massachusetts - Boston,yes,95000,175000,yes,no,no,no,no,no,no,no,yes,5,https://jobs.lever.co/veeva/e314c65f-11aa-44a9-b078-3253eeadd9ef
+Data scientist,veeva,Senior Data Scientist,Massachusetts - Boston,yes,95000,175000,yes,no,no,no,no,no,no,no,yes,5,https://jobs.lever.co/veeva/e38ab928-18d3-4907-901e-e3dc889aab1c
+Data scientist,zoox,Contract Student Worker - Data Scientist (20 hrs wk),"Foster City, CA",yes,,,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483
+Data scientist,zoox,Data Scientist - Behavior Evaluation,"Foster City, CA",yes,227000,307000,no,yes,no,no,no,no,no,no,yes,8,https://jobs.lever.co/zoox/acaafc9a-486d-4045-80d7-12b09e39330e
+Data scientist,zoox,Data Scientist - Perception Verification and Validation,"Boston, MA",yes,167000,228000,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/87877cf4-3ac8-45d5-90fb-2ef7f223c068
+Data scientist,zoox,Data Scientist Intern [Summer 2027],"Foster City, CA",yes,,,no,yes,no,yes,yes,no,no,no,yes,,https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db
+Data scientist,zoox,"Data Scientist, Fleet Orchestration Algorithms","Foster City, CA",yes,177000,217000,no,yes,no,no,yes,no,no,no,yes,2,https://jobs.lever.co/zoox/254559af-8372-403b-8220-9b49af400361
+Data scientist,zoox,PhD Data Scientist Intern [Summer 2027],"Foster City, CA",yes,,,no,yes,no,no,no,no,no,no,yes,,https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d
+Data scientist,zoox,Senior Data Scientist,"Boston, MA",yes,225000,307000,no,yes,no,no,yes,no,no,no,yes,7,https://jobs.lever.co/zoox/62ba74a7-862e-4561-904b-075f3b4c8a7b
+Data engineer,airbnb,"Senior Staff Data Engineer, Data Stewardship","San Francisco, CA",yes,248000,310000,no,no,no,no,no,no,no,no,no,12,https://careers.airbnb.com/positions/7998356?gh_jid=7998356
+Data engineer,airwallex,Senior Data Engineer (San Francisco),US - San Francisco,yes,160000,260000,no,yes,no,no,no,no,no,no,yes,,https://jobs.ashbyhq.com/airwallex/31dfbbce-3274-4dca-8939-36cceff1c60e
+Data engineer,airwallex,Senior Data Engineer (Seattle),US - Seattle,yes,140000,240000,no,yes,no,no,no,no,no,no,yes,,https://jobs.ashbyhq.com/airwallex/5baeefbf-f0d1-4e50-9b4d-f983fcc74738
+Data engineer,airwallex,Senior Data Engineer T:0,US - San Francisco,yes,160000,260000,no,yes,no,no,no,yes,no,no,yes,,https://jobs.ashbyhq.com/airwallex/6f609734-5bc9-4483-bc99-475e04a2656a
+Data engineer,airwallex,"Senior Data Engineer, Knowledge Platform",SG - Singapore,no,,,no,yes,no,yes,yes,yes,no,no,yes,,https://jobs.ashbyhq.com/airwallex/39069d1d-9a56-4ef2-b326-8cc1f46a25f9
+Data engineer,anthropic,Security Data Engineer,"Remote-Friendly (Travel Required) | San Francisco, CA",yes,320000,405000,yes,no,no,yes,no,no,no,no,yes,,https://job-boards.greenhouse.io/anthropic/jobs/5462966008
+Data engineer,ashby,Data Engineer,Remote - US; Austin; Los Angeles; Remote - Canada; Seattle; New York; San Francisco; Vancouver; Denver; Toronto,yes,180000,240000,yes,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670
+Data engineer,baseten,Data Engineer,San Francisco; New York,yes,180000,250000,no,no,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/baseten/c2ba6c50-d282-4478-98e9-668f94facde8
+Data engineer,beamery,"Senior Data Engineer, Data Foundry","London, UK",no,,,no,yes,yes,yes,yes,no,no,no,no,,https://jobs.ashbyhq.com/beamery/90331b60-5e5d-4773-9b50-7e7424c13c4c
+Data engineer,beamery,"Staff Data Engineer, Data Foundry","London, UK",no,,,no,yes,yes,yes,yes,no,yes,no,no,,https://jobs.ashbyhq.com/beamery/9e89fe4e-a3d3-4905-bf85-b02b3bf66d01
+Data engineer,block,"Senior Data Engineer, Product","Bay Area, CA, United States of America",yes,198000,297000,no,yes,no,yes,no,no,no,no,yes,10,http://block.xyz/careers/jobs/5442647008?gh_jid=5442647008
+Data engineer,block,"Staff Data Engineer, Advanced Insights & Modeling","Bay Area, CA, United States of America",yes,239600,359400,no,yes,no,yes,yes,no,no,no,no,10,http://block.xyz/careers/jobs/5473605008?gh_jid=5473605008
+Data engineer,celonis,Staff Data Engineer,"Bangalore, India",no,,,no,no,no,yes,no,no,no,no,yes,10,https://job-boards.greenhouse.io/celonis/jobs/7886054003?gh_jid=7886054003
+Data engineer,cloudflare,Data Engineer,Hybrid,no,,,no,yes,no,yes,no,no,yes,no,yes,5,https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118
+Data engineer,cloudflare,"Senior Data Engineer, Cloudforce One",Hybrid,no,,,no,yes,no,no,no,no,no,no,no,7,https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358
+Data engineer,cognition,Data Engineer,San Francisco,yes,,,no,yes,no,yes,no,no,no,no,no,4,https://jobs.ashbyhq.com/cognition/9ef920ff-de3d-4b5d-8733-f3bf92763b0f
+Data engineer,cohere,Senior Staff Data Engineer,United States; San Francisco; Canada; New York; Ottawa; Toronto; Montreal,yes,275000,450000,yes,no,no,yes,yes,no,no,no,no,10,https://jobs.ashbyhq.com/cohere/4ef5101e-b083-49cd-808a-54c754d159e5
+Data engineer,coinbase,Senior Market Data Engineer,Remote - USA,yes,191250,225000,yes,no,no,yes,no,no,no,no,no,3,https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833
+Data engineer,coinbase,"Staff Data Engineer, Market Data",Remote - USA,yes,207485,244100,yes,no,no,yes,no,no,no,no,no,5,https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836
+Data engineer,elastic,Lead Data Engineer,United States,yes,113100,178900,no,yes,no,no,no,no,no,no,no,8,https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144
+Data engineer,elastic,"Senior Data Engineer, Marketing Intelligence",Costa Rica,no,,,no,yes,no,yes,no,no,no,no,no,5,https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534
+Data engineer,elevenlabs,Data Engineer,United Kingdom; Spain; Hungary; Bulgaria; Poland; Italy; Netherlands; France,no,,,yes,yes,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de
+Data engineer,faculty,Data Engineer,London,no,,,no,yes,no,yes,no,no,yes,no,no,,https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a
+Data engineer,faculty,Senior Data Engineer,London,no,,,no,yes,no,yes,no,no,yes,no,no,,https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749
+Data engineer,faculty,Senior Data Engineer,London,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009
+Data engineer,hellofresh,Data Engineer,"Auckland, Auckland Region, New Zealand",no,,,no,yes,no,no,no,no,no,no,yes,,https://careers.hellofresh.com/global/en/job/8274048?gh_jid=8274048
+Data engineer,jobgether,Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit,Germany,no,,,yes,yes,no,yes,no,yes,yes,no,yes,3,https://jobs.lever.co/jobgether/328dee6c-4b9e-4e42-812a-5e967ab7d535
+Data engineer,jobgether,Data Engineer,India,no,,,yes,yes,no,no,no,no,no,no,yes,2,https://jobs.lever.co/jobgether/4b77bf9c-8abf-4809-af6d-cc5476b388cd
+Data engineer,jobgether,Data Engineer,Mexico,no,,,yes,no,no,no,no,no,no,no,no,3,https://jobs.lever.co/jobgether/d686b640-75ae-43fa-b6b7-da913ec98380
+Data engineer,jobgether,Data Engineer I,India,no,,,yes,yes,no,no,no,no,no,no,yes,2,https://jobs.lever.co/jobgether/72ced064-f474-44cc-b823-21a6abb84856
+Data engineer,jobgether,Data Engineer III,US,yes,,,yes,yes,no,no,no,no,no,no,yes,5,https://jobs.lever.co/jobgether/687c2c5a-54c8-45b8-937c-0a677e761d16
+Data engineer,jobgether,Data Engineer* Microsoft Fabric,Germany,no,,,yes,yes,no,no,no,no,no,no,yes,2,https://jobs.lever.co/jobgether/86fdcce9-8dff-4ea8-a028-3fcf3dbf5bdd
+Data engineer,jobgether,"Data Engineer, Senior [full remote from EU or BR]",Croatia,no,,,yes,yes,no,yes,no,yes,no,no,no,6,https://jobs.lever.co/jobgether/67eda0b6-9c33-40ab-99dd-d405d64c1965
+Data engineer,jobgether,Principal Data Engineer,Switzerland,no,,,yes,no,no,yes,no,no,no,no,no,,https://jobs.lever.co/jobgether/4aaca73e-6af3-4153-ad6a-571e5898a1d1
+Data engineer,jobgether,Principal Data Engineer,France,no,,,yes,no,no,yes,no,no,no,no,no,,https://jobs.lever.co/jobgether/68cfe0bb-2c7d-4717-821a-e7dc67ed8cd1
+Data engineer,jobgether,Principal Data Engineer,Spain,no,,,yes,no,no,yes,no,no,no,no,no,,https://jobs.lever.co/jobgether/8e62411b-1f46-4028-8afe-d75bc1acc751
+Data engineer,jobgether,Senior Data Engineer,Chicago,yes,,,yes,yes,no,no,no,no,no,no,yes,3,https://jobs.lever.co/jobgether/0c9a4056-ee6c-43c5-9255-75e3e3fef0c3
+Data engineer,jobgether,Senior Data Engineer,Switzerland,no,,,yes,no,no,yes,no,no,no,no,no,,https://jobs.lever.co/jobgether/20d7156b-393a-419a-bca9-9db9331ac592
+Data engineer,jobgether,Senior Data Engineer,France,no,,,yes,no,no,yes,no,no,no,no,no,,https://jobs.lever.co/jobgether/5caa9fb2-157c-4292-bae1-aa730cf37df0
+Data engineer,jobgether,Senior Data Engineer,US,yes,150000,175000,yes,no,no,no,no,no,no,no,yes,8,https://jobs.lever.co/jobgether/647b7309-d4ba-4d7d-937b-e5f73397cc1c
+Data engineer,jobgether,Senior Data Engineer,Netherlands,no,,,yes,no,no,yes,no,no,no,no,no,,https://jobs.lever.co/jobgether/692056aa-2e38-46ac-b73b-afddcc4fa85c
+Data engineer,jobgether,Senior Data Engineer (Growth Intelligence),Spain,no,,,yes,yes,no,no,no,no,no,no,no,,https://jobs.lever.co/jobgether/15f8f338-b104-4d53-86c0-acda78358fce
+Data engineer,jobgether,Senior Data Engineer (Growth Intelligence),Portugal,no,,,yes,yes,no,no,no,no,no,no,no,,https://jobs.lever.co/jobgether/3baa2040-f873-4218-90ac-50cfe188e1d8
+Data engineer,jobgether,Senior Data Engineer (Growth Intelligence),UK,no,,,yes,yes,no,no,no,no,no,no,no,,https://jobs.lever.co/jobgether/cda71662-829d-4a2e-9b1d-bb11c90880d9
+Data engineer,jobgether,Senior Data Engineer (TypeScript) - Real Estate,Mexico,no,,,yes,yes,yes,yes,no,no,no,no,no,5,https://jobs.lever.co/jobgether/a214e5ad-c4cc-44f7-983e-71bc6d810cc1
+Data engineer,jobgether,Senior Data Engineer (TypeScript) - Real Estate,Brazil,no,,,yes,yes,yes,yes,no,no,no,no,no,5,https://jobs.lever.co/jobgether/f565a11b-4fcd-4e18-b0cc-739f1e32fe67
+Data engineer,jobgether,Senior Data Engineer (m/w/d) - Palantir Foundry & AI,Germany,no,,,yes,yes,no,yes,no,yes,no,no,no,,https://jobs.lever.co/jobgether/308c011f-91d6-4c33-84e6-9b14fccd8069
+Data engineer,jobgether,Sr. Data Engineer,India,no,,,yes,yes,no,no,no,no,no,no,no,5,https://jobs.lever.co/jobgether/62edd641-9554-496e-a80c-96f2aa555bf0
+Data engineer,lyft,Data Engineer,"Toronto, Canada",no,,,no,yes,no,yes,no,no,no,no,yes,4,https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002
+Data engineer,lyft,"Data Engineer - Corporate Data, Analytics & AI","Toronto, Canada",no,,,no,yes,no,yes,no,no,no,no,no,3,https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002
+Data engineer,matchgroup,Senior Data Engineer,"Vancouver, British Columbia",no,,,no,yes,no,no,no,no,no,no,no,5,https://jobs.lever.co/matchgroup/98608e23-2878-4dd6-88e1-e6d1cd5eee59
+Data engineer,netomi,Data Engineer I,Remote - India,no,,,yes,yes,no,yes,no,no,no,no,yes,2,https://jobs.lever.co/netomi/02b45afd-5a49-41b2-a244-b0ca76306692
+Data engineer,netomi,Data Engineer II,Remote - India,no,,,yes,yes,no,yes,no,no,no,no,yes,4,https://jobs.lever.co/netomi/929d62de-1e00-4b54-ba38-3378cc440fb2
+Data engineer,notion,"Data Engineer, Product","San Francisco, California",yes,179000,200000,no,yes,no,yes,no,no,no,no,no,5,https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687
+Data engineer,openai,Data Engineer,San Francisco; Mountain View,yes,235000,385000,no,yes,no,no,no,no,no,no,no,3,https://jobs.ashbyhq.com/openai/fc5bbc77-a30c-4e7a-9acc-8a2e748545b4
+Data engineer,openai,"Data Engineer, Capacity Analysis & Tooling",San Francisco,yes,266000,385000,no,yes,no,no,no,yes,no,no,yes,5,https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a
+Data engineer,openai,"Data Engineer, Core Experimentation",Seattle,yes,347000,385000,no,yes,no,no,no,no,no,no,no,3,https://jobs.ashbyhq.com/openai/2796d32a-9f7c-4008-a2c5-50dd53b0f2fe
+Data engineer,openai,"Data Engineer, Hardware & Consumer Devices",San Francisco,yes,295000,445000,no,no,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/openai/c25fd30e-056e-4a26-af80-7ea1074fc56e
+Data engineer,openai,"Data Engineer, People Innovation Labs",San Francisco; US - Remote,yes,266000,385000,yes,yes,no,yes,no,no,no,no,no,,https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62
+Data engineer,oscar,Staff Data Engineer,"New York, New York, United States",yes,198720,260820,no,yes,no,yes,no,yes,no,no,no,5,https://oscarhealth.com/careers/jobs?gh_jid=8386380
+Data engineer,palantir,Data Engineer - Talent Acquisition Operations,"New York, NY",yes,100000,145000,no,yes,yes,no,no,no,no,no,yes,1,https://jobs.lever.co/palantir/1b690123-1766-4e75-a0ef-0f58afa864b4
+Data engineer,plaid,Data Engineer,San Francisco HQ; Seattle Office,yes,176400,210000,no,yes,no,no,no,no,no,no,no,2,https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7
+Data engineer,plaid,Senior Data Engineer,San Francisco HQ; Seattle Office,yes,190800,238800,no,yes,no,no,no,no,no,no,no,4,https://jobs.ashbyhq.com/plaid/eeb094c3-da73-411e-8dda-b3f4ee397f97
+Data engineer,quantexa,Data Engineer,Brussels,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/quantexa/b58fe852-1839-42d5-9502-3fcceb7ffe73
+Data engineer,quantexa,Lead Data Engineer,Malaga,no,,,no,yes,no,no,no,no,no,no,no,2,https://jobs.ashbyhq.com/quantexa/aaececec-6930-438c-9268-07be0fe9d5f0
+Data engineer,quantexa,Lead Data Engineer (Secret II Clearance),Ottawa,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/quantexa/ab7723fb-eb36-4822-8d6e-47a1c0857aa5
+Data engineer,quantexa,Lead Data Engineer - Manchester,Manchester,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/quantexa/55256f86-9c79-4cc5-9d33-1270c96ab0b3
+Data engineer,quantexa,Senior Data Engineer (Secret II Clearance),Ottawa,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/quantexa/2c431c0b-8247-49fc-b1aa-08d44a49ddf8
+Data engineer,samsara,Data Engineer,Remote - Canada,no,,,yes,yes,no,no,no,no,no,no,yes,4,https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889
+Data engineer,samsara,Data Engineer,Remote - US,yes,99365,150300,yes,yes,no,no,no,no,no,no,yes,4,https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530
+Data engineer,scaleai,"Senior Data Engineer, Public Sector","Washington, DC",yes,180000,225000,no,yes,no,no,yes,no,no,no,no,5,https://job-boards.greenhouse.io/scaleai/jobs/4713597005
+Data engineer,sigmacomputing,Data Engineer,"New York City, NY",yes,140000,180000,no,yes,no,yes,no,no,no,no,no,3,https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003
+Data engineer,sigmacomputing,Data Engineer,"San Francisco, CA",yes,140000,180000,no,yes,no,yes,no,no,no,no,no,3,https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003
+Data engineer,sofi,Senior Data Engineer,"Cottonwood Heights, Utah, United States",yes,,,no,yes,no,yes,no,no,no,no,no,4,https://sofi.com/careers/job/8040823003?gh_jid=8040823003
+Data engineer,sofi,Senior Data Engineer- People Analytics,United States,yes,,,no,yes,no,yes,no,no,no,no,yes,5,https://sofi.com/careers/job/7963974003?gh_jid=7963974003
+Data engineer,supabase,FinOps Data Engineer,"Remote, Global",no,,,yes,yes,no,no,no,no,no,no,no,,https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f
+Data engineer,theodo,Lead Data Engineer - CDI Paris - Theodo Data & IA,Paris,no,,,no,yes,no,no,no,no,no,no,no,,https://jobs.lever.co/theodo/05e18476-381b-4fd9-bc8a-11a6741e16a3
+Data engineer,twilio,Staff Data Engineer,Remote - Ireland,no,,,yes,yes,no,no,no,no,no,no,yes,8,https://job-boards.greenhouse.io/twilio/jobs/8393933
+Data engineer,zoox,Senior Operational Safety Data Engineer,"Foster City, CA",yes,184000,250000,no,no,no,no,no,no,no,no,yes,8,https://jobs.lever.co/zoox/cfa4b2c7-0364-48a8-9c00-afc7ded98daf

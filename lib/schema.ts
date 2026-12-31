@@ -133,6 +133,15 @@ export const articleSchema = z.strictObject({
   ]),
   keyTakeaways: z.array(z.string().min(1)).min(1),
   codeSnippets: z.array(codeSnippetSchema).default([]),
+  /** Original data published with the article. Search engines list it as a dataset. */
+  dataset: z
+    .strictObject({
+      name: z.string().min(1),
+      /** Google needs at least 50 characters. */
+      description: z.string().min(50).max(5000),
+      file: assetPath,
+    })
+    .optional(),
 });
 
 const videoUrl = z.union([z.url({ protocol: /^https$/ }), assetPath]);

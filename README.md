@@ -37,6 +37,8 @@ npm run build      # validates all content, then renders every page to static HT
 }
 ```
 
+Every article ends with an author note and a reference to cite, built from `data/site.json`. The author page is `/about`.
+
 Order in the file does not matter, since pages sort by `publishedAt`. The homepage counts, index, topics, search, related reading, sitemap, RSS feed, share image and structured data all update from this entry.
 
 | Field | Allowed values |
@@ -46,6 +48,7 @@ Order in the file does not matter, since pages sort by `publishedAt`. The homepa
 | `featured` | The newest entry set to `true` fills the homepage frame |
 | `posterImage` | Optional 4:5 image for that frame. Without it, the cover is cropped |
 | `updatedAt` | Optional ISO date, shown in the byline and sent to search engines. Set it when the content really changed |
+| `dataset` | Optional `{ "name", "description", "file" }` for an article that publishes its own data file. Adds dataset details that Google Dataset Search can read |
 | `seo` | Optional `{ "title", "description" }` for search results: up to 60 and 50 to 160 characters. Useful when the excerpt is longer than 160, because Google cuts it |
 
 ### What the Markdown supports
