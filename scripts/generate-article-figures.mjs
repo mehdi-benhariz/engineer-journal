@@ -578,6 +578,180 @@ const figures = {
     });
     return figure("Projected US job growth, 2025 to 2035", "Source: US Bureau of Labor Statistics", b);
   },
+
+  "claude-code-loop"() {
+    const steps = [
+      ["Gather context", ["Search the project,", "read files and errors"]],
+      ["Take action", ["Edit files,", "run commands"]],
+      ["Verify results", ["Run the test, read", "the output"]],
+    ];
+    const w = 360;
+    let b = box(LEFT, 250, 200, 190) + lines(LEFT + 24, 330, ["Your", "request"], 34) + line(`M264 345H318`, C.gold, 3) + arrow(334, 345);
+    steps.forEach(([name, note], i) => {
+      const x = 336 + i * 424;
+      b += box(x, 250, w, 190, i === 2 ? C.gold : C.rule) + text(x + 24, 312, name, 36) + lines(x + 24, 368, note, 25, { mono: true, fill: C.ink2 });
+      if (i < 2) b += line(`M${x + w} 345H${x + 410}`, C.gold, 3) + arrow(x + 424, 345);
+    });
+    b += line("M1364 440V590H516V458", C.gold, 3) + `<path d="M516 442l-9 16h18z" fill="${C.gold}"/>`;
+    b += text(940, 574, "Not done yet? Go around again", 30, { anchor: "middle" });
+    b += mono(940, 634, "You can stop it or correct it at any point", { anchor: "middle" });
+    return figure("How Claude Code works", "One task can go around this loop many times", b);
+  },
+
+  "claude-code-releases"() {
+    const months = [7, 28, 30, 35, 29, 27, 31, 29, 25, 20, 21, 29, 29, 23, 29, 27, 30, 23, 29, 27, 27, 16, 21];
+    const y = (v) => 640 - v * 12;
+    let b = [0, 10, 20, 30].map((v) => line(`M120 ${y(v)}H${RIGHT}`, C.grid) + mono(104, y(v) + 9, v, { anchor: "end" })).join("");
+    months.forEach((v, i) => {
+      const x = 134 + i * 61;
+      const h = v * 12;
+      b += `<path d="M${x} 640V${640 - h + 6}q0 -6 6 -6H${x + 36}q6 0 6 6V640Z" fill="${C.gold}"/>` + text(x + 21, 640 - h - 12, v, 24, { mono: true, anchor: "middle" });
+    });
+    [["Feb 2025", 0], ["Jan 2026", 11], ["Dec 2026", 22]].forEach(([m, i]) => (b += mono(155 + i * 61, 690, m, { anchor: i === 22 ? "end" : i ? "middle" : "start" })));
+    return figure("Claude Code versions published each month", "592 versions on npm, counted on January 1, 2027", b);
+  },
+
+  "claude-code-first-session"() {
+    const steps = [
+      ["Ask", ["What does this", "project do?"]],
+      ["Change", ["One small", "thing"]],
+      ["Check", ["Run the tests,", "read the diff"]],
+      ["Commit", ["Save it", "with Git"]],
+      ["Clear", ["/clear before", "the next task"]],
+    ];
+    let b = "";
+    steps.forEach(([name, note], i) => {
+      const x = LEFT + i * 302;
+      b += box(x, 230, 264, 270, i === 2 ? C.gold : C.rule) + text(x + 24, 290, i + 1, 34, { mono: true, fill: C.goldText }) + text(x + 24, 358, name, 40) + lines(x + 24, 418, note, 25, { mono: true, fill: C.ink2 });
+      if (i < 4) b += line(`M${x + 264} 365H${x + 288}`, C.gold, 3) + arrow(x + 302, 365);
+    });
+    b += mono(LEFT, 590, "If step 3 fails, say what's wrong and go back to step 2.");
+    b += mono(LEFT, 634, "If it fails twice, clear the conversation and write a better request.");
+    return figure("Your first Claude Code session", "Five steps, for a small fix or a large feature", b);
+  },
+
+  "claude-code-plans"() {
+    const rows = [["Pro", 20, 1], ["Max", 100, 5], ["Ultra", 200, 10]];
+    let b = text(330, 190, "Price per month", 30) + text(940, 190, "Weekly usage, compared with Pro", 30);
+    rows.forEach(([name, price, use], i) => {
+      const y = 280 + i * 130;
+      b += text(LEFT, y + 12, name, 40);
+      b += bar(330, y - 28, price * 2.2, 56, C.mute) + text(330 + price * 2.2 + 16, y + 11, `$${price}`, 32, { mono: true });
+      b += bar(940, y - 28, use * 46, 56) + text(940 + use * 46 + 16, y + 11, `${use}x`, 32, { mono: true });
+    });
+    b += line(`M${LEFT} 612H${RIGHT}`, C.grid) + mono(LEFT, 664, "At monthly prices, all three cost $20 for each Pro-sized week of usage.");
+    return figure("What each Claude plan buys", "US prices before tax. Read on January 1, 2027", b);
+  },
+
+  "claude-code-two-limits"() {
+    const days = ["Day 1", "Day 2", "Day 3", "Day 4", "Day 5", "Day 6", "Day 7"];
+    const x = (d) => LEFT + d * 210;
+    let b = text(LEFT, 196, "Weekly limit", 32) + span(x(0), x(7), 216, 44) + mono(x(7), 196, "resets at the same time each week", { anchor: "end" });
+    b += text(LEFT, 356, "Five-hour windows", 32) + mono(x(7), 356, "each starts with your first message", { anchor: "end" });
+    days.forEach((d, i) => (b += line(`M${x(i)} 376V500`, C.grid) + mono(x(i) + 8, 536, d)));
+    b += line(`M${x(7)} 376V500`, C.grid);
+    [0.36, 0.64, 1.38, 2.4, 2.66, 3.37, 3.6, 4.42, 6.5].forEach((d) => (b += span(x(d), x(d) + 44, 400, 76, C.mute)));
+    b += mono(LEFT, 624, "Every window uses up part of the same week, so a few heavy days");
+    b += mono(LEFT, 664, "can reach the weekly limit before the week is over.");
+    return figure("Two limits run at the same time", "An example week on Pro or Max", b);
+  },
+
+  "claude-code-guidance-or-rule"() {
+    const col = (x, title, sub, items, gold) => box(x, 160, 708, 440, gold ? C.gold : C.rule) + text(x + 36, 230, title, 40) + mono(x + 36, 276, sub) + items.map(([a, n], i) => text(x + 36, 352 + i * 78, a, 32) + mono(x + 300, 351 + i * 78, n)).join("");
+    let b = col(LEFT, "Guidance", "Claude reads it and decides", [["Your prompt", "what you want now"], ["CLAUDE.md", "facts for every session"], ["Skills", "how to do one job"]], false);
+    b += col(828, "Rules", "Claude Code applies them, not Claude", [["Hooks", "run at a set moment"], ["Deny rules", "files and commands"], ["Sandbox", "limits on commands"]], true);
+    b += mono(LEFT, 664, "For preferences, which have exceptions") + mono(828, 664, "For the few things that must never happen");
+    return figure("Is it guidance or a rule?", "Two places to put an instruction", b);
+  },
+
+  "claude-code-extensions"() {
+    const rows = [
+      ["Skill", "How do we do this job?", "When a task matches, or you type its name"],
+      ["Hook", "What must always happen?", "At a fixed moment, every time"],
+      ["Agent", "Who can do this on the side?", "When work is handed over"],
+      ["Plugin", "How do we share all this?", "When someone installs it"],
+    ];
+    let b = mono(LEFT, 184, "You add") + mono(330, 184, "It answers") + mono(880, 184, "It works");
+    rows.forEach(([a, q, w], i) => {
+      const y = 262 + i * 112;
+      b += line(`M${LEFT} ${y - 50}H${RIGHT}`, C.rule) + text(LEFT, y + 14, a, 42, { fill: C.goldText }) + text(330, y + 12, q, 32) + mono(880, y + 11, w);
+    });
+    return figure("Four ways to extend Claude Code", "They work together, and a plugin can hold the other three", b);
+  },
+
+  "claude-code-hook-flow"() {
+    let b = box(LEFT, 290, 380, 180) + lines(LEFT + 28, 362, ["Claude asks to", "edit a file"], 36);
+    b += line("M444 380H552", C.gold, 3) + arrow(568, 380) + mono(506, 350, "JSON", { anchor: "middle" });
+    b += box(570, 290, 380, 180, C.gold) + text(598, 362, "Your script", 36) + lines(598, 410, ["checks the", "file name"], 25, { mono: true, fill: C.ink2 });
+    b += line("M950 380H1010V250H1078", C.gold, 3) + arrow(1094, 250) + line("M1010 380V530H1078", C.gold, 3) + arrow(1094, 530);
+    b += box(1096, 170, 440, 160) + text(1124, 236, "Exit code 0", 36) + mono(1124, 284, "No objection. Continue");
+    b += box(1096, 450, 440, 160) + text(1124, 516, "Exit code 2", 36) + mono(1124, 564, "Blocked. Claude sees why");
+    b += mono(LEFT, 690, "Any other code means the script failed, and the edit usually goes ahead.");
+    return figure("How a hook can block an edit", "A PreToolUse hook runs before the edit happens", b);
+  },
+
+  "claude-code-parallel"() {
+    const rows = [
+      ["Subagents", ["Side jobs inside", "one conversation"], "Claude leads", 3],
+      ["Sessions", ["Separate tasks", "you check on"], "You lead", 4],
+      ["Team", ["Workers that talk", "to each other"], "A lead agent", 5],
+      ["Workflow", ["The same steps,", "many times over"], "A script leads", 24],
+    ];
+    let b = "";
+    rows.forEach(([name, note, who, n], i) => {
+      const x = LEFT + i * 377;
+      b += box(x, 170, 340, 470, i ? C.rule : C.gold) + text(x + 28, 236, name, 40) + lines(x + 28, 292, note, 25, { mono: true, fill: C.ink2 });
+      const per = n > 8 ? 8 : n;
+      for (let k = 0; k < n; k++) b += `<circle cx="${x + 46 + (k % per) * 35}" cy="${420 + Math.floor(k / per) * 38}" r="11" fill="${C.gold}"/>`;
+      b += text(x + 28, 600, who, 28);
+    });
+    b += line(`M${LEFT} 690H${RIGHT - 16}`, C.gold, 3) + arrow(RIGHT, 690) + `<rect x="560" y="668" width="480" height="44" fill="${C.bg}"/>` + mono(800, 699, "more at once, more usage", { anchor: "middle" });
+    return figure("Four ways to run agents in Claude Code", "The dots show the idea, not exact numbers", b);
+  },
+
+  "claude-code-where-it-runs"() {
+    let b = "";
+    const row = (y, name, end, note, gold) => {
+      b += text(LEFT, y - 84, name, 34) + box(LEFT, y - 50, 260, 120) + text(LEFT + 130, y + 21, "Your phone", 34, { anchor: "middle" });
+      b += line(`M324 ${y + 10}H504`, C.gold, 3) + arrow(520, y + 10) + box(522, y - 50, 400, 120) + text(722, y + 21, "Anthropic's servers", 34, { anchor: "middle" });
+      b += line(`M922 ${y + 10}H1066`, C.gold, 3) + arrow(1082, y + 10) + box(1084, y - 50, 452, 120, gold ? C.gold : C.rule) + text(1310, y + 21, end, 34, { anchor: "middle" });
+      b += mono(RIGHT, y + 110, note, { anchor: "end" });
+    };
+    row(266, "Remote Control", "Your computer", "Must stay on. Uses your own files and tools", false);
+    row(560, "Cloud session", "A virtual machine", "Runs with your laptop closed. Uses a copy of your repository", true);
+    return figure("Where the work happens", "The phone only shows the conversation", b);
+  },
+
+  "claude-code-layers"() {
+    const rows = [
+      ["Permission mode", "Who checks an action before it runs"],
+      ["Deny rules", "Files and commands its tools are refused"],
+      ["Sandbox", "Where its shell commands can write and connect"],
+      ["Container", "What the whole tool can reach"],
+    ];
+    let b = "";
+    rows.forEach(([name, note], i) => {
+      const x = LEFT + i * 60;
+      const y = 166 + i * 130;
+      b += box(x, y, RIGHT - x, 106, i === 3 ? C.gold : C.rule) + text(x + 30, y + 66, name, 38) + mono(700, y + 64, note);
+    });
+    b += mono(LEFT, 722, "For code you don't trust, go straight to the container.");
+    return figure("Four layers of protection", "Use the first two every day, and add the others as the risk grows", b);
+  },
+
+  "claude-code-rival-prices"() {
+    const rows = [["Claude Code", [20, 100, 200]], ["Codex", [0, 8, 20, 100, 200, 500]], ["Cursor", [0, 8, 30, 100, 200]], ["GitHub Copilot", [0, 10, 39, 100]]];
+    const all = [0, 8, 10, 20, 30, 39, 100, 200, 500];
+    const x = (p) => 420 + all.indexOf(p) * 134;
+    let b = all.map((p) => line(`M${x(p)} 170V620`, C.grid) + mono(x(p), 664, p ? `$${p}` : "Free", { anchor: "middle" })).join("");
+    rows.forEach(([name, ps], i) => {
+      const y = 226 + i * 112;
+      b += text(LEFT, y + 12, name, 36) + line(`M${x(ps[0])} ${y}H${x(ps.at(-1))}`, C.mute, 4);
+      ps.forEach((p) => (b += `<circle cx="${x(p)}" cy="${y}" r="17" fill="${p ? C.gold : C.bg}" stroke="${C.gold}" stroke-width="4"/>`));
+    });
+    b += mono(LEFT, 722, "Steps are evenly spaced, not to scale. Free levels are limited.");
+    return figure("Monthly plans for one person", "US prices before tax. Read on January 1, 2027", b);
+  },
 };
 
 for (const [suffix, palette] of Object.entries(THEMES)) {

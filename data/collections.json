@@ -55,5 +55,26 @@
       "ai-engineer-conferences",
       "will-ai-replace-software-engineers"
     ]
+  },
+  {
+    "slug": "claude-code",
+    "title": "The Claude Code Guide",
+    "description": "Install Claude Code, learn the basics, and choose a plan. Then go further with skills, hooks, agents, and safety settings. Twelve articles with a tested hook script and dated prices.",
+    "coverImage": "/assets/art/claude-code-collection.webp",
+    "coverAlt": "Engraved drawing of a shipyard with a drafting hall, a crane, a tower of drawers, and a gatehouse around a harbor, linked by a gold ribbon around a half-built ship",
+    "items": [
+      "what-is-claude-code",
+      "how-to-install-claude-code",
+      "how-to-use-claude-code",
+      "claude-code-pricing",
+      "claude-code-usage-limits",
+      "claude-code-best-practices",
+      "claude-code-skills",
+      "claude-code-hooks",
+      "claude-code-agents",
+      "claude-code-remote-control",
+      "claude-code-security",
+      "claude-code-vs-codex-vs-cursor"
+    ]
   }
 ]

@@ -16,7 +16,7 @@ The server is the program that does the work. The connector is Claude's saved li
 | --- | --- |
 | A web service, everywhere you use Claude | Remote connector |
 | Files or programs on your computer | Claude Desktop settings file |
-| Anything, while you code | Claude Code |
+| Anything, while you code | [Claude Code](/articles/what-is-claude-code) |
 
 ## How do you add a remote connector?
 

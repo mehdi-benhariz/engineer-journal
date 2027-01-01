@@ -1019,5 +1019,353 @@
       "title": "Will AI Replace Software Engineers? The Evidence",
       "description": "What job forecasts, payroll data, and studies say about AI replacing software engineers, and what junior and senior developers can do."
     }
+  },
+  {
+    "id": "article-what-is-claude-code",
+    "slug": "what-is-claude-code",
+    "type": "article",
+    "issueNumber": "31",
+    "title": "What Is Claude Code? How It Works, in Plain English",
+    "subtitle": "What it does, who makes it, and who it is for",
+    "excerpt": "Claude Code is Anthropic's coding agent. It reads your project, edits files, runs commands, and checks its work. How it works, where it runs, and how it differs from Cowork.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "AI Agents"
+    ],
+    "coverImage": "/assets/articles/what-is-claude-code-cover.webp",
+    "coverAlt": "Flat line drawing of a terminal window inside a gold loop with three small boxes on it",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/what-is-claude-code.md",
+    "keyTakeaways": [
+      "Claude Code is an agent. It acts on your project instead of only answering.",
+      "It works in a loop: gather context, take action, verify results.",
+      "It needs a paid Claude plan, or an API account in the terminal and editors."
+    ],
+    "seo": {
+      "title": "What Is Claude Code? A Plain-English Guide",
+      "description": "Claude Code is Anthropic's AI coding agent. Learn what it is, how it works, what it can do, where it runs, and how it differs from Claude and Cowork."
+    }
+  },
+  {
+    "id": "article-how-to-install-claude-code",
+    "slug": "how-to-install-claude-code",
+    "type": "article",
+    "issueNumber": "32",
+    "title": "How to Install Claude Code on Mac, Windows, and Linux",
+    "subtitle": "The command line tool, editors, and the desktop app",
+    "excerpt": "Install Claude Code with one command on macOS, Windows, or Linux, or use the desktop app and VS Code. With fixes for common errors.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Setup"
+    ],
+    "coverImage": "/assets/articles/how-to-install-claude-code-cover.webp",
+    "coverAlt": "Flat line drawing of a gold block being lowered onto a foundation",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/how-to-install-claude-code.md",
+    "keyTakeaways": [
+      "One command installs it on macOS, Linux, and Windows.",
+      "The desktop app needs no terminal.",
+      "Two common install problems are a PATH error and the wrong Windows shell."
+    ],
+    "seo": {
+      "title": "How to Install Claude Code: Mac, Windows, Linux",
+      "description": "Install Claude Code on Mac, Windows, Linux, VS Code, or the desktop app. Exact commands, system requirements, updates, and fixes for common errors."
+    }
+  },
+  {
+    "id": "article-how-to-use-claude-code",
+    "slug": "how-to-use-claude-code",
+    "type": "article",
+    "issueNumber": "33",
+    "title": "How to Use Claude Code: A Beginner's Tutorial",
+    "subtitle": "Your first session, step by step",
+    "excerpt": "A first session with Claude Code in five steps, the commands worth knowing, how to set up CLAUDE.md, and what to do when it goes wrong.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Tutorial"
+    ],
+    "coverImage": "/assets/articles/how-to-use-claude-code-cover.webp",
+    "coverAlt": "Flat line drawing of five boxes joined in a row, the last one filled with gold",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/how-to-use-claude-code.md",
+    "keyTakeaways": [
+      "Ask, change, check, commit, clear. That's the whole routine.",
+      "Choose a permission mode to set how much it may do without asking.",
+      "Keep CLAUDE.md short and limited to what the code can't show."
+    ],
+    "seo": {
+      "title": "How to Use Claude Code: Beginner's Tutorial",
+      "description": "Learn how to use Claude Code: a five-step first session, the most useful commands, permission modes, CLAUDE.md, and how to recover from mistakes."
+    }
+  },
+  {
+    "id": "article-claude-code-pricing",
+    "slug": "claude-code-pricing",
+    "type": "article",
+    "issueNumber": "34",
+    "title": "Claude Code Pricing: Every Plan Compared",
+    "subtitle": "Pro, Max, Ultra, teams, and the API",
+    "excerpt": "Claude Code costs $20, $100, or $200 a month, or you can pay per use. What each plan includes, whether bigger plans are better value, and which free options are real.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Pricing"
+    ],
+    "coverImage": "/assets/articles/claude-code-pricing-cover.webp",
+    "coverAlt": "Flat line drawing of three gates of growing size, the largest outlined in gold",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 5,
+    "body": "data/articles/claude-code-pricing.md",
+    "keyTakeaways": [
+      "Every paid Claude plan includes Claude Code. The free plan doesn't.",
+      "At monthly prices, Pro, Max, and Ultra give the same weekly usage per dollar.",
+      "An API key on your computer can be billed instead of your plan."
+    ],
+    "seo": {
+      "title": "Claude Code Pricing: Plans, Limits, Free Options",
+      "description": "Claude Code pricing explained: Pro at $20, Max at $100, Ultra at $200, team seats, and API costs, plus free options and how to avoid a surprise bill."
+    }
+  },
+  {
+    "id": "article-claude-code-usage-limits",
+    "slug": "claude-code-usage-limits",
+    "type": "article",
+    "issueNumber": "35",
+    "title": "Claude Code Usage Limits, and How to Make Them Last",
+    "subtitle": "The five-hour limit, the weekly limit, and what to do",
+    "excerpt": "How the five-hour and weekly limits work, when they reset, why they run out so fast, and seven habits that make your plan last longer.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Pricing"
+    ],
+    "coverImage": "/assets/articles/claude-code-usage-limits-cover.webp",
+    "coverAlt": "Flat line drawing of a gold hourglass",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-usage-limits.md",
+    "keyTakeaways": [
+      "Pro and Max have a five-hour limit and a weekly limit.",
+      "Chats and Claude Code share the same allowance.",
+      "Clearing the conversation between tasks is the easiest way to save."
+    ],
+    "seo": {
+      "title": "Claude Code Usage Limits: Resets and Fixes",
+      "description": "How Claude Code usage limits work: the five-hour and weekly limits, when they reset, what to do when you hit one, and how to use fewer tokens."
+    }
+  },
+  {
+    "id": "article-claude-code-best-practices",
+    "slug": "claude-code-best-practices",
+    "type": "article",
+    "issueNumber": "36",
+    "title": "Claude Code Best Practices That Still Hold Up",
+    "subtitle": "Seven habits, and four to drop",
+    "excerpt": "Give it a check, tell it what it can't see, and put hard rules in settings. Seven Claude Code habits that matter, and the old tips you can stop using.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Workflow"
+    ],
+    "coverImage": "/assets/articles/claude-code-best-practices-cover.webp",
+    "coverAlt": "Flat line drawing of a checklist with three gold ticks",
+    "publishedAt": "2027-01-01",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-best-practices.md",
+    "keyTakeaways": [
+      "Give Claude a test or build it can run by itself.",
+      "Plan large changes first, and skip the plan for small ones.",
+      "Put rules that can't be broken in hooks or deny rules."
+    ],
+    "seo": {
+      "title": "Claude Code Best Practices: 7 Habits That Work",
+      "description": "Claude Code best practices for 2027: checks it can run, plan mode, better prompts, a short CLAUDE.md, hard rules, and the old tips to stop using."
+    }
+  },
+  {
+    "id": "article-claude-code-skills",
+    "slug": "claude-code-skills",
+    "type": "article",
+    "issueNumber": "37",
+    "title": "Claude Code Skills: How to Make One, and When to Use a Plugin",
+    "subtitle": "With a skill you can copy",
+    "excerpt": "Make a Claude Code skill in two steps, write a description that triggers it, and choose between skills, plugins, hooks, and agents.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Skills"
+    ],
+    "coverImage": "/assets/articles/claude-code-skills-cover.webp",
+    "coverAlt": "Flat line drawing of a cabinet of small drawers with one filled in gold",
+    "publishedAt": "2027-01-01",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-skills.md",
+    "keyTakeaways": [
+      "A skill is a folder with a SKILL.md file.",
+      "Claude reads the description first and the rest only when needed.",
+      "A plugin is a package of skills, hooks, agents, and servers."
+    ],
+    "seo": {
+      "title": "Claude Code Skills and Plugins: A Simple Guide",
+      "description": "What Claude Code skills are, how to create one, where to save it, and how skills compare with plugins, hooks, agents, and MCP servers."
+    }
+  },
+  {
+    "id": "article-claude-code-hooks",
+    "slug": "claude-code-hooks",
+    "type": "article",
+    "issueNumber": "38",
+    "title": "Claude Code Hooks: A Tutorial With a Tested Script",
+    "subtitle": "Make it happen every time",
+    "excerpt": "Build a Claude Code hook that stops edits to secrets and existing migrations. Includes the full script, the test results, two more useful hooks, and fixes.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Automation"
+    ],
+    "coverImage": "/assets/articles/claude-code-hooks-cover.webp",
+    "coverAlt": "Flat line drawing of a conveyor line through three gates, the middle one closed in gold",
+    "publishedAt": "2027-01-01",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-hooks.md",
+    "keyTakeaways": [
+      "Claude Code runs hooks itself, so Claude can't forget them.",
+      "Exit code 2 blocks. Most other errors let the action through.",
+      "Test a hook by sending it JSON, before you connect it."
+    ],
+    "seo": {
+      "title": "Claude Code Hooks: Tutorial and Tested Example",
+      "description": "Learn Claude Code hooks with a tested script that protects files. Covers events, exit codes, settings.json, formatting, type checks, and debugging."
+    }
+  },
+  {
+    "id": "article-claude-code-agents",
+    "slug": "claude-code-agents",
+    "type": "article",
+    "issueNumber": "39",
+    "title": "Claude Code Agents: Subagents, Teams, and Workflows",
+    "subtitle": "Which one you need, and what it costs",
+    "excerpt": "Subagents, background sessions, agent teams, and workflows explained. How to create your own agent, run sessions side by side, and keep the cost reasonable.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "AI Agents"
+    ],
+    "coverImage": "/assets/articles/claude-code-agents-cover.webp",
+    "coverAlt": "Flat line drawing of a gold hub joined to four boxes",
+    "publishedAt": "2027-01-01",
+    "level": "Production",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-agents.md",
+    "keyTakeaways": [
+      "Start with subagents, and add more only if you need it.",
+      "Use a worktree for each session that edits files.",
+      "Every agent uses your limit, and someone has to check the results."
+    ],
+    "seo": {
+      "title": "Claude Code Agents, Subagents, and Teams",
+      "description": "How Claude Code agents work: when to use subagents, background sessions, agent teams, or workflows, how to create an agent, and what it costs."
+    }
+  },
+  {
+    "id": "article-claude-code-remote-control",
+    "slug": "claude-code-remote-control",
+    "type": "article",
+    "issueNumber": "40",
+    "title": "Claude Code Remote Control: Use It From Your Phone",
+    "subtitle": "And keep it running with the laptop closed",
+    "excerpt": "Steer Claude Code from your phone or browser, or run it in the cloud with your laptop closed. How to set up both, and what to check for safety.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Mobile"
+    ],
+    "coverImage": "/assets/articles/claude-code-remote-control-cover.webp",
+    "coverAlt": "Flat line drawing of a laptop and a phone joined by a gold line",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-remote-control.md",
+    "keyTakeaways": [
+      "Remote Control runs on your computer, which must stay on.",
+      "A cloud session keeps going when you close the laptop.",
+      "Connected transcripts are stored on Anthropic's servers."
+    ],
+    "seo": {
+      "title": "Claude Code Remote Control and Mobile: Setup Guide",
+      "description": "Use Claude Code on your phone with Remote Control, or run it in the cloud with your laptop closed. Setup steps, differences, and safety tips."
+    }
+  },
+  {
+    "id": "article-claude-code-security",
+    "slug": "claude-code-security",
+    "type": "article",
+    "issueNumber": "41",
+    "title": "Is Claude Code Safe? Permissions, the Leak, and Your Data",
+    "subtitle": "What it can do, and how to limit it",
+    "excerpt": "What Claude Code can do on your computer, how to lock it down, what really leaked in March 2026, and whether Anthropic trains on your code.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Security"
+    ],
+    "coverImage": "/assets/articles/claude-code-security-cover.webp",
+    "coverAlt": "Flat line drawing of a gold padlock inside three frames",
+    "publishedAt": "2027-01-01",
+    "level": "Production",
+    "readTimeMinutes": 5,
+    "body": "data/articles/claude-code-security.md",
+    "keyTakeaways": [
+      "Use auto or manual mode, and bypass mode only inside a container.",
+      "The 2026 leak exposed Anthropic's own code, not yours.",
+      "On personal plans, a privacy setting decides if your code trains models."
+    ],
+    "seo": {
+      "title": "Is Claude Code Safe? Security and Privacy Guide",
+      "description": "Is Claude Code safe? Permission modes, YOLO mode, the sandbox, the March 2026 source code leak, public security advisories, and how your code is used."
+    }
+  },
+  {
+    "id": "article-claude-code-vs-codex-vs-cursor",
+    "slug": "claude-code-vs-codex-vs-cursor",
+    "type": "article",
+    "issueNumber": "42",
+    "title": "Claude Code vs Codex vs Cursor: How to Choose",
+    "subtitle": "With OpenCode and Copilot as alternatives",
+    "excerpt": "Compare Claude Code, Codex, and Cursor on models, price, and how you work, with OpenCode and GitHub Copilot as alternatives. Prices read on January 1, 2027.",
+    "category": "AI & MCP",
+    "tags": [
+      "Claude Code",
+      "Comparison"
+    ],
+    "coverImage": "/assets/articles/claude-code-vs-codex-vs-cursor-cover.webp",
+    "coverAlt": "Flat line drawing of three identical workbenches side by side",
+    "publishedAt": "2027-01-01",
+    "level": "Foundations",
+    "readTimeMinutes": 4,
+    "body": "data/articles/claude-code-vs-codex-vs-cursor.md",
+    "keyTakeaways": [
+      "Start with the tool that matches the subscription you already have.",
+      "Cursor's new plans charge extra for Claude models.",
+      "Test your own three tasks before you decide."
+    ],
+    "seo": {
+      "title": "Claude Code vs Codex vs Cursor: Which to Choose",
+      "description": "Claude Code vs Codex vs Cursor compared: models, 2027 prices, open source, and who each one suits, plus OpenCode and GitHub Copilot as alternatives."
+    }
   }
 ]

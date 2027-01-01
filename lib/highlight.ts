@@ -49,8 +49,8 @@ const light = theme("paper-gold", "light", {
 
 /** Add a language here when an article needs a new one. */
 const LANGUAGES = [
-  "bash", "css", "docker", "go", "html", "java", "javascript", "json", "jsx", "nginx",
-  "python", "rust", "sql", "terraform", "toml", "tsx", "typescript", "yaml",
+  "bash", "css", "docker", "go", "html", "java", "javascript", "json", "jsx", "markdown", "nginx",
+  "powershell", "python", "rust", "sql", "terraform", "toml", "tsx", "typescript", "yaml",
 ];
 
 let highlighter: ReturnType<typeof createHighlighter> | undefined;

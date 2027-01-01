@@ -87,3 +87,8 @@ Hyatt
 Keras
 Ashby
 Jobgether
+Cowork
+(?i)clockmaker('s)?
+ultracode
+heise
+Zscaler
