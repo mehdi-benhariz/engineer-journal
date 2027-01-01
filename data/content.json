@@ -280,13 +280,14 @@
         "title": "Why your AI demo will fail at work (and how to fix it)",
         "duration": "4m",
         "videoUrl": "https://youtu.be/nXPtvTynA9g",
-        "comingSoon": false,
+        "comingSoon": true,
         "summary": "What a demo needs, what production needs, and the gap between them. Meet the project: a support assistant for Harbor & Pine, a fictional furniture shop."
       },
       {
         "slug": "thin-version",
         "title": "Get a thin version of your AI assistant running today",
         "duration": "4m",
+        "videoUrl": "https://www.youtube.com/watch?v=zv3TGxMdUVI",
         "comingSoon": true,
         "summary": "Connect a command line, an app, some data and a model straight away. Then watch it give a very polite wrong answer, and write down what to fix."
       },
@@ -294,6 +295,7 @@
         "slug": "find-the-real-problem",
         "title": "Your client asked for a chatbot. Find the real problem first.",
         "duration": "4m",
+        "videoUrl": "https://www.youtube.com/watch?v=DvZ0Xl0TwXA",
         "comingSoon": true,
         "summary": "\"We need a chatbot\" is a request, not a problem. Watch the work, find the real problem, and put a number on it. You finish with a one-page scope."
       },
@@ -301,6 +303,7 @@
         "slug": "clean-messy-data",
         "title": "Clean messy customer data before your AI reads it",
         "duration": "3m",
+        "videoUrl": "https://www.youtube.com/watch?v=NYiDDbgDoPY",
         "comingSoon": true,
         "summary": "A real export has mixed dates, repeated rows and missing values. Load it into Postgres so every row is either stored properly or listed with a reason."
       },
@@ -308,6 +311,7 @@
         "slug": "show-sources",
         "title": "Make your AI assistant show its sources (and catch the fake ones)",
         "duration": "3m",
+        "videoUrl": "https://www.youtube.com/watch?v=yrdAZmvGIAk",
         "comingSoon": true,
         "summary": "Give the model only the passages that matter, make it name its source, and check that source with ordinary code. See a real made-up citation get caught."
       },
@@ -315,6 +319,7 @@
         "slug": "tools-with-mcp",
         "title": "Give your AI model tools with MCP, step by step",
         "duration": "4m",
+        "videoUrl": "https://www.youtube.com/watch?v=WrsfTnk8o64",
         "comingSoon": true,
         "summary": "Turn two Python functions into tools with MCP, the Model Context Protocol, and keep control of what runs. Then see how a new tool broke an answer that used to be right."
       },
@@ -322,6 +327,7 @@
         "slug": "test-an-ai-app",
         "title": "How to test an AI app when the answers keep changing",
         "duration": "4m",
+        "videoUrl": "https://www.youtube.com/watch?v=1G5uypWlHsM",
         "comingSoon": true,
         "summary": "Write 40 questions with known answers, get a score, change one thing, and prove it helped. Also covers why going from 18 to 19 isn't an improvement."
       },
